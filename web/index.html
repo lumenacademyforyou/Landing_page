@@ -28,9 +28,7 @@
 <meta name="twitter:description" content="Run admissions, attendance, payroll and CBT exams with analysis, all in one institute record.">
 
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/google-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 
 <script type="application/ld+json">
 {
@@ -1414,18 +1412,19 @@
   setPlaying(playing);
   }
 
-  /* Hero video. The video file sits inside the <source> tag, so the browser plays it by itself
+  /* Hero video. The <source> points at the file, so the browser plays it by itself
      (autoplay + muted + loop) even if scripts are blocked. This script only keeps it running,
-     offers a pause button, and shows a big play button if a browser refuses to autoplay. */
+     offers a pause button, and shows a big play button if a browser refuses to autoplay.
+     Visitors who ask their system for reduced motion get it paused, with the play button ready. */
   var hero = document.querySelector(".vx-hero");
   var heroVideo = document.getElementById("hero-video");
   var faqVideo = document.getElementById("faq-video");
   var hvToggle = document.getElementById("hv-toggle");
   if (heroVideo){
-  var heroSource = heroVideo.querySelector("source");
-  var userPaused = false, triedBlob = false;
+  var userPaused = reduce;
   heroVideo.muted = true; heroVideo.defaultMuted = true;
   heroVideo.controls = false;  /* native controls are only for visitors whose browser blocks scripts */
+  if (reduce){ heroVideo.autoplay = false; heroVideo.pause(); }
 
   function syncToggle(){
     var paused = heroVideo.paused;
@@ -1440,20 +1439,6 @@
     var pr = heroVideo.play();
     if (pr && pr.catch) pr.catch(function(){ syncToggle(); });
   }
-  /* Some browsers (older Safari) won't play a large inline data video: hand it over as a blob instead */
-  function retryAsBlob(){
-    if (triedBlob || !window.Blob || !window.URL || !heroSource) return;
-    triedBlob = true;
-    try {
-      var uri = heroSource.getAttribute("src");
-      var comma = uri.indexOf(","), type = uri.slice(5, uri.indexOf(";"));
-      var bin = atob(uri.slice(comma + 1));
-      var bytes = new Uint8Array(bin.length);
-      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-      heroVideo.src = URL.createObjectURL(new Blob([bytes], {type:type}));
-      heroVideo.load(); playHero();
-    } catch (err) {}
-  }
   heroVideo.addEventListener("loadeddata", function(){
     hvToggle.hidden = false;
     if (faqVideo){ faqVideo.src = heroVideo.currentSrc; faqVideo.hidden = false; }  /* same video, no second copy */
@@ -1463,8 +1448,6 @@
   heroVideo.addEventListener("play", syncToggle);
   heroVideo.addEventListener("playing", syncToggle);
   heroVideo.addEventListener("pause", syncToggle);
-  if (heroSource) heroSource.addEventListener("error", retryAsBlob);
-  setTimeout(function(){ if (heroVideo.readyState < 2) retryAsBlob(); }, 4000);
   hvToggle.addEventListener("click", function(){
     if (heroVideo.paused){ userPaused = false; playHero(); }
     else { userPaused = true; heroVideo.pause(); }
@@ -1473,7 +1456,7 @@
   document.addEventListener("visibilitychange", function(){
     if (!document.hidden && !userPaused && heroVideo.paused) playHero();
   });
-  if (heroVideo.readyState >= 2){ hvToggle.hidden = false; if (faqVideo){ faqVideo.src = heroVideo.currentSrc; faqVideo.hidden = false; } playHero(); }
+  if (heroVideo.readyState >= 2){ hvToggle.hidden = false; if (faqVideo){ faqVideo.src = heroVideo.currentSrc; faqVideo.hidden = false; } if (!userPaused) playHero(); syncToggle(); }
   }
 
   /* Mobile menu: Features expands in place */

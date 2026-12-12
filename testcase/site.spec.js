@@ -130,4 +130,55 @@ test.describe("Scored static website", () => {
     await expect(heading).toBeVisible();
     await expect(heading).toHaveText("FROM ADMISSION TO REPORT CARD, ONE STUDENT RECORD");
   });
+
+  const everyPage = [...pages.map((p) => p.path), "/contact.html"];
+
+  /* The site self-hosts its one font; a stray Google Fonts link once fetched two families nobody saw. */
+  test("pages fetch nothing from other hosts and preload their own font", async ({ page, baseURL }) => {
+    const origin = new URL(baseURL).origin;
+    for (const path of everyPage) {
+      const foreign = [];
+      const listener = (request) => { if (!request.url().startsWith(origin) && !request.url().startsWith("data:")) foreign.push(request.url()); };
+      page.on("request", listener);
+      await page.goto(path, { waitUntil: "load" });
+      page.off("request", listener);
+      expect(foreign, `${path} should not request other hosts`).toEqual([]);
+      await expect(page.locator('link[rel="preload"][as="font"][href$="google-sans-latin-wght-normal.woff2"]')).toHaveCount(1);
+    }
+  });
+
+  /* An image several times wider than it is drawn is bytes the visitor pays for and never sees.
+     4x leaves room for 3x screens and hover zoom. */
+  test("images are not shipped far larger than they are drawn", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    for (const path of everyPage) {
+      await page.goto(path);
+      const oversized = await page.evaluate(async () => {
+        const found = [];
+        for (const img of document.querySelectorAll("img")) {
+          const drawn = img.getBoundingClientRect().width || Number(img.getAttribute("width")) || 0;
+          if (!drawn) continue;
+          const probe = new Image();
+          probe.src = img.currentSrc || img.src;
+          await probe.decode();
+          if (probe.naturalWidth > 4 * drawn) found.push(`${img.getAttribute("src")} is ${probe.naturalWidth}px, drawn at ${Math.round(drawn)}px`);
+        }
+        return found;
+      });
+      expect(oversized, `${path} oversized images`).toEqual([]);
+    }
+  });
+
+  test("hero video stays paused for visitors who ask for reduced motion", async ({ browser }) => {
+    const context = await browser.newContext({ reducedMotion: "reduce" });
+    const page = await context.newPage();
+    await page.goto("/index.html", { waitUntil: "load" });
+    await page.waitForTimeout(1000);
+    const state = await page.evaluate(() => {
+      const video = document.getElementById("hero-video");
+      return { paused: video.paused, autoplay: video.autoplay };
+    });
+    expect(state).toEqual({ paused: true, autoplay: false });
+    await context.close();
+  });
 });
