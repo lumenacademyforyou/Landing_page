@@ -201,6 +201,37 @@ test.describe("Scored static website", () => {
     }
   });
 
+  /* Inner pages open on the Campus landing's aurora hero: a navy headline on cream (cream on navy in the dark
+     theme), the key words in the logo's gradient, and a decorative navy card beside it on wide screens only. */
+  test("inner page heroes are the light aurora with a readable headline and a wide-screen card", async ({ page }) => {
+    const inner = ["/about.html", "/features.html", "/pricing.html", "/services.html", "/why.html", "/organization.html", "/architecture.html"];
+    for (const theme of ["light", "dark"]) {
+      await page.addInitScript((t) => localStorage.setItem("scored-theme", t), theme);
+      for (const path of inner) {
+        await page.setViewportSize({ width: 1366, height: 800 });
+        await page.goto(path);
+        const look = await page.evaluate(() => {
+          const h1 = document.querySelector(".page-hero h1");
+          const s = getComputedStyle(h1);
+          return { fill: s.webkitTextFillColor, decor: document.querySelectorAll(".sd-decor").length };
+        });
+        expect(look.fill, `${path} ${theme} headline colour`).toBe(theme === "dark" ? "rgb(248, 244, 234)" : "rgb(15, 46, 92)");
+        expect(look.decor, `${path}: the old sun and mountains are gone`).toBe(0);
+        const card = page.locator(".page-hero .hero-card");
+        await expect(card, `${path}: card beside the headline`).toBeVisible();
+        await expect(card).toHaveAttribute("aria-hidden", "true");
+        await page.setViewportSize({ width: 390, height: 844 });
+        await expect(card, `${path}: no card on a phone`).toBeHidden();
+      }
+    }
+  });
+
+  test("the home page keeps its full-width video banner", async ({ page }) => {
+    await page.goto("/index.html");
+    await expect(page.locator(".vx-hero video.hero-bg, .vx-hero video").first()).toBeAttached();
+    await expect(page.locator(".vx-hero .hero-card, .page-hero")).toHaveCount(0);
+  });
+
   test("no page scrolls sideways on a phone", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     for (const path of everyPage) {

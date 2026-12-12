@@ -1,13 +1,13 @@
-/* Scored design system for the website: the same look as the apps (school management web and phone, Campus).
+/* Scored design system for the website: the Campus app's look (and the school management apps' palette).
    Loaded last on every page, after theme.css, so it wins over the older layers (many of which use !important).
    The apps' rules, carried over:
-   - A soft amber page with white cards, 1px warm-grey lines, Deep Navy ink and Lumen Blue for actions.
-   - Pill buttons; cards with 16px corners and a quiet shadow; no gradient strips.
+   - A warm cream page with white cards, 1px warm-grey lines, Deep Navy ink and Royal Blue for actions.
+   - Pill buttons; cards with 20px corners and a quiet shadow; no gradient strips.
    - Eyebrows in Sun Amber's dark step (12px, uppercase, wide tracking) over bold navy headings.
-   - The navy panel of the sign-in pages: the emblem's sun in the corner and its mountains and road along the foot,
-     on every page's hero except the home page, which keeps its full-width video banner.
+   - Inner pages open on the Campus landing's aurora hero: headline to the left, key words in the logo's gradient,
+     a decorative navy card beside it on wide screens. The home page keeps its full-width video banner.
    - The logo is the emblem with the wordmark, and "Technologies" set under it.
-   Dark mode is the apps' navy night. Colours come from web/src/index.css in the school management repo. */
+   Dark mode is the apps' navy night. */
 
 :root {
   --sd-canvas: #fcf7ec;
@@ -27,7 +27,7 @@
   --sd-accent-ink: #8f5d06;
   --sd-panel: #0f2e5c;
   --sd-panel-soft: rgba(217, 230, 251, 0.85);
-  --sd-radius: 16px;
+  --sd-radius: 20px;
   --sd-shadow: 0 1px 2px rgba(15, 46, 92, 0.04), 0 10px 28px -18px rgba(15, 46, 92, 0.22);
   --sd-shadow-lift: 0 2px 4px rgba(15, 46, 92, 0.05), 0 22px 40px -22px rgba(15, 46, 92, 0.3);
   --sd-ease: cubic-bezier(0.2, 0, 0, 1);
@@ -150,15 +150,18 @@ html[data-theme='dark'] .foot-brand-link .brand-word.on-dark { display: block !i
   color: var(--sd-ink) !important;
   background: var(--sd-wash) !important;
 }
-/* The page you are on: the apps' bottom-bar pill */
+/* The page you are on: blue type, as the Campus header marks its links; no pill. */
 .nav-links > li > a.active,
 .nav-links > li > a[aria-current='page'],
 .menu-btn.active {
   color: var(--sd-brand-strong) !important;
-  background: var(--sd-brand-100) !important;
+  background: transparent !important;
   font-weight: 600 !important;
   border: 0 !important;
 }
+.nav-links > li > a.active:hover,
+.nav-links > li > a[aria-current='page']:hover,
+.menu-btn.active:hover { background: var(--sd-wash) !important; }
 .theme-btn,
 .nav-toggle,
 .menu-toggle {
@@ -166,14 +169,17 @@ html[data-theme='dark'] .foot-brand-link .brand-word.on-dark { display: block !i
   height: 40px !important;
   border-radius: 999px !important;
 }
+/* "Log In" is the Campus header's blue "Sign in" pill. */
 .btn-login {
   border-radius: 999px !important;
-  border: 1px solid var(--sd-line-strong) !important;
-  color: var(--sd-ink) !important;
-  background: var(--sd-surface) !important;
-  font-weight: 600 !important;
+  border: 1px solid transparent !important;
+  color: #fff !important;
+  background: var(--sd-brand) !important;
+  font-weight: 500 !important;
+  box-shadow: 0 1px 2px rgba(15, 46, 92, 0.12) !important;
 }
-.btn-login:hover { border-color: var(--sd-brand) !important; color: var(--sd-brand) !important; }
+.btn-login:hover { background: var(--sd-brand-strong) !important; color: #fff !important; box-shadow: 0 8px 24px -6px rgba(21, 84, 201, 0.45) !important; }
+html[data-theme='dark'] .btn-login:hover { background: #2a68d6 !important; }
 .dropdown,
 .mega-dropdown,
 .mobile-menu {
@@ -211,82 +217,98 @@ html[data-theme='dark'] :is(.btn-primary, .btn-gold, .btn-amber):not(.vx-hero *)
 }
 .btn-outline:not(.vx-hero *):hover { border-color: var(--sd-brand) !important; color: var(--sd-brand) !important; }
 
-/* ─── The navy panel: every page's hero, as the apps' sign-in draws it ─── */
+/* ─── Page heroes: the Campus landing's aurora, a teal-to-blue glow top left and an amber one bottom right on the
+   cream page, a big navy headline whose key words carry the logo's gradient, all set to the left ─── */
 .page-hero {
   position: relative;
   overflow: hidden;
-  background: var(--sd-panel) !important;
-  color: #fff;
+  text-align: left !important;
+  color: var(--sd-ink) !important;
+  background:
+    radial-gradient(60% 85% at 0% 0%, color-mix(in srgb, #12c2c9 22%, transparent), transparent 70%),
+    radial-gradient(45% 70% at 28% 0%, color-mix(in srgb, #2a68d6 13%, transparent), transparent 70%),
+    radial-gradient(55% 85% at 100% 100%, color-mix(in srgb, #ffc24d 32%, transparent), transparent 70%),
+    var(--sd-canvas) !important;
+  border-bottom: 1px solid var(--sd-line);
+  padding-block: clamp(56px, 8vw, 104px) !important;
+}
+html[data-theme='dark'] .page-hero {
+  background:
+    radial-gradient(60% 85% at 0% 0%, color-mix(in srgb, #12c2c9 14%, transparent), transparent 70%),
+    radial-gradient(45% 70% at 28% 0%, color-mix(in srgb, #3f7ee6 18%, transparent), transparent 70%),
+    radial-gradient(55% 85% at 100% 100%, color-mix(in srgb, #ffc24d 10%, transparent), transparent 70%),
+    var(--sd-canvas) !important;
 }
 .page-hero::after,
-.page-hero::before { display: none !important; }
-.page-hero { padding-bottom: clamp(132px, 15vw, 196px) !important; }
-.page-hero > .wrap,
-.page-hero > :not(.sd-decor) { position: relative; z-index: 1; }
+.page-hero::before,
+.page-hero .grid-bg { display: none !important; }
+.page-hero > .wrap { position: relative; z-index: 1; }
 
-.sd-decor { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
-.sd-sun { position: absolute; top: 0; right: 0; width: 10rem; height: 10rem; }
-.sd-mountains {
-  position: absolute;
-  bottom: -1px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100%;
-  max-width: 16rem;
-  height: auto;
-}
-@media (min-width: 1024px) {
-  .sd-sun { width: 22rem; height: 22rem; }
-  .sd-mountains { max-width: 34rem; }
-}
-.sd-ray { stroke: #fbb52e; stroke-width: 3; stroke-linecap: round; animation: sdRayWave 3.6s ease-in-out infinite; }
-.sd-mote { fill: #ffdc8f; opacity: 0; animation: sdMote 7s ease-out infinite; }
-@keyframes sdRayWave {
-  0%, 100% { transform: translateX(0); opacity: 0.7; }
-  50% { transform: translateX(7px); opacity: 0.32; }
-}
-@keyframes sdMote {
-  0% { transform: translateX(0); opacity: 0; }
-  20% { opacity: 0.8; }
-  100% { transform: translateX(130px); opacity: 0; }
-}
-
-.page-hero h1 {
-  color: #fff !important;
+/* The id is there because an older layer whitens #page-title with !important. */
+.page-hero h1,
+.page-hero h1#page-title {
+  color: var(--sd-ink) !important;
+  -webkit-text-fill-color: currentColor;
   text-shadow: none !important;
   font-weight: 700 !important;
-  letter-spacing: -0.025em !important;
-  line-height: 1.12 !important;
+  font-size: clamp(2.3rem, 5.2vw, 4rem) !important;
+  letter-spacing: -0.03em !important;
+  line-height: 1.08 !important;
+  max-width: 17ch;
+  margin: 0 !important;
 }
 .page-hero .hl,
-.page-hero h1 .hl {
-  color: #ffc24d !important;
+.page-hero h1 .hl,
+.page-hero #page-title .hl {
+  background: linear-gradient(100deg, #12c2c9, #1e8fe6 40%, #1554c9 80%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
   text-shadow: none !important;
-  background: none !important;
-  -webkit-text-fill-color: currentColor !important;
 }
+html[data-theme='dark'] .page-hero .hl { background: linear-gradient(100deg, #5fe0e6, #6ab8ff 45%, #9cc2ff 85%) !important; -webkit-background-clip: text !important; background-clip: text !important; }
+.page-hero .hl::selection { color: #fff; -webkit-text-fill-color: #fff; background: var(--sd-brand); }
 .page-hero .lede,
-.page-hero p:not([class*='badge']) { color: var(--sd-panel-soft) !important; }
+.page-hero p:not([class*='badge']) {
+  color: var(--sd-ink-soft) !important;
+  text-shadow: none !important;
+  font-size: clamp(1.02rem, 1.4vw, 1.2rem);
+  line-height: 1.6;
+  max-width: 60ch;
+  margin: 20px 0 0 !important;
+}
+.page-hero .hero-ctas { justify-content: flex-start !important; margin-top: 30px; }
+.page-hero .crumbs { justify-content: flex-start !important; margin-bottom: 22px; }
 .page-hero .crumbs,
 .page-hero .crumbs span,
-.page-hero .crumbs a { color: var(--sd-panel-soft) !important; }
-.page-hero .crumbs a:hover { color: #fff !important; }
+.page-hero .crumbs a { color: var(--sd-ink-muted) !important; text-shadow: none !important; }
+.page-hero .crumbs [aria-current='page'] { color: var(--sd-ink) !important; font-weight: 500; }
+.page-hero .crumbs a:hover { color: var(--sd-brand) !important; }
+.page-hero :focus-visible { outline-color: var(--sd-brand) !important; }
 
-/* On the panel the strong action is Sun Amber with navy type, and the other a hairline outline. */
-.page-hero :is(.btn-primary, .btn-gold),
+/* The hero's actions: the Campus pair, a blue pill and a white outline pill. */
+.page-hero :is(.btn-primary, .btn-gold) { background: var(--sd-brand) !important; color: #fff !important; box-shadow: 0 8px 24px -8px rgba(21, 84, 201, 0.55) !important; }
+.page-hero :is(.btn-primary, .btn-gold):hover { background: var(--sd-brand-strong) !important; }
+.page-hero :is(.btn-outline, .btn-ghost-light) {
+  background: var(--sd-surface) !important;
+  color: var(--sd-ink) !important;
+  border: 1px solid var(--sd-line-strong) !important;
+}
+.page-hero :is(.btn-outline, .btn-ghost-light):hover { border-color: var(--sd-brand) !important; color: var(--sd-brand) !important; }
+
+/* The closing call to action stays a navy card, now with the console's gradient and dot grid; its strong action is
+   Sun Amber with navy type, the other a hairline outline. */
 .foot-cta :is(.btn-primary, .btn-gold) {
   background: #f9a91b !important;
   color: #0f2e5c !important;
 }
-.page-hero :is(.btn-primary, .btn-gold):hover,
 .foot-cta :is(.btn-primary, .btn-gold):hover { background: #ffc24d !important; }
-.page-hero :is(.btn-outline, .btn-ghost-light),
 .foot-cta :is(.btn-outline, .btn-ghost-light) {
   background: transparent !important;
   color: #fff !important;
   border-color: rgba(255, 255, 255, 0.4) !important;
 }
-.page-hero :is(.btn-outline, .btn-ghost-light):hover,
 .foot-cta :is(.btn-outline, .btn-ghost-light):hover {
   background: rgba(255, 255, 255, 0.08) !important;
   border-color: #fff !important;
@@ -312,7 +334,16 @@ html[data-theme='dark'] :is(.btn-primary, .btn-gold, .btn-amber):not(.vx-hero *)
   backdrop-filter: none !important;
 }
 .future-badge:not(.vx-hero *) .pulse-dot { background: currentColor !important; box-shadow: none !important; width: 6px; height: 6px; }
-.page-hero .future-badge { color: #ffc24d !important; }
+.page-hero .wrap .future-badge,
+.page-hero .wrap .future-badge.dark {
+  padding: 6px 14px !important;
+  border-radius: 999px !important;
+  background: color-mix(in srgb, var(--sd-surface) 78%, transparent) !important;
+  border: 1px solid var(--sd-line) !important;
+  box-shadow: 0 1px 2px rgba(15, 46, 92, 0.06) !important;
+  letter-spacing: 0.08em !important;
+  margin-bottom: 18px;
+}
 
 /* The home page keeps its full-width video banner as it was; only its wave now meets the amber page instead of white. */
 html:not([data-theme='dark']) .vx-hero .hero-wave { --wave-floor: var(--sd-canvas) !important; }
@@ -395,8 +426,12 @@ footer a:hover { color: var(--sd-brand); }
 .foot-cta {
   position: relative;
   overflow: hidden;
-  background: var(--sd-panel) !important;
-  border-radius: 24px !important;
+  background-color: #0f2e5c !important;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.12) 1px, transparent 0),
+    linear-gradient(160deg, #133b6e 0%, #0f2e5c 45%, #081a36 100%) !important;
+  background-size: 22px 22px, auto !important;
+  border-radius: 28px !important;
   border: 0 !important;
   box-shadow: none !important;
 }
@@ -420,8 +455,6 @@ html[data-theme='dark'] .page-hero,
 html[data-theme='dark'] .foot-cta { box-shadow: inset 0 -1px 0 var(--sd-line) !important; }
 
 @media (prefers-reduced-motion: reduce) {
-  .sd-ray, .sd-mote { animation: none !important; }
-  .sd-mote { display: none; }
   .card:hover, .fbox:hover, .feature-card:hover, .service:hover, .svc-card:hover, .why-card:hover, .plan:hover, .step:hover, .arch-card:hover { transform: none !important; }
 }
 
@@ -439,3 +472,82 @@ html[data-theme='dark'] .foot-cta { box-shadow: inset 0 -1px 0 var(--sd-line) !i
 }
 .login-modal-box :is(input, select):focus { border-color: var(--sd-brand) !important; box-shadow: 0 0 0 3px var(--sd-brand-100) !important; }
 .login-modal-box button[type='submit'] { border-radius: 999px !important; background: var(--sd-brand) !important; color: #fff !important; }
+
+/* ─── The hero's navy card, beside the headline on wide screens as on the Campus landing (decorative: it repeats
+   what the page already says, so screen readers skip it and phones never draw it) ─── */
+.hero-card { display: none; }
+@media (min-width: 1024px) {
+  .page-hero .hero-split {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    column-gap: clamp(40px, 5vw, 72px);
+  }
+  .page-hero .hero-split > * { grid-column: 1; }
+  .page-hero .hero-split > .hero-ctas ~ :not(.hero-card) { grid-column: 1 / -1; }
+  .page-hero .hero-split > .hero-card {
+    display: flex;
+    grid-column: 2;
+    grid-row: 1 / span 5;
+    align-self: center;
+  }
+}
+.hero-card {
+  flex-direction: column;
+  gap: 16px;
+  padding: 26px;
+  border-radius: 28px;
+  color: #f8f4ea;
+  background-color: #0f2e5c;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.12) 1px, transparent 0),
+    linear-gradient(160deg, #133b6e 0%, #0f2e5c 45%, #081a36 100%);
+  background-size: 22px 22px, auto;
+  box-shadow: 0 4px 8px 3px rgba(15, 46, 92, 0.08), 0 30px 60px -30px rgba(15, 46, 92, 0.6);
+  animation: hcRise 0.6s cubic-bezier(0.05, 0.7, 0.1, 1) 0.1s backwards;
+}
+html[data-theme='dark'] .hero-card { box-shadow: 0 0 0 1px #1c3c68, 0 30px 60px -30px rgba(0, 0, 0, 0.7); }
+@keyframes hcRise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.hc-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.hc-top img { height: 30px; width: auto; }
+.hc-chip { font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); }
+.hc-id { display: flex; align-items: center; gap: 14px; }
+.hc-mark {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 60px;
+  height: 60px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #12c2c9 0%, #1e8fe6 45%, #1554c9 100%);
+}
+.hc-mark img { width: 42px; height: 42px; border-radius: 999px; background: #fff; padding: 3px; }
+.hc-id b { display: block; font-size: 19px; font-weight: 600; color: #f8f4ea; }
+.hc-id small { display: block; font-size: 13px; color: #b9c6dc; margin-top: 2px; }
+.hc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.hc-tile,
+.hc-bar {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+}
+.hc-tile { display: block; padding: 12px 14px; }
+.hc-tile small { display: block; font-size: 12px; color: #b9c6dc; }
+.hc-tile b { display: block; margin-top: 2px; font-size: 14.5px; font-weight: 500; color: #f8f4ea; }
+.hc-bar { display: flex; align-items: center; gap: 10px; padding: 12px 14px; font-size: 14px; }
+.hc-bar svg { flex: none; color: #ffc24d; }
+.hc-bar .hc-ok { margin-left: auto; }
+@media (prefers-reduced-motion: reduce) { .hero-card { animation: none; } }
+.page-hero .hero-split > :is(.future-badge, .crumbs) { justify-self: start; }
+.page-hero .jump { justify-content: flex-start !important; }
+/* The features page's jump links: the apps' outline chips on the cream hero. */
+.page-hero .jump a {
+  background: var(--sd-surface) !important;
+  border: 1px solid var(--sd-line-strong) !important;
+  color: var(--sd-ink) !important;
+  font-weight: 500 !important;
+  box-shadow: none !important;
+}
+.page-hero .jump a:hover { border-color: var(--sd-brand) !important; color: var(--sd-brand) !important; background: var(--sd-brand-50) !important; }
+@media (max-width: 480px) {
+  .page-hero .wrap .future-badge { font-size: 11px !important; letter-spacing: 0.05em !important; }
+}
