@@ -4,7 +4,8 @@
    - A soft amber page with white cards, 1px warm-grey lines, Deep Navy ink and Lumen Blue for actions.
    - Pill buttons; cards with 16px corners and a quiet shadow; no gradient strips.
    - Eyebrows in Sun Amber's dark step (12px, uppercase, wide tracking) over bold navy headings.
-   - The navy panel of the sign-in pages: the emblem's sun in the corner and its mountains and road along the foot.
+   - The navy panel of the sign-in pages: the emblem's sun in the corner and its mountains and road along the foot,
+     on every page's hero except the home page, which keeps its full-width video banner.
    - The logo is the emblem with the wordmark, and "Technologies" set under it.
    Dark mode is the apps' navy night. Colours come from web/src/index.css in the school management repo. */
 
@@ -182,8 +183,8 @@ html[data-theme='dark'] .foot-brand-link .brand-word.on-dark { display: block !i
   box-shadow: var(--sd-shadow-lift) !important;
 }
 
-/* ─── Buttons: pills ─── */
-.btn {
+/* ─── Buttons: pills (the home page's video banner keeps its own buttons) ─── */
+.btn:not(.vx-hero *) {
   border-radius: 999px !important;
   border-width: 1px !important;
   min-height: 46px;
@@ -194,28 +195,23 @@ html[data-theme='dark'] .foot-brand-link .brand-word.on-dark { display: block !i
   box-shadow: none !important;
   transition: background-color 0.2s var(--sd-ease), border-color 0.2s var(--sd-ease), color 0.2s var(--sd-ease), transform 0.2s var(--sd-ease) !important;
 }
-.btn-sm { min-height: 40px; padding: 0 18px; font-size: 0.9rem; }
-.btn:active { transform: scale(0.98); }
-.btn-primary,
-.btn-gold,
-.btn-amber {
+.btn-sm:not(.vx-hero *) { min-height: 40px; padding: 0 18px; font-size: 0.9rem; }
+.btn:not(.vx-hero *):active { transform: scale(0.98); }
+:is(.btn-primary, .btn-gold, .btn-amber):not(.vx-hero *) {
   background: var(--sd-brand) !important;
   color: #fff !important;
   border-color: transparent !important;
 }
-.btn-primary:hover,
-.btn-gold:hover,
-.btn-amber:hover { background: var(--sd-brand-strong) !important; }
-html[data-theme='dark'] :is(.btn-primary, .btn-gold, .btn-amber):hover { background: #2a68d6 !important; }
-.btn-outline {
+:is(.btn-primary, .btn-gold, .btn-amber):not(.vx-hero *):hover { background: var(--sd-brand-strong) !important; }
+html[data-theme='dark'] :is(.btn-primary, .btn-gold, .btn-amber):not(.vx-hero *):hover { background: #2a68d6 !important; }
+.btn-outline:not(.vx-hero *) {
   background: var(--sd-surface) !important;
   color: var(--sd-ink) !important;
   border-color: var(--sd-line-strong) !important;
 }
-.btn-outline:hover { border-color: var(--sd-brand) !important; color: var(--sd-brand) !important; }
+.btn-outline:not(.vx-hero *):hover { border-color: var(--sd-brand) !important; color: var(--sd-brand) !important; }
 
 /* ─── The navy panel: every page's hero, as the apps' sign-in draws it ─── */
-.vx-hero,
 .page-hero {
   position: relative;
   overflow: hidden;
@@ -223,11 +219,8 @@ html[data-theme='dark'] :is(.btn-primary, .btn-gold, .btn-amber):hover { backgro
   color: #fff;
 }
 .page-hero::after,
-.page-hero::before,
-.vx-hero::before,
-.vx-hero::after { display: none !important; }
+.page-hero::before { display: none !important; }
 .page-hero { padding-bottom: clamp(132px, 15vw, 196px) !important; }
-.vx-hero > .wrap,
 .page-hero > .wrap,
 .page-hero > :not(.sd-decor) { position: relative; z-index: 1; }
 
@@ -258,8 +251,6 @@ html[data-theme='dark'] :is(.btn-primary, .btn-gold, .btn-amber):hover { backgro
   100% { transform: translateX(130px); opacity: 0; }
 }
 
-.vx-hero h1,
-.vx-hero #hero-title,
 .page-hero h1 {
   color: #fff !important;
   text-shadow: none !important;
@@ -267,43 +258,34 @@ html[data-theme='dark'] :is(.btn-primary, .btn-gold, .btn-amber):hover { backgro
   letter-spacing: -0.025em !important;
   line-height: 1.12 !important;
 }
-.vx-hero .hl,
 .page-hero .hl,
-.vx-hero h1 .hl,
 .page-hero h1 .hl {
   color: #ffc24d !important;
   text-shadow: none !important;
   background: none !important;
   -webkit-text-fill-color: currentColor !important;
 }
-.vx-hero .lede,
 .page-hero .lede,
 .page-hero p:not([class*='badge']) { color: var(--sd-panel-soft) !important; }
-.vx-hero .hero-points li { color: var(--sd-panel-soft) !important; }
-.vx-hero .hero-points svg { color: #ffc24d !important; }
 .page-hero .crumbs,
 .page-hero .crumbs span,
 .page-hero .crumbs a { color: var(--sd-panel-soft) !important; }
 .page-hero .crumbs a:hover { color: #fff !important; }
 
 /* On the panel the strong action is Sun Amber with navy type, and the other a hairline outline. */
-.vx-hero :is(.btn-primary, .btn-gold),
 .page-hero :is(.btn-primary, .btn-gold),
 .foot-cta :is(.btn-primary, .btn-gold) {
   background: #f9a91b !important;
   color: #0f2e5c !important;
 }
-.vx-hero :is(.btn-primary, .btn-gold):hover,
 .page-hero :is(.btn-primary, .btn-gold):hover,
 .foot-cta :is(.btn-primary, .btn-gold):hover { background: #ffc24d !important; }
-.vx-hero :is(.btn-outline, .btn-ghost-light),
 .page-hero :is(.btn-outline, .btn-ghost-light),
 .foot-cta :is(.btn-outline, .btn-ghost-light) {
   background: transparent !important;
   color: #fff !important;
   border-color: rgba(255, 255, 255, 0.4) !important;
 }
-.vx-hero :is(.btn-outline, .btn-ghost-light):hover,
 .page-hero :is(.btn-outline, .btn-ghost-light):hover,
 .foot-cta :is(.btn-outline, .btn-ghost-light):hover {
   background: rgba(255, 255, 255, 0.08) !important;
@@ -311,8 +293,8 @@ html[data-theme='dark'] :is(.btn-primary, .btn-gold, .btn-amber):hover { backgro
 }
 
 /* Eyebrows: "WELCOME BACK" in the apps */
-.future-badge,
-.future-badge.dark {
+.future-badge:not(.vx-hero *),
+.future-badge.dark:not(.vx-hero *) {
   display: inline-flex !important;
   align-items: center;
   gap: 8px;
@@ -329,50 +311,11 @@ html[data-theme='dark'] :is(.btn-primary, .btn-gold, .btn-amber):hover { backgro
   -webkit-backdrop-filter: none !important;
   backdrop-filter: none !important;
 }
-.future-badge .pulse-dot { background: currentColor !important; box-shadow: none !important; width: 6px; height: 6px; }
-.vx-hero .future-badge,
+.future-badge:not(.vx-hero *) .pulse-dot { background: currentColor !important; box-shadow: none !important; width: 6px; height: 6px; }
 .page-hero .future-badge { color: #ffc24d !important; }
 
-/* The home hero: the words beside the product video in a frame */
-.vx-hero { min-height: 0 !important; display: block !important; padding: 0 !important; }
-.sd-hero-grid {
-  display: grid;
-  gap: 36px;
-  align-items: center;
-  padding-top: clamp(40px, 7vw, 88px);
-  padding-bottom: clamp(140px, 16vw, 210px);
-}
-@media (min-width: 1024px) {
-  .sd-hero-grid { grid-template-columns: 1.02fr 1fr; gap: 56px; }
-}
-.sd-hero-copy { max-width: 620px; }
-.sd-hero-copy h1 { font-size: clamp(2rem, 4.4vw, 3.3rem) !important; margin: 0 0 16px !important; }
-.sd-hero-copy .lede { font-size: clamp(1rem, 1.3vw, 1.12rem) !important; margin: 0 0 26px !important; max-width: 54ch; }
-.sd-hero-copy .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 22px !important; justify-content: flex-start !important; }
-.sd-hero-copy .hero-points { display: flex !important; flex-direction: row !important; flex-wrap: wrap; gap: 8px 20px !important; padding: 0; margin: 0; list-style: none; justify-content: flex-start !important; }
-.sd-hero-copy .hero-points li { display: inline-flex; align-items: center; gap: 8px; font-size: 0.92rem; padding: 0 !important; margin: 0 !important; }
-.sd-hero-copy .hero-points svg { width: 16px; height: 16px; flex: none; }
-.sd-hero-media {
-  position: relative;
-  margin: 0;
-  aspect-ratio: 16 / 9;
-  border-radius: 20px;
-  overflow: hidden;
-  background: #081a36;
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 30px 60px -30px rgba(0, 0, 0, 0.65);
-}
-.sd-hero-media video { display: block; width: 100%; height: 100%; object-fit: cover; }
-.sd-hero-media .hv-toggle {
-  position: absolute !important;
-  /* Bottom left: the floating contact button takes the bottom right of the screen on phones. */
-  inset: auto auto 12px 12px !important;
-  width: 40px;
-  height: 40px;
-  border-radius: 999px !important;
-}
-@media (max-width: 1023px) {
-  .sd-hero-copy { max-width: none; }
-}
+/* The home page keeps its full-width video banner as it was; only its wave now meets the amber page instead of white. */
+html:not([data-theme='dark']) .vx-hero .hero-wave { --wave-floor: var(--sd-canvas) !important; }
 
 /* ─── Sections and cards ─── */
 .section { background-color: transparent; }
@@ -435,8 +378,6 @@ html[data-theme='dark'] :is(.btn-primary, .btn-gold, .btn-amber):hover { backgro
 }
 .card p { color: var(--sd-ink-muted) !important; }
 
-/* The trust row under the home hero sits on the page, clear of the mountains. */
-.hero-trust-bar { margin-top: 28px !important; position: relative; z-index: 2; background: transparent !important; }
 .trust-num { color: var(--sd-ink) !important; }
 .trust-accent { color: var(--sd-accent) !important; }
 .trust-lbl { color: var(--sd-ink-muted) !important; }
@@ -473,9 +414,8 @@ footer a:hover { color: var(--sd-brand); }
 }
 
 /* ─── Dark: what the generated dark layer paints over ─── */
-html[data-theme='dark'] .btn-outline { background: transparent !important; color: var(--sd-ink) !important; border-color: var(--sd-line-strong) !important; }
-html[data-theme='dark'] .btn-outline:hover { color: var(--sd-brand-strong) !important; border-color: var(--sd-brand-strong) !important; }
-html[data-theme='dark'] .vx-hero,
+html[data-theme='dark'] .btn-outline:not(.vx-hero *) { background: transparent !important; color: var(--sd-ink) !important; border-color: var(--sd-line-strong) !important; }
+html[data-theme='dark'] .btn-outline:not(.vx-hero *):hover { color: var(--sd-brand-strong) !important; border-color: var(--sd-brand-strong) !important; }
 html[data-theme='dark'] .page-hero,
 html[data-theme='dark'] .foot-cta { box-shadow: inset 0 -1px 0 var(--sd-line) !important; }
 
