@@ -126,11 +126,11 @@ test.describe("Scored static website", () => {
     for (const fact of ["6 Question types", "5 + Boards supported", "9 User roles"]) expect(counts).toContain(fact);
   });
 
-  test("no page names an institution as a customer or inflates a count", async ({ page }) => {
+  test("no page names an institution as a customer, inflates a count or quotes an unmeasured speed", async ({ page }) => {
     for (const path of ["/index.html", "/about.html", "/organization.html", "/architecture.html", "/features.html"]) {
       await page.goto(path);
-      const text = await page.locator("body").innerText();
-      expect(text, path).not.toMatch(/Who Trusts|Delhi Public|Narayana|Chaitanya|Kendriya|FIITJEE|Aakash|Allen Career|50\+ Modules|100\+ Board|99\.98%/i);
+      const text = (await page.locator("body").textContent()) ?? "";
+      expect(text, path).not.toMatch(/Who Trusts|Delhi Public|Narayana|Chaitanya|Kendriya|FIITJEE|Aakash|Allen Career|50\+ Modules|100\+ Board|99\.98%|Latency 14ms|4\.2 seconds|0\.42 Seconds/i);
     }
   });
 
