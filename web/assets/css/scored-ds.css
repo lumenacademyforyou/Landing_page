@@ -1,0 +1,501 @@
+/* Scored design system for the website: the same look as the apps (school management web and phone, Campus).
+   Loaded last on every page, after theme.css, so it wins over the older layers (many of which use !important).
+   The apps' rules, carried over:
+   - A soft amber page with white cards, 1px warm-grey lines, Deep Navy ink and Lumen Blue for actions.
+   - Pill buttons; cards with 16px corners and a quiet shadow; no gradient strips.
+   - Eyebrows in Sun Amber's dark step (12px, uppercase, wide tracking) over bold navy headings.
+   - The navy panel of the sign-in pages: the emblem's sun in the corner and its mountains and road along the foot.
+   - The logo is the emblem with the wordmark, and "Technologies" set under it.
+   Dark mode is the apps' navy night. Colours come from web/src/index.css in the school management repo. */
+
+:root {
+  --sd-canvas: #fcf7ec;
+  --sd-surface: #ffffff;
+  --sd-wash: #f6efe0;
+  --sd-tint: #f8efdd;
+  --sd-line: #e6e1d6;
+  --sd-line-strong: #cfc8b8;
+  --sd-ink: #0f2e5c;
+  --sd-ink-soft: #3c4043;
+  --sd-ink-muted: #5f6368;
+  --sd-brand: #1554c9;
+  --sd-brand-strong: #1446a6;
+  --sd-brand-100: #d9e6fb;
+  --sd-brand-50: #eef4fd;
+  --sd-accent: #f9a91b;
+  --sd-accent-ink: #8f5d06;
+  --sd-panel: #0f2e5c;
+  --sd-panel-soft: rgba(217, 230, 251, 0.85);
+  --sd-radius: 16px;
+  --sd-shadow: 0 1px 2px rgba(15, 46, 92, 0.04), 0 10px 28px -18px rgba(15, 46, 92, 0.22);
+  --sd-shadow-lift: 0 2px 4px rgba(15, 46, 92, 0.05), 0 22px 40px -22px rgba(15, 46, 92, 0.3);
+  --sd-ease: cubic-bezier(0.2, 0, 0, 1);
+
+  /* The older layers read these */
+  --white: #ffffff;
+  --text: var(--sd-ink);
+  --muted: var(--sd-ink-muted);
+  --slate: var(--sd-ink-muted);
+  --line: var(--sd-line);
+  --line-cool: var(--sd-line);
+  --sky-soft: var(--sd-tint);
+  --royal: var(--sd-brand);
+  --scored-royal: var(--sd-brand);
+  --shadow-card: var(--sd-shadow);
+  --shadow-lift: var(--sd-shadow-lift);
+}
+
+html[data-theme='dark'] {
+  --sd-canvas: #081a36;
+  --sd-surface: #0c2245;
+  --sd-wash: #0a1f40;
+  --sd-tint: #0a1f40;
+  --sd-line: #1c3c68;
+  --sd-line-strong: #2b4d7c;
+  --sd-ink: #f8f4ea;
+  --sd-ink-soft: #d7dde6;
+  --sd-ink-muted: #9daac0;
+  --sd-brand: #3f7ee6;
+  --sd-brand-strong: #84abee;
+  --sd-brand-100: #11305c;
+  --sd-brand-50: #10274a;
+  --sd-accent: #ffc24d;
+  --sd-accent-ink: #ffc24d;
+  --sd-panel: #0a1f40;
+  --sd-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 10px 24px -14px rgba(0, 0, 0, 0.5);
+  --sd-shadow-lift: 0 4px 8px rgba(0, 0, 0, 0.35), 0 22px 40px -18px rgba(0, 0, 0, 0.6);
+  --white: #0c2245;
+  --line: #1c3c68;
+  --line-cool: #1c3c68;
+  --sky-soft: #0a1f40;
+  --dk-canvas: #081a36;
+  --dk-surface: #0c2245;
+  --dk-line: #1c3c68;
+  --dk-ink: #f8f4ea;
+  --dk-ink-soft: #d7dde6;
+}
+
+body {
+  background: var(--sd-canvas) !important;
+  color: var(--sd-ink-soft);
+  font-size: 16px;
+}
+:is(h1, h2, h3, h4) { color: var(--sd-ink); }
+h2 { font-weight: 700; letter-spacing: -0.02em; }
+::selection { background: var(--sd-brand-100); color: var(--sd-ink); }
+:focus-visible { outline: 3px solid var(--sd-brand); outline-offset: 2px; }
+
+/* The progress line reads as the apps' brand bar: one colour, no glow. */
+.ng-scroll-progress { background: var(--sd-brand) !important; box-shadow: none !important; height: 2px !important; }
+
+/* ─── Logo: emblem, wordmark, and "Technologies" under the wordmark ─── */
+.brand { display: inline-flex; align-items: center; text-decoration: none; }
+.brand-lockup { display: inline-flex; align-items: center; gap: 10px; line-height: 1; }
+/* The older layers size every image in the header's logo link (68px, rounded); these win over them. */
+.site-header .brand .brand-icon,
+.login-modal-brand .brand-icon,
+.foot-brand-link .brand-icon { width: 40px !important; height: 40px !important; flex: none; border-radius: 0 !important; transform: none !important; filter: none !important; }
+.brand-words { display: inline-flex; flex-direction: column; align-items: flex-start; }
+.site-header .brand .brand-word,
+.login-modal-brand .brand-word,
+.foot-brand-link .brand-word { display: block; height: 26px !important; width: auto !important; max-width: none !important; border-radius: 0 !important; transform: none !important; filter: none !important; }
+.site-header .brand .brand-word.on-dark,
+.login-modal-brand .brand-word.on-dark,
+.foot-brand-link .brand-word.on-dark { display: none !important; }
+html[data-theme='dark'] .site-header .brand .brand-word.on-light,
+html[data-theme='dark'] .login-modal-brand .brand-word.on-light,
+html[data-theme='dark'] .foot-brand-link .brand-word.on-light { display: none !important; }
+html[data-theme='dark'] .site-header .brand .brand-word.on-dark,
+html[data-theme='dark'] .login-modal-brand .brand-word.on-dark,
+html[data-theme='dark'] .foot-brand-link .brand-word.on-dark { display: block !important; }
+.brand-sub {
+  margin-top: 3px;
+  padding-left: 2px;
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--sd-ink-muted);
+}
+.foot-brand-link .brand-lockup-lg .brand-icon { width: 56px !important; height: 56px !important; }
+.foot-brand-link .brand-lockup-lg .brand-word { height: 34px !important; }
+.brand-lockup-lg .brand-sub { font-size: 11px; margin-top: 4px; }
+.foot-brand-link { display: inline-flex; text-decoration: none; margin-bottom: 12px; border-radius: 12px; }
+
+/* ─── Header: the apps' top bar, the page showing through ─── */
+.site-header,
+.site-header.scrolled {
+  background: color-mix(in srgb, var(--sd-canvas) 86%, transparent) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  backdrop-filter: blur(14px) saturate(160%);
+  border-bottom: 1px solid var(--sd-line) !important;
+  box-shadow: none !important;
+}
+.site-header.scrolled { box-shadow: 0 8px 24px -20px rgba(15, 46, 92, 0.35) !important; }
+.nav-links { gap: 2px !important; }
+.nav-links > li > a,
+.menu-btn {
+  color: var(--sd-ink-soft) !important;
+  font-weight: 500 !important;
+  font-size: 0.92rem !important;
+  padding: 8px 14px !important;
+  border-radius: 999px !important;
+  border: 0 !important;
+  transition: background-color 0.2s var(--sd-ease), color 0.2s var(--sd-ease) !important;
+}
+.nav-links > li > a:hover,
+.menu-btn:hover,
+.menu-btn[aria-expanded='true'] {
+  color: var(--sd-ink) !important;
+  background: var(--sd-wash) !important;
+}
+/* The page you are on: the apps' bottom-bar pill */
+.nav-links > li > a.active,
+.nav-links > li > a[aria-current='page'],
+.menu-btn.active {
+  color: var(--sd-brand-strong) !important;
+  background: var(--sd-brand-100) !important;
+  font-weight: 600 !important;
+  border: 0 !important;
+}
+.theme-btn,
+.nav-toggle,
+.menu-toggle {
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 999px !important;
+}
+.btn-login {
+  border-radius: 999px !important;
+  border: 1px solid var(--sd-line-strong) !important;
+  color: var(--sd-ink) !important;
+  background: var(--sd-surface) !important;
+  font-weight: 600 !important;
+}
+.btn-login:hover { border-color: var(--sd-brand) !important; color: var(--sd-brand) !important; }
+.dropdown,
+.mega-dropdown,
+.mobile-menu {
+  background: var(--sd-surface) !important;
+  border: 1px solid var(--sd-line) !important;
+  border-radius: var(--sd-radius) !important;
+  box-shadow: var(--sd-shadow-lift) !important;
+}
+
+/* ─── Buttons: pills ─── */
+.btn {
+  border-radius: 999px !important;
+  border-width: 1px !important;
+  min-height: 46px;
+  padding: 0 22px;
+  font-weight: 600 !important;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  box-shadow: none !important;
+  transition: background-color 0.2s var(--sd-ease), border-color 0.2s var(--sd-ease), color 0.2s var(--sd-ease), transform 0.2s var(--sd-ease) !important;
+}
+.btn-sm { min-height: 40px; padding: 0 18px; font-size: 0.9rem; }
+.btn:active { transform: scale(0.98); }
+.btn-primary,
+.btn-gold,
+.btn-amber {
+  background: var(--sd-brand) !important;
+  color: #fff !important;
+  border-color: transparent !important;
+}
+.btn-primary:hover,
+.btn-gold:hover,
+.btn-amber:hover { background: var(--sd-brand-strong) !important; }
+html[data-theme='dark'] :is(.btn-primary, .btn-gold, .btn-amber):hover { background: #2a68d6 !important; }
+.btn-outline {
+  background: var(--sd-surface) !important;
+  color: var(--sd-ink) !important;
+  border-color: var(--sd-line-strong) !important;
+}
+.btn-outline:hover { border-color: var(--sd-brand) !important; color: var(--sd-brand) !important; }
+
+/* ─── The navy panel: every page's hero, as the apps' sign-in draws it ─── */
+.vx-hero,
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--sd-panel) !important;
+  color: #fff;
+}
+.page-hero::after,
+.page-hero::before,
+.vx-hero::before,
+.vx-hero::after { display: none !important; }
+.page-hero { padding-bottom: clamp(132px, 15vw, 196px) !important; }
+.vx-hero > .wrap,
+.page-hero > .wrap,
+.page-hero > :not(.sd-decor) { position: relative; z-index: 1; }
+
+.sd-decor { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+.sd-sun { position: absolute; top: 0; right: 0; width: 10rem; height: 10rem; }
+.sd-mountains {
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 16rem;
+  height: auto;
+}
+@media (min-width: 1024px) {
+  .sd-sun { width: 22rem; height: 22rem; }
+  .sd-mountains { max-width: 34rem; }
+}
+.sd-ray { stroke: #fbb52e; stroke-width: 3; stroke-linecap: round; animation: sdRayWave 3.6s ease-in-out infinite; }
+.sd-mote { fill: #ffdc8f; opacity: 0; animation: sdMote 7s ease-out infinite; }
+@keyframes sdRayWave {
+  0%, 100% { transform: translateX(0); opacity: 0.7; }
+  50% { transform: translateX(7px); opacity: 0.32; }
+}
+@keyframes sdMote {
+  0% { transform: translateX(0); opacity: 0; }
+  20% { opacity: 0.8; }
+  100% { transform: translateX(130px); opacity: 0; }
+}
+
+.vx-hero h1,
+.vx-hero #hero-title,
+.page-hero h1 {
+  color: #fff !important;
+  text-shadow: none !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.025em !important;
+  line-height: 1.12 !important;
+}
+.vx-hero .hl,
+.page-hero .hl,
+.vx-hero h1 .hl,
+.page-hero h1 .hl {
+  color: #ffc24d !important;
+  text-shadow: none !important;
+  background: none !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+.vx-hero .lede,
+.page-hero .lede,
+.page-hero p:not([class*='badge']) { color: var(--sd-panel-soft) !important; }
+.vx-hero .hero-points li { color: var(--sd-panel-soft) !important; }
+.vx-hero .hero-points svg { color: #ffc24d !important; }
+.page-hero .crumbs,
+.page-hero .crumbs span,
+.page-hero .crumbs a { color: var(--sd-panel-soft) !important; }
+.page-hero .crumbs a:hover { color: #fff !important; }
+
+/* On the panel the strong action is Sun Amber with navy type, and the other a hairline outline. */
+.vx-hero :is(.btn-primary, .btn-gold),
+.page-hero :is(.btn-primary, .btn-gold),
+.foot-cta :is(.btn-primary, .btn-gold) {
+  background: #f9a91b !important;
+  color: #0f2e5c !important;
+}
+.vx-hero :is(.btn-primary, .btn-gold):hover,
+.page-hero :is(.btn-primary, .btn-gold):hover,
+.foot-cta :is(.btn-primary, .btn-gold):hover { background: #ffc24d !important; }
+.vx-hero :is(.btn-outline, .btn-ghost-light),
+.page-hero :is(.btn-outline, .btn-ghost-light),
+.foot-cta :is(.btn-outline, .btn-ghost-light) {
+  background: transparent !important;
+  color: #fff !important;
+  border-color: rgba(255, 255, 255, 0.4) !important;
+}
+.vx-hero :is(.btn-outline, .btn-ghost-light):hover,
+.page-hero :is(.btn-outline, .btn-ghost-light):hover,
+.foot-cta :is(.btn-outline, .btn-ghost-light):hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: #fff !important;
+}
+
+/* Eyebrows: "WELCOME BACK" in the apps */
+.future-badge,
+.future-badge.dark {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 8px;
+  padding: 0 !important;
+  margin-bottom: 14px;
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  color: var(--sd-accent-ink) !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+.future-badge .pulse-dot { background: currentColor !important; box-shadow: none !important; width: 6px; height: 6px; }
+.vx-hero .future-badge,
+.page-hero .future-badge { color: #ffc24d !important; }
+
+/* The home hero: the words beside the product video in a frame */
+.vx-hero { min-height: 0 !important; display: block !important; padding: 0 !important; }
+.sd-hero-grid {
+  display: grid;
+  gap: 36px;
+  align-items: center;
+  padding-top: clamp(40px, 7vw, 88px);
+  padding-bottom: clamp(140px, 16vw, 210px);
+}
+@media (min-width: 1024px) {
+  .sd-hero-grid { grid-template-columns: 1.02fr 1fr; gap: 56px; }
+}
+.sd-hero-copy { max-width: 620px; }
+.sd-hero-copy h1 { font-size: clamp(2rem, 4.4vw, 3.3rem) !important; margin: 0 0 16px !important; }
+.sd-hero-copy .lede { font-size: clamp(1rem, 1.3vw, 1.12rem) !important; margin: 0 0 26px !important; max-width: 54ch; }
+.sd-hero-copy .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 22px !important; justify-content: flex-start !important; }
+.sd-hero-copy .hero-points { display: flex !important; flex-direction: row !important; flex-wrap: wrap; gap: 8px 20px !important; padding: 0; margin: 0; list-style: none; justify-content: flex-start !important; }
+.sd-hero-copy .hero-points li { display: inline-flex; align-items: center; gap: 8px; font-size: 0.92rem; padding: 0 !important; margin: 0 !important; }
+.sd-hero-copy .hero-points svg { width: 16px; height: 16px; flex: none; }
+.sd-hero-media {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 16 / 9;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #081a36;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14), 0 30px 60px -30px rgba(0, 0, 0, 0.65);
+}
+.sd-hero-media video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.sd-hero-media .hv-toggle {
+  position: absolute !important;
+  /* Bottom left: the floating contact button takes the bottom right of the screen on phones. */
+  inset: auto auto 12px 12px !important;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px !important;
+}
+@media (max-width: 1023px) {
+  .sd-hero-copy { max-width: none; }
+}
+
+/* ─── Sections and cards ─── */
+.section { background-color: transparent; }
+.tint,
+.section.tint { background: var(--sd-tint) !important; }
+.sub { color: var(--sd-ink-soft) !important; font-weight: 500 !important; }
+
+.card,
+.fbox,
+.feature-card,
+.service,
+.svc-card,
+.why-card,
+.plan:not(.featured),
+.step,
+.panel,
+.arch-card,
+.contact-card,
+.error-card,
+.org-company-card,
+.org-member-card,
+.org-lead-card,
+.org-founder-card,
+.roi-metric-tile,
+.mig-result-tile,
+.eval-tab-card,
+.trust-grid,
+.count,
+.faq details,
+.faq-item {
+  background: var(--sd-surface) !important;
+  border: 1px solid var(--sd-line) !important;
+  border-radius: var(--sd-radius) !important;
+  box-shadow: var(--sd-shadow) !important;
+}
+.card:hover,
+.fbox:hover,
+.feature-card:hover,
+.service:hover,
+.svc-card:hover,
+.why-card:hover,
+.plan:hover,
+.step:hover,
+.arch-card:hover {
+  transform: translateY(-2px) !important;
+  border-color: var(--sd-line-strong) !important;
+  box-shadow: var(--sd-shadow-lift) !important;
+}
+/* The coloured strips across the tops of cards are not part of the apps' language. */
+.count { border-top-width: 1px !important; }
+.card::before,
+.fbox::before,
+.feature-card::before,
+.svc-card::before,
+.plan::before { display: none !important; }
+.card .ic {
+  background: var(--sd-brand-50) !important;
+  color: var(--sd-brand) !important;
+  border-radius: 12px !important;
+}
+.card p { color: var(--sd-ink-muted) !important; }
+
+/* The trust row under the home hero sits on the page, clear of the mountains. */
+.hero-trust-bar { margin-top: 28px !important; position: relative; z-index: 2; background: transparent !important; }
+.trust-num { color: var(--sd-ink) !important; }
+.trust-accent { color: var(--sd-accent) !important; }
+.trust-lbl { color: var(--sd-ink-muted) !important; }
+.trust-sep { background: var(--sd-line) !important; }
+
+/* ─── Footer ─── */
+footer {
+  background: var(--sd-surface) !important;
+  border-top: 1px solid var(--sd-line);
+  color: var(--sd-ink-soft);
+}
+footer h2 { color: var(--sd-ink) !important; }
+footer a { color: var(--sd-ink-soft); }
+footer a:hover { color: var(--sd-brand); }
+.foot-cta {
+  position: relative;
+  overflow: hidden;
+  background: var(--sd-panel) !important;
+  border-radius: 24px !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+.foot-cta h2 { color: #fff !important; }
+.foot-cta p { color: var(--sd-panel-soft) !important; }
+
+.floating-chat-btn {
+  width: 52px !important;
+  height: 52px !important;
+  border-radius: 999px !important;
+  background: var(--sd-brand) !important;
+  color: #fff !important;
+  border: 0 !important;
+  box-shadow: 0 12px 28px -12px rgba(15, 46, 92, 0.55) !important;
+}
+
+/* ─── Dark: what the generated dark layer paints over ─── */
+html[data-theme='dark'] .btn-outline { background: transparent !important; color: var(--sd-ink) !important; border-color: var(--sd-line-strong) !important; }
+html[data-theme='dark'] .btn-outline:hover { color: var(--sd-brand-strong) !important; border-color: var(--sd-brand-strong) !important; }
+html[data-theme='dark'] .vx-hero,
+html[data-theme='dark'] .page-hero,
+html[data-theme='dark'] .foot-cta { box-shadow: inset 0 -1px 0 var(--sd-line) !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .sd-ray, .sd-mote { animation: none !important; }
+  .sd-mote { display: none; }
+  .card:hover, .fbox:hover, .feature-card:hover, .service:hover, .svc-card:hover, .why-card:hover, .plan:hover, .step:hover, .arch-card:hover { transform: none !important; }
+}
+
+/* The sign-in dialog: an app sheet */
+.login-modal-box {
+  background: var(--sd-surface) !important;
+  border: 1px solid var(--sd-line) !important;
+  border-radius: 24px !important;
+  box-shadow: var(--sd-shadow-lift) !important;
+}
+.login-modal-box :is(input, select) {
+  border-radius: 12px !important;
+  border: 1px solid var(--sd-line-strong) !important;
+  min-height: 46px;
+}
+.login-modal-box :is(input, select):focus { border-color: var(--sd-brand) !important; box-shadow: 0 0 0 3px var(--sd-brand-100) !important; }
+.login-modal-box button[type='submit'] { border-radius: 999px !important; background: var(--sd-brand) !important; color: #fff !important; }

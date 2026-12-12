@@ -51,9 +51,6 @@ html[data-theme='dark'] body { background: var(--dk-canvas); color: var(--dk-ink
 html[data-theme='dark'] :is(h1, h2, h3, h4, h5, h6) { color: var(--dk-ink); }
 html[data-theme='dark'] a:not([class]) { color: var(--dk-link); }
 
-/* The banner logo is a JPEG on white: theme.js swaps it for the reversed wordmark. The footer keeps its white card. */
-html[data-theme='dark'] .brand-logo-img { border-radius: 0 !important; height: 44px !important; margin: 12px 0; }
-html[data-theme='dark'] .foot-logo-card { background: #fff !important; }
 
 /* Inline styles the pages set for light grounds */
 html[data-theme='dark'] [style*="color:#64748b"], html[data-theme='dark'] [style*="color: #64748b"],

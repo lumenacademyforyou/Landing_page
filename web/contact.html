@@ -65,6 +65,7 @@
 <link rel="stylesheet" href="assets/css/fixes.css">
 <link rel="stylesheet" href="assets/css/dark.css">
 <link rel="stylesheet" href="assets/css/theme.css">
+<link rel="stylesheet" href="assets/css/scored-ds.css">
 </head>
 <body>
 <div class="ng-scroll-progress" aria-hidden="true"></div>
@@ -83,8 +84,15 @@
 <header class="site-header">
   <div class="wrap">
     <nav class="nav" aria-label="Main">
-      <a class="brand" href="index.html" aria-label="Scored home">
-        <img src="assets/scored-banner-logo.jpg" alt="Scored Technologies" class="brand-logo-img" width="485" height="240">
+      <a class="brand" href="index.html" aria-label="Scored Technologies, home">
+        <span class="brand-lockup">
+          <img src="assets/brand/scored-icon.png" alt="" class="brand-icon" width="96" height="96">
+          <span class="brand-words">
+            <img src="assets/brand/scored-wordmark.png" alt="" class="brand-word on-light" width="290" height="80">
+            <img src="assets/brand/scored-wordmark-reversed.png" alt="" class="brand-word on-dark" width="290" height="80">
+            <span class="brand-sub">Technologies</span>
+          </span>
+        </span>
       </a>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
@@ -338,19 +346,15 @@
 
 <main id="main">
   <section class="page-hero" aria-labelledby="page-title">
+    <div class="sd-decor" aria-hidden="true">
+      <svg class="sd-sun" viewBox="0 0 320 320" focusable="false"><defs><radialGradient id="sd-glow"><stop offset="0%" stop-color="#ffc24d" stop-opacity=".16"/><stop offset="100%" stop-color="#ffc24d" stop-opacity="0"/></radialGradient><radialGradient id="sd-disc" cx="30%" cy="70%"><stop offset="0%" stop-color="#ffdc8f"/><stop offset="100%" stop-color="#fbb52e"/></radialGradient></defs><circle cx="320" cy="0" r="150" fill="url(#sd-glow)"/><circle cx="320" cy="0" r="74" fill="url(#sd-disc)"/><g transform="translate(320 0) rotate(98)"><line class="sd-ray" x1="94" y1="0" x2="116" y2="0" style="animation-delay:0.0s"/></g><g transform="translate(320 0) rotate(112)"><line class="sd-ray" x1="94" y1="0" x2="116" y2="0" style="animation-delay:0.3s"/></g><g transform="translate(320 0) rotate(126)"><line class="sd-ray" x1="94" y1="0" x2="116" y2="0" style="animation-delay:0.6s"/></g><g transform="translate(320 0) rotate(140)"><line class="sd-ray" x1="94" y1="0" x2="116" y2="0" style="animation-delay:0.9s"/></g><g transform="translate(320 0) rotate(154)"><line class="sd-ray" x1="94" y1="0" x2="116" y2="0" style="animation-delay:1.2s"/></g><g transform="translate(320 0) rotate(168)"><line class="sd-ray" x1="94" y1="0" x2="116" y2="0" style="animation-delay:1.5s"/></g><g transform="translate(320 0) rotate(104)"><circle class="sd-mote" cx="100" cy="0" r="1.8" style="animation-delay:0s;animation-duration:7s"/></g><g transform="translate(320 0) rotate(120)"><circle class="sd-mote" cx="100" cy="0" r="1.8" style="animation-delay:2.5s;animation-duration:8s"/></g><g transform="translate(320 0) rotate(133)"><circle class="sd-mote" cx="100" cy="0" r="1.8" style="animation-delay:5s;animation-duration:6.5s"/></g><g transform="translate(320 0) rotate(147)"><circle class="sd-mote" cx="100" cy="0" r="1.8" style="animation-delay:1.2s;animation-duration:7.5s"/></g><g transform="translate(320 0) rotate(161)"><circle class="sd-mote" cx="100" cy="0" r="1.8" style="animation-delay:3.8s;animation-duration:8.5s"/></g><g transform="translate(320 0) rotate(172)"><circle class="sd-mote" cx="100" cy="0" r="1.8" style="animation-delay:6s;animation-duration:7s"/></g></svg>
+      <svg class="sd-mountains" viewBox="0 0 600 160" focusable="false"><defs><linearGradient id="sd-teal" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#67dde3"/><stop offset="100%" stop-color="#0e9aa3"/></linearGradient><linearGradient id="sd-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4f84e0"/><stop offset="100%" stop-color="#1554c9"/></linearGradient><linearGradient id="sd-navy" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1446a6"/><stop offset="100%" stop-color="#133b85"/></linearGradient></defs><path d="M0 160 L170 28 L340 160 Z" fill="url(#sd-teal)"/><path d="M170 28 L120 160 L0 160 Z" fill="#a3ecef" fill-opacity=".18"/><path d="M290 160 L450 40 L600 160 Z" fill="url(#sd-blue)"/><path d="M180 160 L300 66 L420 160 Z" fill="url(#sd-navy)"/><path d="M232 160 C286 140 218 122 280 100 C294 92 298 82 300 72 C303 84 302 96 292 106 C246 126 322 140 292 160 Z" fill="#fff8e8"/></svg>
+    </div>
     <div class="grid-bg" aria-hidden="true"></div>
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact Us</span></nav>
       <h1 id="page-title">Talk to <span class="hl">Scored</span></h1>
       <p class="lede">Book a demo, ask for a quote or get help with your institute's setup. We reply within one working day.</p>
-    </div>
-    <div class="hero-wave" aria-hidden="true" style="--wave-floor:#FFFFFF">
-      <svg viewBox="0 0 1440 160" preserveAspectRatio="none" focusable="false">
-        <path d="M0,70 C240,18 480,22 720,60 C960,98 1200,112 1440,48 L1440,160 L0,160 Z" fill="#6CC6EE" fill-opacity=".38"/>
-        <path d="M0,102 C260,58 520,70 760,100 C1000,130 1220,122 1440,80 L1440,160 L0,160 Z" fill="#1E73D8" fill-opacity=".78"/>
-        <path d="M0,98 C260,54 520,66 760,96 C1000,126 1220,118 1440,76" fill="none" stroke="#F5C24B" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
-        <path d="M0,136 C300,110 600,118 900,138 C1150,155 1320,150 1440,128 L1440,160 L0,160 Z" fill="var(--wave-floor)"/>
-      </svg>
     </div>
   </section>
 
@@ -399,10 +403,16 @@
     </div>
     <div class="foot-grid vx">
       <div class="foot-brand">
-        <a class="foot-logo-card" href="index.html" aria-label="Scored home">
-          <img src="assets/scored-logo-square.jpg" alt="Scored" class="foot-logo-img" width="480" height="466" loading="lazy">
+        <a class="foot-brand-link" href="index.html" aria-label="Scored Technologies, home">
+        <span class="brand-lockup brand-lockup-lg">
+          <img src="assets/brand/scored-icon.png" alt="" class="brand-icon" width="96" height="96" loading="lazy">
+          <span class="brand-words">
+            <img src="assets/brand/scored-wordmark.png" alt="" class="brand-word on-light" width="290" height="80" loading="lazy">
+            <img src="assets/brand/scored-wordmark-reversed.png" alt="" class="brand-word on-dark" width="290" height="80" loading="lazy">
+            <span class="brand-sub">Technologies</span>
+          </span>
+        </span>
         </a>
-        <h3 style="font-size:1.15rem;font-weight:700;color:var(--navy,#0B2545);margin:4px 0 0;">Scored Technologies</h3>
         <p class="about">Streamline your institute with Scored: AI-enabled institute management and CBT exams, all-in-one and ready to go.</p>
       </div>
       <nav aria-label="Quick links">

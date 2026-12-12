@@ -181,4 +181,32 @@ test.describe("Scored static website", () => {
     expect(state).toEqual({ paused: true, autoplay: false });
     await context.close();
   });
+
+  /* The apps' logo: the emblem and the wordmark with "Technologies" set under it, the cut that fits the theme. */
+  test("every page wears the Scored lockup with Technologies under the wordmark", async ({ page }) => {
+    for (const theme of ["light", "dark"]) {
+      await page.addInitScript((t) => localStorage.setItem("scored-theme", t), theme);
+      for (const path of everyPage) {
+        await page.goto(path);
+        const lockup = page.locator(".site-header .brand .brand-lockup");
+        const word = lockup.locator(`.brand-word.${theme === "dark" ? "on-dark" : "on-light"}`);
+        await expect(word, `${path} ${theme} wordmark`).toBeVisible();
+        await expect(lockup.locator(`.brand-word.${theme === "dark" ? "on-light" : "on-dark"}`)).toBeHidden();
+        const sub = lockup.locator(".brand-sub");
+        await expect(sub).toHaveText("Technologies");
+        const [w, t] = [await word.boundingBox(), await sub.boundingBox()];
+        expect(t.y, `${path}: Technologies sits under the wordmark`).toBeGreaterThanOrEqual(w.y + w.height - 2);
+        expect(w.height, `${path}: the wordmark is header-sized`).toBeLessThanOrEqual(32);
+      }
+    }
+  });
+
+  test("no page scrolls sideways on a phone", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    for (const path of everyPage) {
+      await page.goto(path);
+      const wide = await page.evaluate(() => document.documentElement.scrollWidth);
+      expect(wide, `${path} is ${wide}px wide`).toBeLessThanOrEqual(390);
+    }
+  });
 });

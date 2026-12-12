@@ -1,19 +1,15 @@
 // Theme switch for the site. The inline snippet in each page's <head> applies the saved choice before first paint;
-// this adds the button to the header, swaps the logo cut, and follows the device when no choice is saved.
+// this adds the button to the header and follows the device when no choice is saved. The logo's two cuts are both in
+// the page; scored-ds.css shows the one that fits the theme.
 (function () {
   var KEY = 'scored-theme';
   var root = document.documentElement;
   var media = window.matchMedia('(prefers-color-scheme: dark)');
-  var LOGO_DARK = 'assets/brand/scored-wordmark-reversed.png';
 
   function apply(theme) {
     root.dataset.theme = theme;
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute('content', theme === 'dark' ? '#081a36' : '#0F2E5C');
-    document.querySelectorAll('.brand-logo-img').forEach(function (img) {
-      if (!img.dataset.lightSrc) img.dataset.lightSrc = img.getAttribute('src');
-      img.setAttribute('src', theme === 'dark' ? LOGO_DARK : img.dataset.lightSrc);
-    });
     var btn = document.querySelector('.theme-btn');
     if (btn) btn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
   }
