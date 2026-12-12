@@ -112,15 +112,26 @@ test.describe("Scored static website", () => {
     await expect(dialog).toBeHidden();
   });
 
-  test("home page contains verified trust metrics row", async ({ page }) => {
+  test("home page trust row states only figures the site backs up elsewhere", async ({ page }) => {
+    // It once read "50+ modules", "100% secure" and "100+ boards" while the features page counts twelve modules.
     await page.goto("/index.html");
-
     const trustBar = page.locator(".hero-trust-bar");
     await expect(trustBar).toBeVisible();
-    await expect(trustBar).toContainText("50+ Integrated Modules");
-    await expect(trustBar).toContainText("100% Secure CBT Engine");
-    await expect(trustBar).toContainText("Academic & Admin Roles");
-    await expect(trustBar).toContainText("100+ Board Compliant");
+    const row = (await trustBar.innerText()).replace(/\s+/g, " ");
+    expect(row).toContain("12 Integrated modules");
+    expect(row).toContain("6 CBT question types");
+    expect(row).toContain("9 User roles");
+    expect(row).toContain("5+ Boards supported");
+    const counts = (await page.locator(".count").allInnerTexts()).join(" ").replace(/\s+/g, " ");
+    for (const fact of ["6 Question types", "5 + Boards supported", "9 User roles"]) expect(counts).toContain(fact);
+  });
+
+  test("no page names an institution as a customer or inflates a count", async ({ page }) => {
+    for (const path of ["/index.html", "/about.html", "/organization.html", "/architecture.html", "/features.html"]) {
+      await page.goto(path);
+      const text = await page.locator("body").innerText();
+      expect(text, path).not.toMatch(/Who Trusts|Delhi Public|Narayana|Chaitanya|Kendriya|FIITJEE|Aakash|Allen Career|50\+ Modules|100\+ Board|99\.98%/i);
+    }
   });
 
   test("why.html has all-caps heading for student lifecycle", async ({ page }) => {
