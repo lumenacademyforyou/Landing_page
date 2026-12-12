@@ -193,7 +193,8 @@ test.describe("Scored static website", () => {
     await context.close();
   });
 
-  /* The apps' logo: the emblem and the wordmark with "Technologies" set under it, the cut that fits the theme. */
+  /* The apps' logo: the emblem and the wordmark, whose artwork sets TECHNOLOGIES under the word (290 x 106; the word
+     alone was 290 x 80), in the cut that fits the theme. The same lockup heads every Scored app. */
   test("every page wears the Scored lockup with Technologies under the wordmark", async ({ page }) => {
     for (const theme of ["light", "dark"]) {
       await page.addInitScript((t) => localStorage.setItem("scored-theme", t), theme);
@@ -203,11 +204,11 @@ test.describe("Scored static website", () => {
         const word = lockup.locator(`.brand-word.${theme === "dark" ? "on-dark" : "on-light"}`);
         await expect(word, `${path} ${theme} wordmark`).toBeVisible();
         await expect(lockup.locator(`.brand-word.${theme === "dark" ? "on-light" : "on-dark"}`)).toBeHidden();
-        const sub = lockup.locator(".brand-sub");
-        await expect(sub).toHaveText("Technologies");
-        const [w, t] = [await word.boundingBox(), await sub.boundingBox()];
-        expect(t.y, `${path}: Technologies sits under the wordmark`).toBeGreaterThanOrEqual(w.y + w.height - 2);
-        expect(w.height, `${path}: the wordmark is header-sized`).toBeLessThanOrEqual(32);
+        const art = await word.evaluate((img) => [img.naturalWidth, img.naturalHeight]);
+        expect(art, `${path}: the wordmark is the lockup with TECHNOLOGIES`).toEqual([290, 106]);
+        const h = (await word.boundingBox()).height;
+        expect(h, `${path}: the wordmark is header-sized`).toBeLessThanOrEqual(40);
+        expect(h, `${path}: big enough to read TECHNOLOGIES`).toBeGreaterThanOrEqual(32);
       }
     }
   });

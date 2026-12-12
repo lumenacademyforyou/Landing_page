@@ -96,10 +96,11 @@ h2 { font-weight: 700; letter-spacing: -0.02em; }
 .site-header .brand .brand-icon,
 .login-modal-brand .brand-icon,
 .foot-brand-link .brand-icon { width: 40px !important; height: 40px !important; flex: none; border-radius: 0 !important; transform: none !important; filter: none !important; }
+/* The wordmark artwork sets TECHNOLOGIES under the word (290 x 106), so it is a third taller than the word alone. */
 .brand-words { display: inline-flex; flex-direction: column; align-items: flex-start; }
 .site-header .brand .brand-word,
 .login-modal-brand .brand-word,
-.foot-brand-link .brand-word { display: block; height: 26px !important; width: auto !important; max-width: none !important; border-radius: 0 !important; transform: none !important; filter: none !important; }
+.foot-brand-link .brand-word { display: block; height: 35px !important; width: auto !important; max-width: none !important; border-radius: 0 !important; transform: none !important; filter: none !important; }
 .site-header .brand .brand-word.on-dark,
 .login-modal-brand .brand-word.on-dark,
 .foot-brand-link .brand-word.on-dark { display: none !important; }
@@ -109,18 +110,8 @@ html[data-theme='dark'] .foot-brand-link .brand-word.on-light { display: none !i
 html[data-theme='dark'] .site-header .brand .brand-word.on-dark,
 html[data-theme='dark'] .login-modal-brand .brand-word.on-dark,
 html[data-theme='dark'] .foot-brand-link .brand-word.on-dark { display: block !important; }
-.brand-sub {
-  margin-top: 3px;
-  padding-left: 2px;
-  font-size: 9.5px;
-  font-weight: 600;
-  letter-spacing: 0.34em;
-  text-transform: uppercase;
-  color: var(--sd-ink-muted);
-}
 .foot-brand-link .brand-lockup-lg .brand-icon { width: 56px !important; height: 56px !important; }
-.foot-brand-link .brand-lockup-lg .brand-word { height: 34px !important; }
-.brand-lockup-lg .brand-sub { font-size: 11px; margin-top: 4px; }
+.foot-brand-link .brand-lockup-lg .brand-word { height: 45px !important; }
 .foot-brand-link { display: inline-flex; text-decoration: none; margin-bottom: 12px; border-radius: 12px; }
 
 /* ─── Header: the apps' top bar, the page showing through ─── */
@@ -508,7 +499,7 @@ html[data-theme='dark'] .foot-cta { box-shadow: inset 0 -1px 0 var(--sd-line) !i
 html[data-theme='dark'] .hero-card { box-shadow: 0 0 0 1px #1c3c68, 0 30px 60px -30px rgba(0, 0, 0, 0.7); }
 @keyframes hcRise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 .hc-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.hc-top img { height: 30px; width: auto; }
+.hc-top img { height: 40px; width: auto; }
 .hc-chip { font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, 0.12); }
 .hc-id { display: flex; align-items: center; gap: 14px; }
 .hc-mark {
