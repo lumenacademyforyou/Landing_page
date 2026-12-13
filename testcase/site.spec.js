@@ -134,6 +134,19 @@ test.describe("Scored static website", () => {
     }
   });
 
+  // None of the apps has these: no certification or empanelment is held, no webcam or face capture, no second-screen
+  // or gaze detection, no Safe Exam Browser support, and hosting in India is a decision not yet carried out. What the
+  // apps do have (full-screen lockdown, tab-switch and copy-paste detection, DPDP consent, the audit log) is said instead.
+  test("no page claims a certification, hosting or proctoring feature the apps do not have", async ({ page }) => {
+    for (const { path } of pages) {
+      await page.goto(path);
+      const text = (await page.locator("body").textContent()) ?? "";
+      expect(text, path).not.toMatch(/MeitY|Sovereign Cloud|ISO 27001|CERT-In|Safe Exam Browser|\bSEB\b|Face ID|webcam|Second Screen|Gaze Detection/i);
+    }
+    await page.goto("/organization.html");
+    await expect(page.getByText("DPDP Act 2023 consent & data rights")).toBeVisible();
+  });
+
   test("why.html has all-caps heading for student lifecycle", async ({ page }) => {
     await page.goto("/why.html");
 
