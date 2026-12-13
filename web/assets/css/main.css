@@ -242,7 +242,7 @@ table{border-collapse:collapse;width:100%}
 .mq-boards li span{font-weight:600;color:var(--muted)}
 .mq-modules{background:var(--white);padding:26px 0;border-top:1px solid var(--line-cool);border-bottom:1px solid var(--line-cool);--speed:48s}
 .mq-modules li{gap:34px;padding-right:34px;color:var(--navy);font-weight:800;font-size:clamp(1.5rem,3vw,2.3rem);letter-spacing:-0.02em}
-.mq-modules li:nth-child(even){color:var(--teal)}
+.mq-modules li:nth-child(even){color:var(--teal-text,#0A7378)}
 .mq-modules .star{width:26px;height:26px}
 .mq-tagline{padding:clamp(28px,4vw,44px) 0;--speed:60s;background:var(--white)}
 .mq-tagline li{gap:40px;padding-right:40px;font-weight:800;font-size:clamp(2.6rem,7vw,5.4rem);letter-spacing:-0.04em;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--teal)}
@@ -1058,7 +1058,7 @@ h1,h2,h3,.brand b,.page-hero h1,.head h2,.vx-head h2,.count b,.card h3,.fbox h2,
   border-radius: 999px;
   background: #EAF5FC;
   border: 1px solid rgba(18, 194, 201, 0.25);
-  color: var(--teal-2, #0FA8AE);
+  color: var(--teal-text, #0A7378);
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.04em;

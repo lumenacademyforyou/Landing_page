@@ -571,7 +571,7 @@
           <h2 style="font-size:clamp(1.9rem, 3.2vw, 2.5rem);font-weight:700;color:#0F2E5C;margin-bottom:12px;">
             Comprehensive Academic Architecture
           </h2>
-          <p style="font-size:1.05rem;color:#64748b;line-height:1.6;">
+          <p style="font-size:1.05rem;color:var(--sd-ink-muted);line-height:1.6;">
             Explore Scored's end-to-end institutional capabilities—engineered for scale, examination security, and seamless compliance across all academic departments.
           </p>
         </div>
@@ -1267,73 +1267,6 @@
     }
   } else { offscreen = false; schedule(); }
 
-  /* Demo pop-up */
-  /* Demo popup disabled for now */
-    /* Demo pop-up & lead submission */
-  var dlg = document.getElementById("demo");
-  var form = document.getElementById("demo-form");
-  var success = document.getElementById("demo-success");
-  var title = document.getElementById("demo-title");
-  var intro = document.getElementById("demo-intro");
-  var plan = document.getElementById("f-plan");
-  var opener = null;
-  function closeDemo(){ if (dlg && dlg.open) dlg.close(); }
-
-  function phoneOk(v){ return /^(\+?91)?[6-9]\d{9}$/.test(v.replace(/[\s-]/g,"")); }
-  function emailOk(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()); }
-
-  if (form) {
-    form.addEventListener("submit", function(e){
-      e.preventDefault();
-      var checks = [
-        ["f-school", function(v){ return v.trim().length > 1; }],
-        ["f-name", function(v){ return v.trim().length > 1; }],
-        ["f-role", function(v){ return !!v; }],
-        ["f-size", function(v){ return !!v; }],
-        ["f-phone", phoneOk],
-        ["f-email", emailOk]
-      ];
-      var firstBad = null;
-      checks.forEach(function(c){
-        var el = document.getElementById(c[0]);
-        if (!el) return;
-        var ok = c[1](el.value);
-        if (el.closest(".field")) el.closest(".field").classList.toggle("invalid", !ok);
-        el.setAttribute("aria-invalid", String(!ok));
-        if (!ok && !firstBad) firstBad = el;
-      });
-      var prodField = document.getElementById("f-products");
-      var anyProd = form.querySelectorAll('input[name="products"]:checked').length > 0;
-      if (prodField) prodField.classList.toggle("invalid", !anyProd);
-      if (!anyProd && !firstBad) firstBad = form.querySelector('input[name="products"]');
-      if (firstBad){ firstBad.focus(); return; }
-
-      var fd = new FormData(form);
-      var data = Object.fromEntries(fd.entries());
-      data.products = fd.getAll("products");
-      data.timestamp = new Date().toISOString();
-
-      try {
-        var existing = JSON.parse(localStorage.getItem("scored_demo_requests") || "[]");
-        existing.push(data);
-        localStorage.setItem("scored_demo_requests", JSON.stringify(existing));
-      } catch(err) {
-        console.warn("Could not cache lead locally", err);
-      }
-      console.info("Demo request captured:", data);
-
-      var succEl = document.getElementById("success-text");
-      if (succEl) {
-        succEl.textContent = "Thanks, " + data.name.trim() + ". We'll call " + data.phone.trim() + " within one working day.";
-      }
-      form.hidden = true;
-      if (success) {
-        success.hidden = false;
-        success.focus();
-      }
-    });
-  }
-
   document.getElementById("year").textContent = new Date().getFullYear();
 
   /* Category filter for feature tabs */
@@ -1390,11 +1323,11 @@
 </script>
 
 <!-- Floating Contact Button -->
-<a href="contact.html" class="floating-chat-btn" aria-label="Contact Scored" title="Contact Scored — hr@scored.co.in">
+<aside aria-label="Contact"><a href="contact.html" class="floating-chat-btn" aria-label="Contact Scored" title="Contact Scored — hr@scored.co.in">
   <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
     <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
   </svg>
-</a>
+</a></aside>
 
   <script src="assets/js/future-simulations.js" defer></script>
   <script src="assets/js/fixes.js" defer></script>

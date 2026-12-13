@@ -67,6 +67,7 @@ html[data-theme='dark'] .mq-boards li{color:var(--dk-ink)}
 html[data-theme='dark'] .mq-boards li span{color:var(--dk-ink-soft)}
 html[data-theme='dark'] .mq-modules{background:var(--dk-surface);border-top-color:var(--dk-line);border-bottom-color:var(--dk-line)}
 html[data-theme='dark'] .mq-modules li{color:var(--dk-ink)}
+html[data-theme='dark'] .mq-modules li:nth-child(even){color:var(--dk-link)}
 html[data-theme='dark'] .mq-tagline{background:var(--dk-surface)}
 html[data-theme='dark'] .mq-tagline li:nth-child(odd){color:var(--dk-ink)}
 html[data-theme='dark'] .stat{background:var(--dk-surface)}
@@ -179,7 +180,7 @@ html[data-theme='dark'] .compare{background:var(--dk-surface) !important}
 html[data-theme='dark'] .compare tbody tr:hover td{background:var(--dk-tint) !important}
 html[data-theme='dark'] .path p{color:var(--dk-ink-soft)}
 html[data-theme='dark'] .path .who{background:var(--dk-tint)}
-html[data-theme='dark'] .path-remedial-badge span{background:var(--dk-tint)}
+html[data-theme='dark'] .path-remedial-badge span{background:var(--dk-tint);color:var(--dk-link)}
 html[data-theme='dark'] .path .step-circle{background:var(--dk-surface)}
 @media (max-width: 1160px) and (min-width: 641px){
 html[data-theme='dark'] .path li{background:var(--dk-surface) !important}
