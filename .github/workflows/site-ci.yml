@@ -1,0 +1,40 @@
+name: Website CI
+
+on:
+  push:
+  pull_request:
+
+concurrency:
+  group: site-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm audit --audit-level=high
+      # dark.css is generated from the other stylesheets; a stylesheet edited
+      # without re-running the script leaves dark mode painting old colours.
+      - name: dark.css matches the stylesheets
+        run: |
+          node scripts/build-dark-css.mjs
+          git diff --exit-code web/assets/css/dark.css
+      - run: npx playwright install --with-deps chromium
+      # The config serves web/ with http-server on :4173 and runs every spec.
+      - run: npm test
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: testcase/playwright-report
+          retention-days: 7
