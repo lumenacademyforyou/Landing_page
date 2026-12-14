@@ -5,8 +5,8 @@
    - Pill buttons; cards with 20px corners and a quiet shadow; no gradient strips.
    - Eyebrows in Sun Amber's dark step (12px, uppercase, wide tracking) over bold navy headings.
    - Inner pages open on the Campus landing's aurora hero: headline to the left, key words in the logo's gradient,
-     a decorative navy card beside it on wide screens. The home page uses the same hero, with the product video
-     playing in the navy card (on every screen size, under the buttons on a phone).
+     a decorative navy card beside it on wide screens. The home page keeps its full-width video banner, with the
+     same headline, pill buttons and figures set in cream over the video.
    - The logo is the emblem with the wordmark, and "Technologies" set under it.
    Dark mode is the apps' navy night. */
 
@@ -247,10 +247,9 @@ html[data-theme='dark'] .page-hero {
 .page-hero .grid-bg { display: none !important; }
 .page-hero > .wrap { position: relative; z-index: 1; }
 
-/* The ids are there because an older layer whitens #page-title and #hero-title with !important. */
+/* The id is there because an older layer whitens #page-title with !important. */
 .page-hero h1,
-.page-hero h1#page-title,
-.page-hero h1#hero-title {
+.page-hero h1#page-title {
   color: var(--sd-ink) !important;
   -webkit-text-fill-color: currentColor;
   text-shadow: none !important;
@@ -263,8 +262,7 @@ html[data-theme='dark'] .page-hero {
 }
 .page-hero .hl,
 .page-hero h1 .hl,
-.page-hero #page-title .hl,
-.page-hero #hero-title .hl {
+.page-hero #page-title .hl {
   background: linear-gradient(100deg, #12c2c9, #1e8fe6 40%, #1554c9 80%) !important;
   -webkit-background-clip: text !important;
   background-clip: text !important;
@@ -564,75 +562,92 @@ html[data-theme='dark'] :is(.btn-primary, .btn-gold, .org-filter-btn.active, .se
 html[data-theme='dark'] .org-filter-btn.active { color: #fff !important; }
 html[data-theme='dark'] .compare .us .mk { background: #0a7378; }
 
-/* ─── The home hero: the Campus landing's hero (headline, actions and figures to the left), with the product video
-   playing in the navy card beside it. Unlike the inner pages' card it carries content, so it shows on every screen
-   and screen readers reach the video; on a phone it follows the buttons, so the video is on the first screen. ─── */
-.home-hero { padding-block: clamp(40px, 6vw, 88px) !important; }
-.home-hero h1#hero-title { font-size: clamp(2.2rem, 4.3vw, 3.5rem) !important; max-width: 15ch; }
-.home-hero .hero-split { display: flex; flex-direction: column; }
-.home-hero .hero-split > .future-badge { align-self: flex-start; }
-.home-hero .hero-split > .hero-video-card { display: flex; margin: 30px 0 0; }
-@media (min-width: 1024px) {
-  .home-hero.page-hero .hero-split {
-    display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-    column-gap: clamp(36px, 4.5vw, 64px);
-  }
-  .home-hero.page-hero .hero-split > .hero-ctas ~ :not(.hero-card) { grid-column: 1; }
-  .home-hero.page-hero .hero-split > .hero-video-card { grid-row: 1 / span 6; margin: 0; }
+/* ─── The home banner: the product video plays full width behind it, as it always has (on phones and portrait
+   tablets it sits in its own 16:9 frame at the top, future-gen.css). Over it go the Campus hero's pieces, in cream for
+   the navy tint and the same in both themes: the eyebrow pill, the headline with its key words in the logo's
+   gradient, the pill buttons, the points and the figures under a hairline. The ids and !important are there because
+   older layers style .vx-hero and #hero-title with !important. ─── */
+.vx-hero.home-hero .hero-center { padding-bottom: clamp(44px, 6vw, 80px) !important; }
+.vx-hero.home-hero .future-badge {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  color: #f8f4ea !important;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
 }
-.hero-video-card { padding: 18px; gap: 14px; }
-.hero-video-card .hc-top img { height: 34px; }
-.hc-live {
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  margin-right: 7px;
-  border-radius: 999px;
-  background: #ffc24d;
-  box-shadow: 0 0 0 3px rgba(255, 194, 77, 0.25);
-  vertical-align: 1px;
+.vx-hero.home-hero .future-badge .pulse-dot { background: #ffc24d !important; box-shadow: 0 0 0 3px rgba(255, 194, 77, 0.25) !important; }
+.vx-hero.home-hero h1#hero-title {
+  color: #f8f4ea !important;
+  -webkit-text-fill-color: currentColor;
+  font-weight: 700 !important;
+  font-size: clamp(2.3rem, 4.6vw, 3.6rem) !important;
+  letter-spacing: -0.03em !important;
+  line-height: 1.08 !important;
+  max-width: 16ch !important;
+  text-shadow: 0 2px 18px rgba(8, 26, 54, 0.5) !important;
 }
-.hv-frame {
-  position: relative;
-  overflow: hidden;
-  aspect-ratio: 16 / 9;
-  border-radius: 18px;
-  background: #081a36;
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12);
+.vx-hero.home-hero #hero-title .hl {
+  background: linear-gradient(100deg, #5fe0e6, #6ab8ff 45%, #9cc2ff 85%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  text-shadow: none !important;
+  filter: drop-shadow(0 2px 12px rgba(8, 26, 54, 0.55));
 }
-.hv-frame video { display: block; width: 100%; height: 100%; object-fit: cover; }
-.hv-frame .hv-toggle { right: 12px; bottom: 12px; width: 40px; height: 40px; opacity: 0.9; }
-.hv-frame .hv-toggle.attention { width: 56px; height: 56px; right: calc(50% - 28px); bottom: calc(50% - 28px); }
-.hero-video-card .hc-bar { margin: 0; color: #f8f4ea; line-height: 1.4; }
-.hero-video-card .hc-bar svg { width: 18px; height: 18px; }
+.vx-hero.home-hero #hero-title .hl::selection { color: #fff; -webkit-text-fill-color: #fff; background: #1554c9; }
+.vx-hero.home-hero .lede { color: rgba(248, 244, 234, 0.92) !important; font-size: clamp(1.02rem, 1.4vw, 1.2rem) !important; margin-top: 20px !important; }
+.vx-hero.home-hero .hero-ctas { margin-top: 8px !important; }
+.vx-hero.home-hero .hero-ctas .btn {
+  min-height: 48px;
+  padding: 0 24px !important;
+  border-radius: 999px !important;
+  font-weight: 600 !important;
+  font-size: 0.98rem;
+}
+.vx-hero.home-hero .hero-ctas .btn-primary {
+  background: #1554c9 !important;
+  color: #fff !important;
+  border: 1px solid transparent !important;
+  box-shadow: 0 10px 28px -10px rgba(21, 84, 201, 0.8) !important;
+}
+.vx-hero.home-hero .hero-ctas .btn-primary:hover { background: #1446a6 !important; }
+.vx-hero.home-hero .hero-ctas .btn-outline {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #f8f4ea !important;
+  border: 1px solid rgba(255, 255, 255, 0.38) !important;
+  -webkit-backdrop-filter: blur(6px) !important;
+  backdrop-filter: blur(6px) !important;
+}
+.vx-hero.home-hero .hero-ctas .btn-outline:hover { background: rgba(255, 255, 255, 0.16) !important; border-color: #f8f4ea !important; }
+.vx-hero.home-hero :focus-visible { outline: 2px solid #ffc24d !important; outline-offset: 3px; }
+.vx-hero.home-hero .hero-points { margin-top: 26px !important; color: #f8f4ea !important; }
+.vx-hero.home-hero .hero-points svg { color: #ffc24d !important; }
 
-.home-hero .hero-points { justify-content: flex-start !important; margin: 26px 0 0 !important; color: var(--sd-ink-soft) !important; text-shadow: none !important; }
-.home-hero .hero-points svg { color: var(--sd-positive) !important; }
-
-/* The figures sit under the actions, as the Campus landing's do: no card, a hairline above, big numbers. */
+/* The figures sit under the points, as the Campus landing's do: no card, a hairline above, big numbers. */
 .home-hero .hero-trust-bar.trust-grid {
   display: grid;
   grid-template-columns: auto auto auto minmax(0, 1fr);
   align-items: start;
   gap: 18px clamp(20px, 3vw, 36px);
   list-style: none;
-  margin: 28px 0 0 !important;
+  width: 100%;
+  max-width: 640px;
+  margin: 30px 0 0 !important;
   padding: 24px 0 0 !important;
   border: 0 !important;
-  border-top: 1px solid var(--sd-line) !important;
+  border-top: 1px solid rgba(248, 244, 234, 0.2) !important;
   border-radius: 0 !important;
   background: none !important;
   box-shadow: none !important;
 }
-.home-hero .trust-item { align-items: flex-start; justify-content: flex-start; text-align: left; }
-.home-hero .trust-num { font-size: clamp(1.7rem, 2.4vw, 2.1rem); font-weight: 700; color: var(--sd-ink) !important; letter-spacing: -0.02em; }
-.home-hero .trust-accent { color: var(--sd-accent-ink); }
-.home-hero .trust-lbl { margin-top: 4px; font-size: 13px; font-weight: 500; line-height: 1.35; color: var(--sd-ink-muted) !important; }
+.home-hero .trust-item { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 4px; text-align: left; padding: 0 !important; }
+.home-hero .trust-num { font-size: clamp(1.7rem, 2.4vw, 2.1rem) !important; font-weight: 700; line-height: 1.1 !important; color: #f8f4ea !important; letter-spacing: -0.02em; text-shadow: 0 1px 12px rgba(8, 26, 54, 0.5); }
+.home-hero .trust-accent { color: #ffc24d !important; }
+.home-hero .trust-lbl { margin: 0 !important; font-size: 13px !important; font-weight: 500; line-height: 1.35; color: rgba(248, 244, 234, 0.82) !important; }
 @media (max-width: 640px) {
   .home-hero .hero-trust-bar.trust-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-html[data-theme='dark'] .home-hero .trust-accent { color: #ffc24d; }
 
 /* main.css paints the "Step n" pill twice, on .num and again on its ::before, which reads as a
    pill inside a pill. Keep the outer one. */

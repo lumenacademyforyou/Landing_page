@@ -251,29 +251,42 @@ test.describe("Scored static website", () => {
     }
   });
 
-  /* The home page opens on the same Campus hero, with the product video playing in the navy card. Unlike the inner
-     pages' decorative card it stays on phones, because it is the banner video, and it keeps a working pause button.
-     future-gen.css whitens #hero-title with !important, so the headline colour is checked in both themes. */
-  test("the home page opens on the Campus hero with the banner video playing in its card", async ({ page }) => {
+  /* The home banner keeps the product video playing full width behind it (on a phone it sits in its own 16:9 frame
+     at the top, so the picture is not cropped away), with the Campus hero's headline, buttons and figures over it in
+     cream in both themes. future-gen.css whitens #hero-title with !important, so the headline colour is checked. */
+  test("the home banner plays the video full width behind the Campus headline and figures", async ({ page }) => {
     for (const theme of ["light", "dark"]) {
       await page.addInitScript((t) => localStorage.setItem("scored-theme", t), theme);
       for (const width of [1366, 390]) {
         await page.setViewportSize({ width, height: width > 500 ? 800 : 844 });
         await page.goto("/index.html");
-        await expect(page.locator(".vx-hero"), "the old full-bleed banner is gone").toHaveCount(0);
-        const fill = await page.locator(".home-hero h1#hero-title").evaluate((h) => getComputedStyle(h).webkitTextFillColor);
-        expect(fill, `${theme} headline colour`).toBe(theme === "dark" ? "rgb(248, 244, 234)" : "rgb(15, 46, 92)");
-        const video = page.locator(".page-hero.home-hero .hero-video-card #hero-video");
-        await expect(video, `${theme} ${width}px: the video sits in the hero card`).toBeVisible();
+        const hero = page.locator(".vx-hero.home-hero");
+        const video = hero.locator(".hero-bg #hero-video");
+        await expect(video, `${theme} ${width}px: the video is in the banner`).toBeVisible();
         await expect
           .poll(() => video.evaluate((v) => !v.paused && v.currentTime > 0.3), { message: `${theme} ${width}px: it plays` })
           .toBe(true);
         expect(await video.evaluate((v) => [v.muted, v.loop])).toEqual([true, true]);
-        expect((await video.boundingBox()).width, `${width}px: the video fills its card`).toBeGreaterThan(width > 500 ? 420 : 280);
-        const toggle = page.locator(".home-hero #hv-toggle");
+        const look = await hero.evaluate((h) => {
+          const title = h.querySelector("h1#hero-title");
+          return { fill: getComputedStyle(title).webkitTextFillColor, hl: getComputedStyle(title.querySelector(".hl")).backgroundImage };
+        });
+        expect(look.fill, `${theme} headline colour`).toBe("rgb(248, 244, 234)");
+        expect(look.hl, "the key words carry the logo's gradient").toContain("linear-gradient");
+        await expect(hero.locator(".hero-trust-bar"), "the figures sit in the banner").toBeVisible();
+        const [v, h, title] = await Promise.all([video.boundingBox(), hero.boundingBox(), hero.locator("h1").boundingBox()]);
+        if (width > 500) {
+          expect(v.width, "the video spans the page").toBeGreaterThanOrEqual(width - 1);
+          expect(Math.abs(v.height - h.height), "and the whole banner").toBeLessThanOrEqual(2);
+          expect(title.y >= v.y && title.y + title.height <= v.y + v.height, "the headline sits over the video").toBe(true);
+        } else {
+          expect(v.width, "the phone frame fills the width").toBeGreaterThan(330);
+          expect(title.y, "the headline follows the framed video").toBeGreaterThanOrEqual(v.y + v.height);
+        }
+        const toggle = hero.locator("#hv-toggle");
         await expect(toggle).toHaveAttribute("aria-label", "Pause background video");
         await toggle.click();
-        await expect.poll(() => video.evaluate((v) => v.paused)).toBe(true);
+        await expect.poll(() => video.evaluate((el) => el.paused)).toBe(true);
         await expect(toggle).toHaveAttribute("aria-label", "Play background video");
       }
     }

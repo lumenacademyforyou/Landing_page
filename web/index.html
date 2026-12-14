@@ -415,8 +415,14 @@
 
   <!-- Hero: the Campus landing's hero. Headline, actions and figures on the left; the product video in the navy card
        beside them (under the buttons on a phone), muted and looping, embedded in this file so it plays without scripts. -->
-  <section class="page-hero home-hero" aria-labelledby="hero-title">
-    <div class="wrap hero-split">
+  <section class="vx-hero home-hero" aria-labelledby="hero-title">
+    <div class="hero-bg">
+      <video id="hero-video" autoplay muted loop playsinline controls preload="auto" poster="assets/hero-video-poster.jpg" aria-label="30-second silent background video: a school team moves from spreadsheets to Scored">
+        <source src="assets/hero-video.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="hero-tint" aria-hidden="true"></div>
+    <div class="wrap hero-center">
       <div class="future-badge dark"><span class="pulse-dot"></span> NEXT-GEN ACADEMIC &amp; CBT PLATFORM</div>
       <h1 id="hero-title">One Platform. <span class="hl">Smarter Institutional Management.</span></h1>
       <p class="lede">Manage attendance, payroll, admissions and computer-based exams (CBT) with analysis, securely in one place.</p>
@@ -424,22 +430,6 @@
         <a class="btn btn-primary" href="#evaluations-showcase">Explore Live Simulation</a>
         <a class="btn btn-outline" href="contact.html">Book a Consultation</a>
       </div>
-      <figure class="hero-card hero-video-card">
-        <div class="hc-top">
-          <img src="assets/brand/scored-wordmark-reversed.png" alt="" width="290" height="106">
-          <span class="hc-chip"><span class="hc-live" aria-hidden="true"></span>Product tour</span>
-        </div>
-        <div class="hv-frame">
-          <video id="hero-video" autoplay muted loop playsinline controls preload="auto" poster="assets/hero-video-poster.jpg" aria-label="30-second silent background video: a school team moves from spreadsheets to Scored">
-            <source src="assets/hero-video.mp4" type="video/mp4">
-          </video>
-          <button class="hv-toggle" type="button" id="hv-toggle" aria-label="Pause background video" aria-pressed="false" hidden>
-            <svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
-            <svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" hidden><path d="M4 2.5v11l9.5-5.5z"/></svg>
-          </button>
-        </div>
-        <figcaption class="hc-bar"><svg aria-hidden="true"><use href="#check"/></svg>From spreadsheets to one platform for the office, staff room and exam hall</figcaption>
-      </figure>
       <ul class="hero-points">
         <li><svg aria-hidden="true"><use href="#check"/></svg>Runs in any browser</li>
         <li><svg aria-hidden="true"><use href="#check"/></svg>No more spreadsheets</li>
@@ -452,6 +442,10 @@
         <li class="trust-item"><span class="trust-num">5<span class="trust-accent">+</span></span><span class="trust-lbl">Boards supported (CBSE / ICSE / State / IGCSE / IB)</span></li>
       </ul>
     </div>
+    <button class="hv-toggle" type="button" id="hv-toggle" aria-label="Pause background video" aria-pressed="false" hidden>
+      <svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
+      <svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" hidden><path d="M4 2.5v11l9.5-5.5z"/></svg>
+    </button>
   </section>
 
   <!-- What is Scored -->
