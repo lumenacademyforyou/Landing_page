@@ -251,10 +251,32 @@ test.describe("Scored static website", () => {
     }
   });
 
-  test("the home page keeps its full-width video banner", async ({ page }) => {
-    await page.goto("/index.html");
-    await expect(page.locator(".vx-hero video.hero-bg, .vx-hero video").first()).toBeAttached();
-    await expect(page.locator(".vx-hero .hero-card, .page-hero")).toHaveCount(0);
+  /* The home page opens on the same Campus hero, with the product video playing in the navy card. Unlike the inner
+     pages' decorative card it stays on phones, because it is the banner video, and it keeps a working pause button.
+     future-gen.css whitens #hero-title with !important, so the headline colour is checked in both themes. */
+  test("the home page opens on the Campus hero with the banner video playing in its card", async ({ page }) => {
+    for (const theme of ["light", "dark"]) {
+      await page.addInitScript((t) => localStorage.setItem("scored-theme", t), theme);
+      for (const width of [1366, 390]) {
+        await page.setViewportSize({ width, height: width > 500 ? 800 : 844 });
+        await page.goto("/index.html");
+        await expect(page.locator(".vx-hero"), "the old full-bleed banner is gone").toHaveCount(0);
+        const fill = await page.locator(".home-hero h1#hero-title").evaluate((h) => getComputedStyle(h).webkitTextFillColor);
+        expect(fill, `${theme} headline colour`).toBe(theme === "dark" ? "rgb(248, 244, 234)" : "rgb(15, 46, 92)");
+        const video = page.locator(".page-hero.home-hero .hero-video-card #hero-video");
+        await expect(video, `${theme} ${width}px: the video sits in the hero card`).toBeVisible();
+        await expect
+          .poll(() => video.evaluate((v) => !v.paused && v.currentTime > 0.3), { message: `${theme} ${width}px: it plays` })
+          .toBe(true);
+        expect(await video.evaluate((v) => [v.muted, v.loop])).toEqual([true, true]);
+        expect((await video.boundingBox()).width, `${width}px: the video fills its card`).toBeGreaterThan(width > 500 ? 420 : 280);
+        const toggle = page.locator(".home-hero #hv-toggle");
+        await expect(toggle).toHaveAttribute("aria-label", "Pause background video");
+        await toggle.click();
+        await expect.poll(() => video.evaluate((v) => v.paused)).toBe(true);
+        await expect(toggle).toHaveAttribute("aria-label", "Play background video");
+      }
+    }
   });
 
   test("no page scrolls sideways on a phone", async ({ page }) => {

@@ -413,15 +413,10 @@
 <main id="main">
   <span id="top"></span>
 
-  <!-- Hero: headline and buttons, then the product video playing in a frame underneath (muted, looping, embedded in this file) -->
-  <section class="vx-hero" aria-labelledby="hero-title">
-    <div class="hero-bg" aria-hidden="false">
-      <video id="hero-video" autoplay muted loop playsinline controls preload="auto" poster="assets/hero-video-poster.jpg" aria-label="30-second silent background video: a school team moves from spreadsheets to Scored">
-        <source src="assets/hero-video.mp4" type="video/mp4">
-          </video>
-    </div>
-    <div class="hero-tint" aria-hidden="true"></div>
-    <div class="wrap hero-center">
+  <!-- Hero: the Campus landing's hero. Headline, actions and figures on the left; the product video in the navy card
+       beside them (under the buttons on a phone), muted and looping, embedded in this file so it plays without scripts. -->
+  <section class="page-hero home-hero" aria-labelledby="hero-title">
+    <div class="wrap hero-split">
       <div class="future-badge dark"><span class="pulse-dot"></span> NEXT-GEN ACADEMIC &amp; CBT PLATFORM</div>
       <h1 id="hero-title">One Platform. <span class="hl">Smarter Institutional Management.</span></h1>
       <p class="lede">Manage attendance, payroll, admissions and computer-based exams (CBT) with analysis, securely in one place.</p>
@@ -429,50 +424,33 @@
         <a class="btn btn-primary" href="#evaluations-showcase">Explore Live Simulation</a>
         <a class="btn btn-outline" href="contact.html">Book a Consultation</a>
       </div>
+      <figure class="hero-card hero-video-card">
+        <div class="hc-top">
+          <img src="assets/brand/scored-wordmark-reversed.png" alt="" width="290" height="106">
+          <span class="hc-chip"><span class="hc-live" aria-hidden="true"></span>Product tour</span>
+        </div>
+        <div class="hv-frame">
+          <video id="hero-video" autoplay muted loop playsinline controls preload="auto" poster="assets/hero-video-poster.jpg" aria-label="30-second silent background video: a school team moves from spreadsheets to Scored">
+            <source src="assets/hero-video.mp4" type="video/mp4">
+          </video>
+          <button class="hv-toggle" type="button" id="hv-toggle" aria-label="Pause background video" aria-pressed="false" hidden>
+            <svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
+            <svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" hidden><path d="M4 2.5v11l9.5-5.5z"/></svg>
+          </button>
+        </div>
+        <figcaption class="hc-bar"><svg aria-hidden="true"><use href="#check"/></svg>From spreadsheets to one platform for the office, staff room and exam hall</figcaption>
+      </figure>
       <ul class="hero-points">
         <li><svg aria-hidden="true"><use href="#check"/></svg>Runs in any browser</li>
         <li><svg aria-hidden="true"><use href="#check"/></svg>No more spreadsheets</li>
         <li><svg aria-hidden="true"><use href="#check"/></svg>Role-based access</li>
       </ul>
-    </div>
-    <button class="hv-toggle" type="button" id="hv-toggle" aria-label="Pause background video" aria-pressed="false" hidden>
-      <svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg>
-      <svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" hidden><path d="M4 2.5v11l9.5-5.5z"/></svg>
-    </button>
-    <div class="hero-wave" aria-hidden="true" style="--wave-floor:#FFFFFF">
-      <svg viewBox="0 0 1440 160" preserveAspectRatio="none" focusable="false">
-        <path d="M0,70 C240,18 480,22 720,60 C960,98 1200,112 1440,48 L1440,160 L0,160 Z" fill="#6CC6EE" fill-opacity=".38"/>
-        <path d="M0,102 C260,58 520,70 760,100 C1000,130 1220,122 1440,80 L1440,160 L0,160 Z" fill="#1E73D8" fill-opacity=".78"/>
-        <path d="M0,98 C260,54 520,66 760,96 C1000,126 1220,118 1440,76" fill="none" stroke="#F5C24B" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
-        <path d="M0,136 C300,110 600,118 900,138 C1150,155 1320,150 1440,128 L1440,160 L0,160 Z" fill="var(--wave-floor)"/>
-      </svg>
-    </div>
-  </section>
-
-  <!-- Hero Trust Metrics Bar -->
-  <section class="hero-trust-bar" aria-label="Key platform capabilities">
-    <div class="wrap">
-      <div class="trust-grid">
-        <div class="trust-item">
-          <span class="trust-num">12</span>
-          <span class="trust-lbl">Integrated modules</span>
-        </div>
-        <div class="trust-sep" aria-hidden="true"></div>
-        <div class="trust-item">
-          <span class="trust-num">6</span>
-          <span class="trust-lbl">CBT question types</span>
-        </div>
-        <div class="trust-sep" aria-hidden="true"></div>
-        <div class="trust-item">
-          <span class="trust-num">9</span>
-          <span class="trust-lbl">User roles</span>
-        </div>
-        <div class="trust-sep" aria-hidden="true"></div>
-        <div class="trust-item">
-          <span class="trust-num">5<span class="trust-accent">+</span></span>
-          <span class="trust-lbl">Boards supported (CBSE / ICSE / State / IGCSE / IB)</span>
-        </div>
-      </div>
+      <ul class="hero-trust-bar trust-grid" aria-label="Key platform capabilities">
+        <li class="trust-item"><span class="trust-num">12</span><span class="trust-lbl">Integrated modules</span></li>
+        <li class="trust-item"><span class="trust-num">6</span><span class="trust-lbl">CBT question types</span></li>
+        <li class="trust-item"><span class="trust-num">9</span><span class="trust-lbl">User roles</span></li>
+        <li class="trust-item"><span class="trust-num">5<span class="trust-accent">+</span></span><span class="trust-lbl">Boards supported (CBSE / ICSE / State / IGCSE / IB)</span></li>
+      </ul>
     </div>
   </section>
 
@@ -1217,7 +1195,7 @@
         </details>
         </div>
         <aside class="faq-side" aria-label="Product video and demo">
-          <video id="faq-video" controls muted playsinline preload="metadata" hidden aria-label="Scored product video"></video>
+          <video id="faq-video" controls muted playsinline preload="metadata" poster="assets/hero-video-poster.jpg" hidden aria-label="Scored product video"></video>
           <div class="pad">
             <h3>See Scored in action</h3>
             <p>Get a 30-minute walkthrough of attendance, payroll, admissions, CBT exams and analysis, using your own class structure.</p>
@@ -1425,7 +1403,6 @@
      (autoplay + muted + loop) even if scripts are blocked. This script only keeps it running,
      offers a pause button, and shows a big play button if a browser refuses to autoplay.
      Visitors who ask their system for reduced motion get it paused, with the play button ready. */
-  var hero = document.querySelector(".vx-hero");
   var heroVideo = document.getElementById("hero-video");
   var faqVideo = document.getElementById("faq-video");
   var hvToggle = document.getElementById("hv-toggle");
