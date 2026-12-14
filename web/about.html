@@ -66,6 +66,8 @@
 <link rel="stylesheet" href="assets/css/dark.css">
 <link rel="stylesheet" href="assets/css/theme.css">
 <link rel="stylesheet" href="assets/css/scored-ds.css">
+<link rel="stylesheet" href="assets/css/ux-motion.css">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[download], [target=_blank]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <div class="ng-scroll-progress" aria-hidden="true"></div>
@@ -480,7 +482,7 @@
 
             <div class="main">
               <div class="panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
-                <div class="main-top"><h4>Good morning, Principal</h4><small>Sample data</small></div>
+                <div class="main-top"><h4 aria-level="3">Good morning, Principal</h4><small>Sample data</small></div>
                 <div class="kpis">
                   <div class="kpi"><span>Attendance today</span><b>94.2%</b><small>1,186 of 1,259</small></div>
                   <div class="kpi"><span>Payroll, October</span><b>₹42.8L</b><div class="meter"><i style="width:92%"></i></div></div>
@@ -489,7 +491,7 @@
                 </div>
                 <div class="row2">
                   <div class="box">
-                    <h5>Attendance this week</h5>
+                    <h5 aria-level="4">Attendance this week</h5>
                     <div class="bars" role="img" aria-label="Attendance: Monday 93%, Tuesday 95%, Wednesday 97%, Thursday 92%, Friday 94%">
                       <div><i style="height:62%"></i><span>Mon</span></div>
                       <div><i style="height:76%"></i><span>Tue</span></div>
@@ -499,7 +501,7 @@
                     </div>
                   </div>
                   <div class="box">
-                    <h5>Today</h5>
+                    <h5 aria-level="4">Today</h5>
                     <ul class="feed">
                       <li>Absence alerts sent to 73 parents</li>
                       <li class="t">CBT Unit Test 2 published for Class 8</li>
@@ -511,10 +513,10 @@
               </div>
 
               <div class="panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
-                <div class="main-top"><h4>CBT Unit Test 2, Class 8 Science</h4><small>Sample data</small></div>
+                <div class="main-top"><h4 aria-level="3">CBT Unit Test 2, Class 8 Science</h4><small>Sample data</small></div>
                 <div class="row2">
                   <div class="box">
-                    <h5>Blueprint, 40 marks</h5>
+                    <h5 aria-level="4">Blueprint, 40 marks</h5>
                     <table class="mini">
                       <thead><tr><th scope="col">Chapter</th><th scope="col" class="n">Questions</th><th scope="col" class="n">Marks</th></tr></thead>
                       <tbody>
@@ -523,12 +525,12 @@
                         <tr><td>Light</td><td class="n">6</td><td class="n">14</td></tr>
                       </tbody>
                     </table>
-                    <h5 style="margin-top:14px">Difficulty mix</h5>
+                    <h5 aria-level="4" style="margin-top:14px">Difficulty mix</h5>
                     <div class="split" role="img" aria-label="Easy 30%, medium 50%, hard 20%"><i style="width:30%"></i><i style="width:50%"></i><i style="width:20%"></i></div>
                     <div class="legend"><span style="--c:var(--teal-light)">Easy 30%</span><span style="--c:var(--teal)">Medium 50%</span><span style="--c:var(--navy)">Hard 20%</span></div>
                   </div>
                   <div class="box">
-                    <h5>Questions</h5>
+                    <h5 aria-level="4">Questions</h5>
                     <div class="qitem"><div class="chips"><span class="chip">MCQ</span><span class="chip g">1 mark</span></div>Which of these is a contact force?</div>
                     <div class="qitem"><div class="chips"><span class="chip">Match the following</span><span class="chip g">4 marks</span></div>Match each surface with how much friction it gives.</div>
                     <div class="qitem"><div class="chips"><span class="chip">Short answer</span><span class="chip g">3 marks</span></div>Why does a ball stop sooner on grass than on a cement floor?</div>
@@ -537,7 +539,7 @@
               </div>
 
               <div class="panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
-                <div class="main-top"><h4>Term 2 analysis and report card</h4><small>Sample data</small></div>
+                <div class="main-top"><h4 aria-level="3">Term 2 analysis and report card</h4><small>Sample data</small></div>
                 <div class="row2">
                   <div class="box">
                     <div class="rc-head">
@@ -555,7 +557,7 @@
                     </table>
                   </div>
                   <div class="box">
-                    <h5>Science by chapter</h5>
+                    <h5 aria-level="4">Science by chapter</h5>
                     <div class="hbar"><span>Force</span><i style="width:86%"></i><b>86%</b></div>
                     <div class="hbar"><span>Friction</span><i style="width:81%"></i><b>81%</b></div>
                     <div class="hbar"><span>Light</span><i class="low" style="width:64%"></i><b>64%</b></div>
@@ -1025,5 +1027,6 @@
   <script src="assets/js/future-simulations.js" defer></script>
   <script src="assets/js/fixes.js" defer></script>
 <script src="assets/js/theme.js" defer></script>
+<script src="assets/js/ux-motion.js" defer></script>
 </body>
 </html>

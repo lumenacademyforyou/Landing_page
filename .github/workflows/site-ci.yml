@@ -32,6 +32,20 @@ jobs:
       - run: npx playwright install --with-deps chromium
       # The config serves web/ with http-server on :4173 and runs every spec.
       - run: npm test
+      # Lighthouse on a throttled phone, three runs of five pages: the four scores, the Core Web Vitals and each page's
+      # weight (the home page carries the hero video) must stay inside lighthouserc.json's budgets. Its tools are
+      # pinned in their own lockfile (ops/lighthouse).
+      - name: Install the pinned Lighthouse CI
+        run: npm ci --prefix ops/lighthouse --no-audit --no-fund
+      - name: Lighthouse budgets (scores, Core Web Vitals, page weight)
+        run: ops/lighthouse/node_modules/.bin/lhci autorun
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-reports
+          path: .lighthouseci/reports
+          retention-days: 14
+          if-no-files-found: ignore
       - if: failure()
         uses: actions/upload-artifact@v4
         with:

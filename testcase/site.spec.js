@@ -267,6 +267,9 @@ test.describe("Scored static website", () => {
           .poll(() => video.evaluate((v) => !v.paused && v.currentTime > 0.3), { message: `${theme} ${width}px: it plays` })
           .toBe(true);
         expect(await video.evaluate((v) => [v.muted, v.loop])).toEqual([true, true]);
+        // A phone draws the video in a frame about 360 px wide, so it is sent the lighter 360p copy.
+        expect(await video.evaluate((v) => v.currentSrc.split("/").pop()), `${width}px: the copy for this width`)
+          .toBe(width > 480 ? "hero-video.mp4" : "hero-video-phone.mp4");
         const look = await hero.evaluate((h) => {
           const title = h.querySelector("h1#hero-title");
           return { fill: getComputedStyle(title).webkitTextFillColor, hl: getComputedStyle(title.querySelector(".hl")).backgroundImage };

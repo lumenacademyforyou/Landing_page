@@ -136,6 +136,8 @@
 <link rel="stylesheet" href="assets/css/dark.css">
 <link rel="stylesheet" href="assets/css/theme.css">
 <link rel="stylesheet" href="assets/css/scored-ds.css">
+<link rel="stylesheet" href="assets/css/ux-motion.css">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[download], [target=_blank]"}}]},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <div class="ng-scroll-progress" aria-hidden="true"></div>
@@ -418,6 +420,8 @@
   <section class="vx-hero home-hero" aria-labelledby="hero-title">
     <div class="hero-bg">
       <video id="hero-video" autoplay muted loop playsinline controls preload="auto" poster="assets/hero-video-poster.jpg" aria-label="30-second silent background video: a school team moves from spreadsheets to Scored">
+        <!-- Phones draw the video about 360 px wide: the 360p copy looks the same there and is half the download. -->
+        <source src="assets/hero-video-phone.mp4" type="video/mp4" media="(max-width: 480px)">
         <source src="assets/hero-video.mp4" type="video/mp4">
       </video>
     </div>
@@ -490,7 +494,7 @@
                   </div>
                 </div>
                 <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:16px;">
-                  <h6 style="color:#38BDF8;margin:0 0 10px;font-size:0.85rem;text-transform:uppercase;">AI Security Telemetry</h6>
+                  <h6 aria-level="3" style="color:#38BDF8;margin:0 0 10px;font-size:0.85rem;text-transform:uppercase;">AI Security Telemetry</h6>
                   <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;font-size:0.82rem;color:rgba(255,255,255,0.8);">
                     <li><span class="pulse-dot" style="margin-right:6px;"></span> Fullscreen Lockdown: Engaged</li>
                     <li><span class="pulse-dot" style="margin-right:6px;"></span> Tab-Switch Detection: Clean</li>
@@ -547,7 +551,7 @@
               </div>
               <div style="display:grid;grid-template-columns:1.1fr 0.9fr;gap:20px;">
                 <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:18px;">
-                  <h6 style="color:#A8C9FA;margin:0 0 10px;font-size:0.85rem;text-transform:uppercase;">Submissions &amp; Auto-Scoring</h6>
+                  <h6 aria-level="3" style="color:#A8C9FA;margin:0 0 10px;font-size:0.85rem;text-transform:uppercase;">Submissions &amp; Auto-Scoring</h6>
                   <p style="font-size:0.92rem;color:#fff;margin:0 0 12px;"><b>48 of 52 Submissions Evaluated</b> by the AI rubric matcher.</p>
                   <div style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.25);border-radius:8px;padding:10px 14px;font-size:0.85rem;color:#10B981;margin-bottom:10px;">
                     &check; Step-by-step mathematical reasoning verified automatically.
@@ -557,7 +561,7 @@
                   </div>
                 </div>
                 <div style="background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:18px;">
-                  <h6 style="color:#A8C9FA;margin:0 0 10px;font-size:0.85rem;text-transform:uppercase;">Parent Notification Dispatch</h6>
+                  <h6 aria-level="3" style="color:#A8C9FA;margin:0 0 10px;font-size:0.85rem;text-transform:uppercase;">Parent Notification Dispatch</h6>
                   <p style="font-size:0.86rem;color:rgba(255,255,255,0.8);line-height:1.5;">
                     Automated individual homework scorecards and teacher remarks dispatched directly to parents via WhatsApp Cloud API.
                   </p>
@@ -671,7 +675,7 @@
 
             <div class="main">
               <div class="panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
-                <div class="main-top"><h4>Good morning, Principal</h4><small>Sample data</small></div>
+                <div class="main-top"><h4 aria-level="3">Good morning, Principal</h4><small>Sample data</small></div>
                 <div class="kpis">
                   <div class="kpi"><span>Attendance today</span><b>94.2%</b><small>1,186 of 1,259</small></div>
                   <div class="kpi"><span>Payroll, October</span><b>₹42.8L</b><div class="meter"><i style="width:92%"></i></div></div>
@@ -680,7 +684,7 @@
                 </div>
                 <div class="row2">
                   <div class="box">
-                    <h5>Attendance this week</h5>
+                    <h5 aria-level="4">Attendance this week</h5>
                     <div class="bars" role="img" aria-label="Attendance: Monday 93%, Tuesday 95%, Wednesday 97%, Thursday 92%, Friday 94%">
                       <div><i style="height:62%"></i><span>Mon</span></div>
                       <div><i style="height:76%"></i><span>Tue</span></div>
@@ -692,7 +696,7 @@
                   
                   <div class="box">
                     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-                      <h5 style="margin:0;">Live Biometric RFID Stream</h5>
+                      <h5 aria-level="4" style="margin:0;">Live Biometric RFID Stream</h5>
                       <span class="future-badge" style="margin:0;padding:2px 8px;font-size:0.68rem;"><span class="pulse-dot"></span> LIVE SYNC</span>
                     </div>
                     <div class="bio-feed-list">
@@ -795,26 +799,26 @@
                   <div class="cbt-grade-modal-overlay">
                     <div class="cbt-score-card">
                       <div class="future-badge"><span class="pulse-dot"></span> AUTONOMOUS EVALUATION ENGINE</div>
-                      <h4>Exam Submission Evaluated</h4>
+                      <h4 aria-level="3">Exam Submission Evaluated</h4>
                       <small style="color:rgba(255,255,255,0.6);font-size:0.75rem;">Sample data</small>
                       <div class="cbt-score-big">38 / 40</div>
                       <p style="color:#A8C9FA;font-weight:600;font-size:1.1rem">98.4th Percentile &bull; Grade A1</p>
                       
                       <div class="cbt-radar-grid">
                         <div class="cbt-radar-tile">
-                          <h6>Application &amp; Numericals</h6>
+                          <h6 aria-level="4">Application &amp; Numericals</h6>
                           <p>100% Accuracy (10/10)</p>
                         </div>
                         <div class="cbt-radar-tile">
-                          <h6>Bloom's Taxonomy Level</h6>
+                          <h6 aria-level="4">Bloom's Taxonomy Level</h6>
                           <p>Advanced Cognitive</p>
                         </div>
                         <div class="cbt-radar-tile">
-                          <h6>Evaluated</h6>
+                          <h6 aria-level="4">Evaluated</h6>
                           <p>On submit</p>
                         </div>
                         <div class="cbt-radar-tile">
-                          <h6>Proctoring Integrity</h6>
+                          <h6 aria-level="4">Proctoring Integrity</h6>
                           <p>Zero Infractions Logged</p>
                         </div>
                       </div>
@@ -825,7 +829,7 @@
               </div>
     
               <div class="panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
-                <div class="main-top"><h4>Term 2 analysis and report card</h4><small>Sample data</small></div>
+                <div class="main-top"><h4 aria-level="3">Term 2 analysis and report card</h4><small>Sample data</small></div>
                 <div class="row2">
                   <div class="box">
                     <div class="rc-head">
@@ -843,7 +847,7 @@
                     </table>
                   </div>
                   <div class="box">
-                    <h5>Science by chapter</h5>
+                    <h5 aria-level="4">Science by chapter</h5>
                     <div class="hbar"><span>Force</span><i style="width:86%"></i><b>86%</b></div>
                     <div class="hbar"><span>Friction</span><i style="width:81%"></i><b>81%</b></div>
                     <div class="hbar"><span>Light</span><i class="low" style="width:64%"></i><b>64%</b></div>
@@ -1561,5 +1565,6 @@
   <script src="assets/js/future-simulations.js" defer></script>
   <script src="assets/js/fixes.js" defer></script>
 <script src="assets/js/theme.js" defer></script>
+<script src="assets/js/ux-motion.js" defer></script>
 </body>
 </html>

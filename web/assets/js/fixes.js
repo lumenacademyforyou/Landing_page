@@ -75,7 +75,7 @@
   function createLoginModal() {
     var dlg = document.createElement("dialog");
     dlg.id = "institutional-login-modal";
-    dlg.className = "scored-login-modal";
+    dlg.className = "scored-login-modal ux-stage-panel"; /* settles in as it opens (ux-motion.css) */
     dlg.setAttribute("aria-labelledby", "login-modal-title");
     dlg.innerHTML = [
       '<div class="login-modal-box">',
