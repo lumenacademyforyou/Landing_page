@@ -1,0 +1,32 @@
+# Weekly pull requests for out-of-date dependencies. Security updates are separate and immediate: they come from the
+# repository's Dependabot security-updates setting, not from this file, and ignore the limits below.
+version: 2
+updates:
+  # The test tools (Playwright, axe, http-server); the site itself ships no npm package.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: deps
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+
+  - package-ecosystem: npm
+    directory: /ops/lighthouse
+    schedule:
+      interval: weekly
+      day: monday
+    commit-message:
+      prefix: ci
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    commit-message:
+      prefix: ci

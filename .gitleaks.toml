@@ -1,0 +1,8 @@
+# Secret scanning: CI runs gitleaks with this file on every push and pull request (.github/workflows/secrets.yml).
+# Run it locally with: gitleaks dir . --config .gitleaks.toml
+#
+# Never allowlist a real key here: rotate it, move it out of the site, and remove it from the code instead.
+title = "Scored secret scanning"
+
+[extend]
+useDefault = true

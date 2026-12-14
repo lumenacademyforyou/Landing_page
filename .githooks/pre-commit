@@ -1,0 +1,41 @@
+#!/bin/sh
+# Pre-commit checks. Turn them on once per clone (npm run hooks:install), which runs
+#
+#   git config core.hooksPath .githooks
+#
+#   a stylesheet staged    dark.css is rebuilt from the stylesheets and must match what is staged
+#   a script staged        every staged web/ script must parse
+#   gitleaks on your PATH  the staged changes are scanned for secrets with .gitleaks.toml
+#
+# The Playwright suite runs in CI (npm test runs it locally). Never use `git commit --no-verify` to get a red
+# check through.
+set -e
+
+root=$(git rev-parse --show-toplevel)
+cd "$root"
+
+finished=0
+trap '[ "$finished" = 1 ] || printf "\npre-commit: a check failed, so the commit was not made.\n" >&2' EXIT
+
+staged=$(git diff --cached --name-only --diff-filter=ACM)
+run() { printf '\npre-commit: %s\n' "$*"; "$@"; }
+
+if printf '%s\n' "$staged" | grep -qE '^web/assets/css/.*\.css$|^scripts/build-dark-css\.mjs$'; then
+  run node scripts/build-dark-css.mjs
+  if ! git diff --quiet -- web/assets/css/dark.css; then
+    printf '\npre-commit: dark.css was out of date and has been rebuilt; stage it (git add web/assets/css/dark.css).\n' >&2
+    exit 1
+  fi
+fi
+
+for js in $(printf '%s\n' "$staged" | grep -E '^web/.*\.js$' || true); do
+  node --check "$js"
+done
+
+if command -v gitleaks >/dev/null 2>&1; then
+  run gitleaks git --pre-commit --staged --config .gitleaks.toml --redact --no-banner .
+else
+  printf '\npre-commit: gitleaks is not installed, so the secret scan runs in CI only.\n'
+fi
+
+finished=1
