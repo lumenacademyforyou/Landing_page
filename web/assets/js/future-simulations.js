@@ -1,14 +1,14 @@
 /* ============================================================
    SCORED FUTURE-GEN INTERACTIVE SIMULATION LOGIC
    - Live AI CBT Examination Simulator
-   - Real-Time Biometric & RFID Attendance Stream
+   - Morning registers, as teachers save them
    - Autonomous Legacy Migration Simulator
    - Institutional ROI & Scale Calculator
    ============================================================ */
 
 document.addEventListener("DOMContentLoaded", function () {
   initCbtSimulator();
-  initBiometricStream();
+  initRegisterStream();
   initMigrationSimulator();
   initRoiCalculator();
   initEvalShowcase();
@@ -252,18 +252,20 @@ function initCbtSimulator() {
 }
 
 /* ------------------------------------------------------------
-   2. Real-Time Biometric & RFID Attendance Stream
+   2. Morning registers, as teachers save them
    ------------------------------------------------------------ */
-function initBiometricStream() {
+function initRegisterStream() {
   const feedList = document.querySelector(".bio-feed-list");
   if (!feedList) return;
 
+  // What the product really does each morning: a teacher saves the register on a phone (offline too), and the
+  // parents of absent children are told. No device feed exists, so none is shown.
   const mockPunches = [
-    { name: "Ananya Iyer", class: "Class 9-A", type: "RFID Turnstile Gate 1", status: "On-Time" },
-    { name: "Devansh Joshi", class: "Class 11-PCM", type: "Biometric Terminal Lab", status: "On-Time" },
-    { name: "Sneha Reddy", class: "Class 10-C", type: "Facial Recognition Gate 2", status: "On-Time" },
-    { name: "Kabir Mehta", class: "Class 8-B", type: "Smart Card Tap Main Hub", status: "On-Time" },
-    { name: "Pooja Hegde", class: "Class 12-PCB", type: "Biometric Terminal Gate 1", status: "On-Time" }
+    { name: "Class 9-A", detail: "2 absent", via: "Teacher's phone", status: "Parents told on WhatsApp" },
+    { name: "Class 11-PCM", detail: "All present", via: "Teacher's phone", status: "Register saved" },
+    { name: "Class 10-C", detail: "1 absent", via: "Saved offline, sent on reconnect", status: "Parent told on WhatsApp" },
+    { name: "Class 8-B", detail: "3 absent", via: "Teacher's phone", status: "Parents told on WhatsApp" },
+    { name: "Class 12-PCB", detail: "All present", via: "Teacher's phone", status: "Register saved" }
   ];
 
   let punchIdx = 0;
@@ -283,13 +285,13 @@ function initBiometricStream() {
       <div class="bio-user-cell">
         <span class="bio-pill-time">${timeStr}</span>
         <div>
-          <b>${item.name}</b> · <small style="color:#64748b">${item.class}</small>
+          <b>${item.name}</b> · <small style="color:#64748b">${item.detail}</small>
         </div>
       </div>
       <div style="display:flex;align-items:center;gap:10px;">
-        <span style="font-size:0.78rem;color:#64748b" class="hide-sm">${item.type}</span>
+        <span style="font-size:0.78rem;color:#64748b" class="hide-sm">${item.via}</span>
         <span class="bio-sms-sent">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> WhatsApp Alert Dispatched
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> ${item.status}
         </span>
       </div>
     `;
@@ -330,7 +332,7 @@ function initBiometricStream() {
 }
 
 /* ------------------------------------------------------------
-   3. Autonomous Legacy Migration Simulator
+   3. The import, step by step
    ------------------------------------------------------------ */
 function initMigrationSimulator() {
   const startBtn = document.querySelector("#btn-start-migration");
@@ -344,16 +346,16 @@ function initMigrationSimulator() {
   startBtn.addEventListener("click", function () {
     startBtn.disabled = true;
     startBtn.style.opacity = "0.6";
-    startBtn.textContent = "⏳ Migration Engine Processing...";
+    startBtn.textContent = "⏳ Showing the steps...";
     progressWrap.style.display = "block";
     successCard.style.display = "none";
     progressFill.style.width = "0%";
 
     const stages = [
-      { pct: "25%", text: "Ingesting legacy Excel workbook (1,250 rows)..." },
-      { pct: "55%", text: "Sanitizing student Aadhaar, CBSE roll numbers & phone records..." },
-      { pct: "85%", text: "Auto-reconciling historical fee ledger & GST tax balances..." },
-      { pct: "100%", text: "Provisioning role-based credentials & parent portals..." }
+      { pct: "25%", text: "Reading the import workbook: students, guardians, classes, staff and fees..." },
+      { pct: "55%", text: "Checking every row: admission numbers, class and section, guardian phones, EMIS, APAAR and PEN..." },
+      { pct: "85%", text: "Matching each student's opening fee balance to the total your office signed off..." },
+      { pct: "100%", text: "Creating sign-ins for staff and parents, each with their own role..." }
     ];
 
     let step = 0;
@@ -364,12 +366,12 @@ function initMigrationSimulator() {
         step++;
       } else {
         clearInterval(interval);
-        statusText.textContent = "✅ Migration complete! Zero data loss detected.";
+        statusText.textContent = "✅ Ready. In a real import, any row with a problem comes back on the fix list before anything goes live.";
         progressWrap.style.display = "none";
         successCard.style.display = "block";
         startBtn.disabled = false;
         startBtn.style.opacity = "1";
-        startBtn.textContent = "🔁 Ingest Another Dataset (Demo)";
+        startBtn.textContent = "🔁 Play it again";
       }
     }, 700);
   });

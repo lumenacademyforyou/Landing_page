@@ -157,6 +157,28 @@ test.describe("Scored static website", () => {
 
   const everyPage = [...pages.map((p) => p.path), "/contact.html"];
 
+  // The SMS has no device feed (RFID and biometric attendance are refused until one exists, decided 2 Dec 2026), no GPS,
+  // and its import checks every row and sends back a fix list; it promises no speed and no "zero data loss". Reading a
+  // staff biometric machine's punch-log file is real, so "biometric" alone is allowed. Go-live task BL-6.
+  const falseClaim = /RFID|Turnstile|Facial Recognition|Smart Card|GPS|zero data loss|Aadhaar|regulatory registry|under 3 seconds/i;
+
+  test("no page or demo claims a device feed, GPS tracking or an import result the apps do not have", async ({ page, request }) => {
+    for (const path of everyPage) {
+      await page.goto(path);
+      expect((await page.locator("body").textContent()) ?? "", path).not.toMatch(falseClaim);
+    }
+    const script = await (await request.get("/assets/js/future-simulations.js")).text();
+    expect(script).not.toMatch(falseClaim);
+  });
+
+  test("the services page's import demo ends on the fix list, not a promise", async ({ page }) => {
+    await page.goto("/services.html");
+    await page.locator("#btn-start-migration").click();
+    await expect(page.locator(".mig-success-result")).toBeVisible({ timeout: 10_000 });
+    await expect(page.locator(".mig-status-text")).toContainText("fix list");
+    await expect(page.locator(".mig-success-result")).toContainText("Every row");
+  });
+
   /* The site self-hosts its one font; a stray Google Fonts link once fetched two families nobody saw. */
   test("pages fetch nothing from other hosts and preload their own font", async ({ page, baseURL }) => {
     const origin = new URL(baseURL).origin;
