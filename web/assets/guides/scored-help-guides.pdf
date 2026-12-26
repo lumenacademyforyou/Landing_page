@@ -363,12 +363,12 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
 endobj
 23 0 obj
-<< /Length 5836 >>
+<< /Length 5861 >>
 stream
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 776.60 Tm /F2 11 Tf (A parent is marked Cannot yet) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 759.60 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( There is no email or usable mobile number, or two guardians share it. The reason is beside the name.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 742.60 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( On the student’s profile, open ) Tj /F2 10 Tf (Guardians) Tj /F1 10 Tf (, remove that person and add them again with the right ) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 728.60 Tm /F1 10 Tf (phone or email. Then press ) Tj /F2 10 Tf (Check) Tj /F1 10 Tf ( again.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 742.60 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( On the student’s profile, open ) Tj /F2 10 Tf (Guardians) Tj /F1 10 Tf (, press ) Tj /F2 10 Tf (Edit) Tj /F1 10 Tf ( beside that person and correct the phone or ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 728.60 Tm /F1 10 Tf (email. Then press ) Tj /F2 10 Tf (Check) Tj /F1 10 Tf ( again.) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 703.20 Tm /F2 11 Tf (The hand-out was closed before it was printed) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 686.20 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Temporary passwords are shown once and kept nowhere.) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 669.20 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Open each parent from the Accounts tab and issue a temporary password.) Tj ET
@@ -861,7 +861,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 45 0 R >>
 endobj
 45 0 obj
-<< /Length 6831 >>
+<< /Length 6958 >>
 stream
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 778.00 Tm (2.) Tj 1 0 0 1 72.00 778.00 Tm /F1 10 Tf (Type the full name and the phone number. Add the email if they will sign in with one.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 761.00 Tm (3.) Tj 1 0 0 1 72.00 761.00 Tm /F1 10 Tf (Choose the ) Tj /F2 10 Tf (Relationship) Tj /F1 10 Tf (.) Tj ET
@@ -873,37 +873,37 @@ BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 677.00 Tm /F1 10 Tf (you link them.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 660.00 Tm (•) Tj 1 0 0 1 72.00 660.00 Tm /F1 10 Tf (Link the same person for a brother or sister. Adding them twice gives the family two records, and their login ) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 646.00 Tm /F1 10 Tf (shows only one child.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 629.00 Tm (•) Tj 1 0 0 1 72.00 629.00 Tm /F1 10 Tf (The first guardian you add becomes the primary one.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 603.60 Tm /F2 11 Tf (Change the main guardian, or remove a wrong one) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 603.60 Tm /F2 11 Tf (Correct a guardian, change the main one, or remove a wrong one) Tj ET
 BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 588.00 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 571.00 Tm (1.) Tj 1 0 0 1 72.00 571.00 Tm /F1 10 Tf (On ) Tj /F2 10 Tf (Overview) Tj /F1 10 Tf (, press ) Tj /F2 10 Tf (Guardians) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 554.00 Tm (2.) Tj 1 0 0 1 72.00 554.00 Tm /F1 10 Tf (Choose how each person is related to the child.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 537.00 Tm (3.) Tj 1 0 0 1 72.00 537.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Make primary) Tj /F1 10 Tf ( beside the one the school should call first.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 520.00 Tm (4.) Tj 1 0 0 1 72.00 520.00 Tm /F1 10 Tf (To take someone off this child, press ) Tj /F2 10 Tf (Remove) Tj /F1 10 Tf (, read what it does, and press ) Tj /F2 10 Tf (Remove guardian) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 503.00 Tm (5.) Tj 1 0 0 1 72.00 503.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Done) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 484.00 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Absence alerts go to the primary guardian’s number. Check it is the right person.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 467.00 Tm (•) Tj 1 0 0 1 72.00 467.00 Tm /F1 10 Tf (Removing someone takes them off this child only. Their record and their other children stay.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 450.00 Tm (•) Tj 1 0 0 1 72.00 450.00 Tm /F1 10 Tf (A phone number or email cannot be edited here. If the person has no login yet, remove them and add ) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 436.00 Tm /F1 10 Tf (them again with the right one.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 410.60 Tm /F2 11 Tf (Add who to ring in an emergency) Tj ET
-BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 395.00 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 378.00 Tm (1.) Tj 1 0 0 1 72.00 378.00 Tm /F1 10 Tf (On ) Tj /F2 10 Tf (Overview) Tj /F1 10 Tf (, go to ) Tj /F2 10 Tf (Emergency contacts) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 361.00 Tm (2.) Tj 1 0 0 1 72.00 361.00 Tm /F1 10 Tf (Type the name, how they are related and the phone number, and press the add button beside them.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 344.00 Tm (3.) Tj 1 0 0 1 72.00 344.00 Tm /F1 10 Tf (Use the arrows to put them in the order they should be called.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 327.00 Tm (•) Tj 1 0 0 1 72.00 327.00 Tm /F1 10 Tf (A student can have at most five.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 310.00 Tm (•) Tj 1 0 0 1 72.00 310.00 Tm /F1 10 Tf (The pencil edits a contact and the bin removes it.) Tj ET
-BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 274.40 Tm /F2 14 Tf (Brothers and sisters) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 249.00 Tm /F2 11 Tf (See the school’s sibling families) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 232.00 Tm (1.) Tj 1 0 0 1 72.00 232.00 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Siblings) Tj /F1 10 Tf ( tab.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 215.00 Tm (2.) Tj 1 0 0 1 72.00 215.00 Tm /F1 10 Tf (Search by a child’s name, admission number or a guardian’s name.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 198.00 Tm (3.) Tj 1 0 0 1 72.00 198.00 Tm /F1 10 Tf (Choose ) Tj /F2 10 Tf (All families) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Linked by the office) Tj /F1 10 Tf ( or ) Tj /F2 10 Tf (Same guardian only) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 181.00 Tm (•) Tj 1 0 0 1 72.00 181.00 Tm /F1 10 Tf (Children who share a guardian are siblings by themselves. You link only those whose parents were ) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 167.00 Tm /F1 10 Tf (entered separately.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 141.60 Tm /F2 11 Tf (Link two children as brother and sister) Tj ET
-BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 126.00 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 109.00 Tm (1.) Tj 1 0 0 1 72.00 109.00 Tm /F1 10 Tf (On the ) Tj /F2 10 Tf (Siblings) Tj /F1 10 Tf ( tab, look at ) Tj /F2 10 Tf (Possibly one family entered twice) Tj /F1 10 Tf ( first. If the pair is there, press ) Tj /F2 10 Tf (Link) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 92.00 Tm (2.) Tj 1 0 0 1 72.00 92.00 Tm /F1 10 Tf (If not, press ) Tj /F2 10 Tf (Link two students) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 75.00 Tm (3.) Tj 1 0 0 1 72.00 75.00 Tm /F1 10 Tf (Find the first child, then their brother or sister, by name or admission number.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 58.00 Tm (4.) Tj 1 0 0 1 72.00 58.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Link as siblings) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 554.00 Tm (2.) Tj 1 0 0 1 72.00 554.00 Tm /F1 10 Tf (To correct a name, mobile or email, press ) Tj /F2 10 Tf (Edit) Tj /F1 10 Tf ( beside the person, change it and press ) Tj /F2 10 Tf (Save details) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 537.00 Tm (3.) Tj 1 0 0 1 72.00 537.00 Tm /F1 10 Tf (Choose how each person is related to the child.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 520.00 Tm (4.) Tj 1 0 0 1 72.00 520.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Make primary) Tj /F1 10 Tf ( beside the one the school should call first.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 503.00 Tm (5.) Tj 1 0 0 1 72.00 503.00 Tm /F1 10 Tf (To take someone off this child, press ) Tj /F2 10 Tf (Remove) Tj /F1 10 Tf (, read what it does, and press ) Tj /F2 10 Tf (Remove guardian) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 486.00 Tm (6.) Tj 1 0 0 1 72.00 486.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Done) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 467.00 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Absence alerts go to the primary guardian’s number. Check it is the right person.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 450.00 Tm (•) Tj 1 0 0 1 72.00 450.00 Tm /F1 10 Tf (Removing someone takes them off this child only. Their record and their other children stay.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 433.00 Tm (•) Tj 1 0 0 1 72.00 433.00 Tm /F1 10 Tf (A correction shows for every child of theirs.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 416.00 Tm (•) Tj 1 0 0 1 72.00 416.00 Tm /F1 10 Tf (A parent with a login signs in with their mobile, so only the administrator or the principal can change that ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 402.00 Tm /F1 10 Tf (number. Call the family back first and check who is asking.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 376.60 Tm /F2 11 Tf (Add who to ring in an emergency) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 361.00 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 344.00 Tm (1.) Tj 1 0 0 1 72.00 344.00 Tm /F1 10 Tf (On ) Tj /F2 10 Tf (Overview) Tj /F1 10 Tf (, go to ) Tj /F2 10 Tf (Emergency contacts) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 327.00 Tm (2.) Tj 1 0 0 1 72.00 327.00 Tm /F1 10 Tf (Type the name, how they are related and the phone number, and press the add button beside them.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 310.00 Tm (3.) Tj 1 0 0 1 72.00 310.00 Tm /F1 10 Tf (Use the arrows to put them in the order they should be called.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 293.00 Tm (•) Tj 1 0 0 1 72.00 293.00 Tm /F1 10 Tf (A student can have at most five.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 276.00 Tm (•) Tj 1 0 0 1 72.00 276.00 Tm /F1 10 Tf (The pencil edits a contact and the bin removes it.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 240.40 Tm /F2 14 Tf (Brothers and sisters) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 215.00 Tm /F2 11 Tf (See the school’s sibling families) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 198.00 Tm (1.) Tj 1 0 0 1 72.00 198.00 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Siblings) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 181.00 Tm (2.) Tj 1 0 0 1 72.00 181.00 Tm /F1 10 Tf (Search by a child’s name, admission number or a guardian’s name.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 164.00 Tm (3.) Tj 1 0 0 1 72.00 164.00 Tm /F1 10 Tf (Choose ) Tj /F2 10 Tf (All families) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Linked by the office) Tj /F1 10 Tf ( or ) Tj /F2 10 Tf (Same guardian only) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 147.00 Tm (•) Tj 1 0 0 1 72.00 147.00 Tm /F1 10 Tf (Children who share a guardian are siblings by themselves. You link only those whose parents were ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 133.00 Tm /F1 10 Tf (entered separately.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 107.60 Tm /F2 11 Tf (Link two children as brother and sister) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 92.00 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 75.00 Tm (1.) Tj 1 0 0 1 72.00 75.00 Tm /F1 10 Tf (On the ) Tj /F2 10 Tf (Siblings) Tj /F1 10 Tf ( tab, look at ) Tj /F2 10 Tf (Possibly one family entered twice) Tj /F1 10 Tf ( first. If the pair is there, press ) Tj /F2 10 Tf (Link) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 58.00 Tm (2.) Tj 1 0 0 1 72.00 58.00 Tm /F1 10 Tf (If not, press ) Tj /F2 10 Tf (Link two students) Tj /F1 10 Tf (.) Tj ET
 BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 20 of 81) Tj ET
 endstream
 endobj
@@ -911,45 +911,47 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 47 0 R >>
 endobj
 47 0 obj
-<< /Length 6591 >>
+<< /Length 6936 >>
 stream
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 778.00 Tm (•) Tj 1 0 0 1 72.00 778.00 Tm /F1 10 Tf (You can also do it from a child’s profile: ) Tj /F2 10 Tf (Overview) Tj /F1 10 Tf (, then ) Tj /F2 10 Tf (Link a sibling) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 761.00 Tm (•) Tj 1 0 0 1 72.00 761.00 Tm /F1 10 Tf (If both already belong to different families, you are asked whether to ) Tj /F2 10 Tf (Merge families) Tj /F1 10 Tf (. Every child in both ) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 747.00 Tm /F1 10 Tf (then becomes a sibling of the others.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 730.00 Tm (•) Tj 1 0 0 1 72.00 730.00 Tm /F1 10 Tf (Linked siblings can have fees moved between them.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 704.60 Tm /F2 11 Tf (Undo a wrong sibling link) Tj ET
-BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 689.00 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 672.00 Tm (1.) Tj 1 0 0 1 72.00 672.00 Tm /F1 10 Tf (Find the family on the ) Tj /F2 10 Tf (Siblings) Tj /F1 10 Tf ( tab.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 655.00 Tm (2.) Tj 1 0 0 1 72.00 655.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Unlink) Tj /F1 10 Tf ( beside the child who does not belong.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 638.00 Tm (3.) Tj 1 0 0 1 72.00 638.00 Tm /F1 10 Tf (Type the reason and press ) Tj /F2 10 Tf (Unlink sibling) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 621.00 Tm (•) Tj 1 0 0 1 72.00 621.00 Tm /F1 10 Tf (Only a link the office made can be undone. Children who share a guardian stay siblings.) Tj ET
-BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 585.40 Tm /F2 14 Tf (Moving and leaving) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 560.00 Tm /F2 11 Tf (Move a child to another section) Tj ET
-BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 544.40 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 527.40 Tm (1.) Tj 1 0 0 1 72.00 527.40 Tm /F1 10 Tf (On the child’s ) Tj /F2 10 Tf (Overview) Tj /F1 10 Tf (, press ) Tj /F2 10 Tf (Move section) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 510.40 Tm (2.) Tj 1 0 0 1 72.00 510.40 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Move to) Tj /F1 10 Tf (, choose the new section. The numbers beside it show how full it is.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 493.40 Tm (3.) Tj 1 0 0 1 72.00 493.40 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (From) Tj /F1 10 Tf (, choose the first day in the new section: today or an earlier day.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 476.40 Tm (4.) Tj 1 0 0 1 72.00 476.40 Tm /F1 10 Tf (Give a new roll number if you know it, and a ) Tj /F2 10 Tf (Reason) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 459.40 Tm (5.) Tj 1 0 0 1 72.00 459.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Move) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 440.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Only within this year. Moving children up to next year’s class is done from School setup, not here.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 423.40 Tm (•) Tj 1 0 0 1 72.00 423.40 Tm /F1 10 Tf (Attendance and marks so far stay with the old section. Fees already billed do not change.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 398.00 Tm /F2 11 Tf (Issue a transfer certificate) Tj ET
-BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 382.40 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 365.40 Tm (1.) Tj 1 0 0 1 72.00 365.40 Tm /F1 10 Tf (On the child’s ) Tj /F2 10 Tf (Overview) Tj /F1 10 Tf (, press ) Tj /F2 10 Tf (Transfer certificate) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 348.40 Tm (2.) Tj 1 0 0 1 72.00 348.40 Tm /F1 10 Tf (Enter the ) Tj /F2 10 Tf (Leaving date) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Conduct) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (Reason for leaving) Tj /F1 10 Tf (. The school joining and remarks are optional.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 331.40 Tm (3.) Tj 1 0 0 1 72.00 331.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Issue certificate) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 314.40 Tm (4.) Tj 1 0 0 1 72.00 314.40 Tm /F1 10 Tf (If fees are still owed, the amount is shown. Collect it first, or press ) Tj /F2 10 Tf (Issue anyway) Tj /F1 10 Tf ( only if the school has ) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 300.40 Tm /F1 10 Tf (agreed.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 283.40 Tm (5.) Tj 1 0 0 1 72.00 283.40 Tm /F1 10 Tf (Open ) Tj /F2 10 Tf (Transfer certificate) Tj /F1 10 Tf ( again and press ) Tj /F2 10 Tf (Print) Tj /F1 10 Tf (. Sign the paper copy.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 264.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Issuing takes the child off the rolls straight away. Do it on the day they leave, not before.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 247.40 Tm (•) Tj 1 0 0 1 72.00 247.40 Tm /F1 10 Tf (All their records stay.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 222.00 Tm /F2 11 Tf (Cancel a certificate and bring the child back) Tj ET
-BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 206.40 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 189.40 Tm (1.) Tj 1 0 0 1 72.00 189.40 Tm /F1 10 Tf (Open the child’s profile and press ) Tj /F2 10 Tf (Transfer certificate) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 172.40 Tm (2.) Tj 1 0 0 1 72.00 172.40 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Cancel this certificate) Tj /F1 10 Tf (, type why, and press ) Tj /F2 10 Tf (Cancel certificate) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 155.40 Tm (3.) Tj 1 0 0 1 72.00 155.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Change status) Tj /F1 10 Tf (, choose ) Tj /F2 10 Tf (On the rolls) Tj /F1 10 Tf (, give the reason and press ) Tj /F2 10 Tf (Change status) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 136.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Cancelling alone does not put the child back. The last step does.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 119.40 Tm (•) Tj 1 0 0 1 72.00 119.40 Tm /F1 10 Tf (If you cannot find a child who has left, set ) Tj /F2 10 Tf (Status) Tj /F1 10 Tf ( to ) Tj /F2 10 Tf (All statuses) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 778.00 Tm (3.) Tj 1 0 0 1 72.00 778.00 Tm /F1 10 Tf (Find the first child, then their brother or sister, by name or admission number.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 761.00 Tm (4.) Tj 1 0 0 1 72.00 761.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Link as siblings) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 744.00 Tm (•) Tj 1 0 0 1 72.00 744.00 Tm /F1 10 Tf (You can also do it from a child’s profile: ) Tj /F2 10 Tf (Overview) Tj /F1 10 Tf (, then ) Tj /F2 10 Tf (Link a sibling) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 727.00 Tm (•) Tj 1 0 0 1 72.00 727.00 Tm /F1 10 Tf (If both already belong to different families, you are asked whether to ) Tj /F2 10 Tf (Merge families) Tj /F1 10 Tf (. Every child in both ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 713.00 Tm /F1 10 Tf (then becomes a sibling of the others.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 696.00 Tm (•) Tj 1 0 0 1 72.00 696.00 Tm /F1 10 Tf (Linked siblings can have fees moved between them.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 670.60 Tm /F2 11 Tf (Undo a wrong sibling link) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 655.00 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 638.00 Tm (1.) Tj 1 0 0 1 72.00 638.00 Tm /F1 10 Tf (Find the family on the ) Tj /F2 10 Tf (Siblings) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 621.00 Tm (2.) Tj 1 0 0 1 72.00 621.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Unlink) Tj /F1 10 Tf ( beside the child who does not belong.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 604.00 Tm (3.) Tj 1 0 0 1 72.00 604.00 Tm /F1 10 Tf (Type the reason and press ) Tj /F2 10 Tf (Unlink sibling) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 587.00 Tm (•) Tj 1 0 0 1 72.00 587.00 Tm /F1 10 Tf (Only a link the office made can be undone. Children who share a guardian stay siblings.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 551.40 Tm /F2 14 Tf (Moving and leaving) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 526.00 Tm /F2 11 Tf (Move a child to another section) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 510.40 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 493.40 Tm (1.) Tj 1 0 0 1 72.00 493.40 Tm /F1 10 Tf (On the child’s ) Tj /F2 10 Tf (Overview) Tj /F1 10 Tf (, press ) Tj /F2 10 Tf (Move section) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 476.40 Tm (2.) Tj 1 0 0 1 72.00 476.40 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Move to) Tj /F1 10 Tf (, choose the new section. The numbers beside it show how full it is.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 459.40 Tm (3.) Tj 1 0 0 1 72.00 459.40 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (From) Tj /F1 10 Tf (, choose the first day in the new section: today or an earlier day.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 442.40 Tm (4.) Tj 1 0 0 1 72.00 442.40 Tm /F1 10 Tf (Give a new roll number if you know it, and a ) Tj /F2 10 Tf (Reason) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 425.40 Tm (5.) Tj 1 0 0 1 72.00 425.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Move) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 406.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Only within this year. Moving children up to next year’s class is done from School setup, not here.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 389.40 Tm (•) Tj 1 0 0 1 72.00 389.40 Tm /F1 10 Tf (Attendance and marks so far stay with the old section. Fees already billed do not change.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 364.00 Tm /F2 11 Tf (Issue a transfer certificate) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 348.40 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 331.40 Tm (1.) Tj 1 0 0 1 72.00 331.40 Tm /F1 10 Tf (On the child’s ) Tj /F2 10 Tf (Overview) Tj /F1 10 Tf (, press ) Tj /F2 10 Tf (Transfer certificate) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 314.40 Tm (2.) Tj 1 0 0 1 72.00 314.40 Tm /F1 10 Tf (Enter the ) Tj /F2 10 Tf (Leaving date) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Conduct) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (Reason for leaving) Tj /F1 10 Tf (. The school joining and remarks are optional.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 297.40 Tm (3.) Tj 1 0 0 1 72.00 297.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Issue certificate) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 280.40 Tm (4.) Tj 1 0 0 1 72.00 280.40 Tm /F1 10 Tf (If fees are still owed, the amount is shown. Collect it first, or press ) Tj /F2 10 Tf (Issue anyway) Tj /F1 10 Tf ( only if the school has ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 266.40 Tm /F1 10 Tf (agreed.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 249.40 Tm (5.) Tj 1 0 0 1 72.00 249.40 Tm /F1 10 Tf (Open ) Tj /F2 10 Tf (Transfer certificate) Tj /F1 10 Tf ( again and press ) Tj /F2 10 Tf (Print) Tj /F1 10 Tf (. Sign the paper copy.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 230.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Issuing takes the child off the rolls straight away. Do it on the day they leave, not before.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 213.40 Tm (•) Tj 1 0 0 1 72.00 213.40 Tm /F1 10 Tf (All their records stay.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 188.00 Tm /F2 11 Tf (Cancel a certificate and bring the child back) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 172.40 Tm /F1 9 Tf (Who can do it: Administrator, principal and admissions officer) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 155.40 Tm (1.) Tj 1 0 0 1 72.00 155.40 Tm /F1 10 Tf (Open the child’s profile and press ) Tj /F2 10 Tf (Transfer certificate) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 138.40 Tm (2.) Tj 1 0 0 1 72.00 138.40 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Cancel this certificate) Tj /F1 10 Tf (, type why, and press ) Tj /F2 10 Tf (Cancel certificate) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 121.40 Tm (3.) Tj 1 0 0 1 72.00 121.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Change status) Tj /F1 10 Tf (, choose ) Tj /F2 10 Tf (On the rolls) Tj /F1 10 Tf (, give the reason and press ) Tj /F2 10 Tf (Change status) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 102.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Cancelling alone does not put the child back. The last step does.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 85.40 Tm (•) Tj 1 0 0 1 72.00 85.40 Tm /F1 10 Tf (If you cannot find a child who has left, set ) Tj /F2 10 Tf (Status) Tj /F1 10 Tf ( to ) Tj /F2 10 Tf (All statuses) Tj /F1 10 Tf (.) Tj ET
 BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 21 of 81) Tj ET
 endstream
 endobj
@@ -1044,7 +1046,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 53 0 R >>
 endobj
 53 0 obj
-<< /Length 4555 >>
+<< /Length 4551 >>
 stream
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 776.60 Tm /F2 11 Tf (Students, top and tabs) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 759.60 Tm (•) Tj 1 0 0 1 72.00 759.60 Tm /F2 10 Tf (Add a student) Tj /F1 10 Tf (: Opens the form for one new child.) Tj ET
@@ -1062,7 +1064,7 @@ BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 564.20 Tm (•) Tj 1 0 0 1 72.00 564.
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 547.20 Tm (•) Tj 1 0 0 1 72.00 547.20 Tm /F2 10 Tf (Reject…) Tj /F1 10 Tf (: Refuses it, with a reason the family reads.) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 521.80 Tm /F2 11 Tf (Profile, Manage this student) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 504.80 Tm (•) Tj 1 0 0 1 72.00 504.80 Tm /F2 10 Tf (Edit details) Tj /F1 10 Tf (: Corrects the name, numbers, dates and gender.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 487.80 Tm (•) Tj 1 0 0 1 72.00 487.80 Tm /F2 10 Tf (Guardians) Tj /F1 10 Tf (: Adds a guardian, changes how each one is related and who is primary, or removes one.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 487.80 Tm (•) Tj 1 0 0 1 72.00 487.80 Tm /F2 10 Tf (Guardians) Tj /F1 10 Tf (: Adds a guardian, corrects their details, changes who is primary, or removes one.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 470.80 Tm (•) Tj 1 0 0 1 72.00 470.80 Tm /F2 10 Tf (Move section) Tj /F1 10 Tf (: Moves the child to another section this year, from a date.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 453.80 Tm (•) Tj 1 0 0 1 72.00 453.80 Tm /F2 10 Tf (Transfer certificate) Tj /F1 10 Tf (: Issues, prints or cancels the certificate.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 436.80 Tm (•) Tj 1 0 0 1 72.00 436.80 Tm /F2 10 Tf (Change status) Tj /F1 10 Tf (: Takes the child off the rolls or puts them back.) Tj ET
@@ -1304,15 +1306,15 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 65 0 R >>
 endobj
 65 0 obj
-<< /Length 5522 >>
+<< /Length 5506 >>
 stream
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 776.60 Tm /F2 11 Tf (Record that someone has left) Tj ET
 BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 761.00 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 744.00 Tm (1.) Tj 1 0 0 1 72.00 744.00 Tm /F1 10 Tf (If they are a class teacher, give each of their sections another one under ) Tj /F2 10 Tf (School setup > Who teaches ) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 730.00 Tm /F2 10 Tf (what) Tj /F1 10 Tf (.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 713.00 Tm (2.) Tj 1 0 0 1 72.00 713.00 Tm /F1 10 Tf (On their last day, open Users & Roles and deactivate their login.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 696.00 Tm (3.) Tj 1 0 0 1 72.00 696.00 Tm /F1 10 Tf (Wait until their last month’s payroll is locked. The payroll leaves out anyone marked as left, so their final ) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 682.00 Tm /F1 10 Tf (pay would be missing.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 696.00 Tm (3.) Tj 1 0 0 1 72.00 696.00 Tm /F1 10 Tf (In HR & Payroll, enter their last day on the employment record. Without it, the payroll leaves out their final ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 682.00 Tm /F1 10 Tf (pay.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 665.00 Tm (4.) Tj 1 0 0 1 72.00 665.00 Tm /F1 10 Tf (Open the person here, press ) Tj /F2 10 Tf (Mark as left) Tj /F1 10 Tf ( and confirm.) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 646.00 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Marking someone as left does not stop their login. Only deactivating it does.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 629.00 Tm (•) Tj 1 0 0 1 72.00 629.00 Tm /F1 10 Tf (Nothing they recorded is deleted.) Tj ET
@@ -1578,7 +1580,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 77 0 R >>
 endobj
 77 0 obj
-<< /Length 5402 >>
+<< /Length 5492 >>
 stream
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 778.00 Tm (•) Tj 1 0 0 1 72.00 778.00 Tm /F1 10 Tf (After a paper is verified, its scan cannot be replaced. Record the renewal instead.) Tj ET
 BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 742.40 Tm /F2 14 Tf (Use cases) Tj ET
@@ -1597,24 +1599,25 @@ BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 513.20 Tm /F2 11 Tf (A teacher leaves on the 
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 496.20 Tm (1.) Tj 1 0 0 1 72.00 496.20 Tm /F1 10 Tf (On their record, press ) Tj /F2 10 Tf (Record a change) Tj /F1 10 Tf ( and enter the 15th under ) Tj /F2 10 Tf (Ends \(fixed term, or the last day\)) Tj /F1 10 Tf (.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 479.20 Tm (2.) Tj 1 0 0 1 72.00 479.20 Tm /F1 10 Tf (Open the run and press their line. It says how many days they were not employed.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 462.20 Tm (3.) Tj 1 0 0 1 72.00 462.20 Tm /F1 10 Tf (If the run was worked before you entered the date, press ) Tj /F2 10 Tf (Work again) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 445.20 Tm (4.) Tj 1 0 0 1 72.00 445.20 Tm /F1 10 Tf (Mark the person as left only after the month is locked, or the run leaves them out.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 428.20 Tm (5.) Tj 1 0 0 1 72.00 428.20 Tm /F1 10 Tf (Ask for the relieving and experience letters.) Tj ET
-BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 392.60 Tm /F2 14 Tf (Problems and how to fix them) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 367.20 Tm /F2 11 Tf (An earlier month’s run is not locked yet: finish it first) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 350.20 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Tax and professional tax depend on what was paid in the months before.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 333.20 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Have the earlier month approved, or delete its draft if it was opened by mistake.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 307.80 Tm /F2 11 Tf (Attendance, unpaid leave or employment dates changed after this month was worked) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 290.80 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The figures on the run are out of date.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 273.80 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Press ) Tj /F2 10 Tf (Work again) Tj /F1 10 Tf (, check the lines, and send it.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 248.40 Tm /F2 11 Tf (No salary is given for this month, so nothing is paid.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 231.40 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The person has no salary that starts in or before this month.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 214.40 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Give them a salary, then press ) Tj /F2 10 Tf (Work again) Tj /F1 10 Tf ( on the run.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 189.00 Tm /F2 11 Tf (A CBSE school pays salaries through the bank) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 172.00 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The people it names have no bank account on record.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 155.00 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Add the account and IFSC under ) Tj /F2 10 Tf (Edit IDs) Tj /F1 10 Tf ( on their record, or hold their salary.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 129.60 Tm /F2 11 Tf (You cannot decide your own request) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 112.60 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The person who sent the run cannot approve it.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 95.60 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Ask the principal, or another administrator.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 445.20 Tm (4.) Tj 1 0 0 1 72.00 445.20 Tm /F1 10 Tf (Then you can mark the person as left. The run still pays them for that month, because the last day is ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 431.20 Tm /F1 10 Tf (entered.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 414.20 Tm (5.) Tj 1 0 0 1 72.00 414.20 Tm /F1 10 Tf (Ask for the relieving and experience letters.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 378.60 Tm /F2 14 Tf (Problems and how to fix them) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 353.20 Tm /F2 11 Tf (An earlier month’s run is not locked yet: finish it first) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 336.20 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Tax and professional tax depend on what was paid in the months before.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 319.20 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Have the earlier month approved, or delete its draft if it was opened by mistake.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 293.80 Tm /F2 11 Tf (Attendance, unpaid leave or employment dates changed after this month was worked) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 276.80 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The figures on the run are out of date.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 259.80 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Press ) Tj /F2 10 Tf (Work again) Tj /F1 10 Tf (, check the lines, and send it.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 234.40 Tm /F2 11 Tf (No salary is given for this month, so nothing is paid.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 217.40 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The person has no salary that starts in or before this month.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 200.40 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Give them a salary, then press ) Tj /F2 10 Tf (Work again) Tj /F1 10 Tf ( on the run.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 175.00 Tm /F2 11 Tf (A CBSE school pays salaries through the bank) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 158.00 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The people it names have no bank account on record.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 141.00 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Add the account and IFSC under ) Tj /F2 10 Tf (Edit IDs) Tj /F1 10 Tf ( on their record, or hold their salary.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 115.60 Tm /F2 11 Tf (You cannot decide your own request) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 98.60 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The person who sent the run cannot approve it.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 81.60 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Ask the principal, or another administrator.) Tj ET
 BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 36 of 81) Tj ET
 endstream
 endobj
@@ -1890,7 +1893,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 91 0 R >>
 endobj
 91 0 obj
-<< /Length 6877 >>
+<< /Length 6876 >>
 stream
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 776.60 Tm /F2 11 Tf (Approve a card and send it to the family) Tj ET
 BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 761.00 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
@@ -1900,8 +1903,8 @@ BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 710.00 Tm (3.) Tj 1 0 0 1 72.00 710
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 693.00 Tm (4.) Tj 1 0 0 1 72.00 693.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Approve) Tj /F1 10 Tf (. The card goes to the family straight away as a PDF, and they are told.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 676.00 Tm (5.) Tj 1 0 0 1 72.00 676.00 Tm /F1 10 Tf (If something is wrong, type a note and press ) Tj /F2 10 Tf (Return) Tj /F1 10 Tf ( instead. It goes back to the class teacher.) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 657.00 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Approving publishes. There is no second step to stop it, so read the card first.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 640.00 Tm (•) Tj 1 0 0 1 72.00 640.00 Tm /F2 10 Tf (Publish every submitted card) Tj /F1 10 Tf ( lights up only when a card is approved but did not go out. Cards still ) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 626.00 Tm /F1 10 Tf (waiting need your approval one by one.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 640.00 Tm (•) Tj 1 0 0 1 72.00 640.00 Tm /F2 10 Tf (Publish every approved card) Tj /F1 10 Tf ( lights up only when a card is approved but did not go out. Cards still waiting ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 626.00 Tm /F1 10 Tf (need your approval one by one.) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 600.60 Tm /F2 11 Tf (Correct a card already published) Tj ET
 BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 585.00 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 568.00 Tm (1.) Tj 1 0 0 1 72.00 568.00 Tm /F1 10 Tf (Find the child under ) Tj /F2 10 Tf (Publish) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Report cards) Tj /F1 10 Tf (, and press ) Tj /F2 10 Tf (Open) Tj /F1 10 Tf (.) Tj ET
@@ -3026,7 +3029,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 145 0 R >>
 endobj
 145 0 obj
-<< /Length 5936 >>
+<< /Length 6029 >>
 stream
 BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 761.20 Tm /F2 22 Tf (EMIS, UDISE+ and APAAR) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 741.80 Tm /F1 11 Tf (Keep each child’s government numbers, EMIS, APAAR and PEN, complete and correct, ready for the ) Tj ET
@@ -3039,33 +3042,34 @@ BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 627.80 Tm /F2 10 Tf (nothing here reaches the
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 610.80 Tm (•) Tj 1 0 0 1 72.00 610.80 Tm /F1 10 Tf (EMIS: 16 digits, starting with 33. APAAR: 12 digits. PEN: 11 digits. Copy them from the certificate, never ) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 596.80 Tm /F1 10 Tf (from memory.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 579.80 Tm (•) Tj 1 0 0 1 72.00 579.80 Tm /F1 10 Tf (Each number belongs to one child. The app refuses one that is already used.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 562.80 Tm (•) Tj 1 0 0 1 72.00 562.80 Tm /F1 10 Tf (These screens are not in the menu yet. Press ) Tj /F2 10 Tf (Open this screen) Tj /F1 10 Tf ( under any task in this guide to go there.) Tj ET
-BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 527.20 Tm /F2 14 Tf (Numbers for every child) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 501.80 Tm /F2 11 Tf (See who has no number yet) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 484.80 Tm (1.) Tj 1 0 0 1 72.00 484.80 Tm /F1 10 Tf (Open UDISE+ And APAAR. The cards at the top say how many children have each number.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 467.80 Tm (2.) Tj 1 0 0 1 72.00 467.80 Tm /F1 10 Tf (On ) Tj /F2 10 Tf (Students) Tj /F1 10 Tf (, choose ) Tj /F2 10 Tf (No EMIS number) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (APAAR pending) Tj /F1 10 Tf ( or ) Tj /F2 10 Tf (No PEN) Tj /F1 10 Tf ( from the list.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 450.80 Tm (3.) Tj 1 0 0 1 72.00 450.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Show more students) Tj /F1 10 Tf ( at the bottom for the rest.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 425.40 Tm /F2 11 Tf (Enter missing numbers one after another) Tj ET
-BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 409.80 Tm /F1 9 Tf (Who can do it: Administrator and admissions officer) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 392.80 Tm (1.) Tj 1 0 0 1 72.00 392.80 Tm /F1 10 Tf (Collect the numbers first, from the transfer certificate or the family.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 375.80 Tm (2.) Tj 1 0 0 1 72.00 375.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Enter numbers one by one) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 358.80 Tm (3.) Tj 1 0 0 1 72.00 358.80 Tm /F1 10 Tf (Type the numbers you have for the child shown. Leave a box empty if you do not have it.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 341.80 Tm (4.) Tj 1 0 0 1 72.00 341.80 Tm /F1 10 Tf (Save to go to the next child, or press ) Tj /F2 10 Tf (Skip this student) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 324.80 Tm (5.) Tj 1 0 0 1 72.00 324.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Save and close) Tj /F1 10 Tf ( when you want to stop.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 307.80 Tm (•) Tj 1 0 0 1 72.00 307.80 Tm /F1 10 Tf (An APAAR ID can wait. Nothing else in the app depends on it.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 282.40 Tm /F2 11 Tf (Correct one child’s number) Tj ET
-BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 266.80 Tm /F1 9 Tf (Who can do it: Administrator and admissions officer) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 249.80 Tm (1.) Tj 1 0 0 1 72.00 249.80 Tm /F1 10 Tf (Search for the child under ) Tj /F2 10 Tf (Students) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 232.80 Tm (2.) Tj 1 0 0 1 72.00 232.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Edit) Tj /F1 10 Tf ( on their row.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 215.80 Tm (3.) Tj 1 0 0 1 72.00 215.80 Tm /F1 10 Tf (Type the right number, or empty the box to clear it.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 198.80 Tm (4.) Tj 1 0 0 1 72.00 198.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Save) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 173.40 Tm /F2 11 Tf (Download the numbers for the yearly return) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 156.40 Tm (1.) Tj 1 0 0 1 72.00 156.40 Tm /F1 10 Tf (Open UDISE+ And APAAR.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 139.40 Tm (2.) Tj 1 0 0 1 72.00 139.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Show more students) Tj /F1 10 Tf ( until everyone is listed. The file holds only the rows on screen.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 122.40 Tm (3.) Tj 1 0 0 1 72.00 122.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Download) Tj /F1 10 Tf ( at the top.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 105.40 Tm (4.) Tj 1 0 0 1 72.00 105.40 Tm /F1 10 Tf (Compare the file with the portal, class by class.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 86.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( The file holds children’s government numbers. Keep it on a school computer and delete it when you ) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 72.40 Tm /F1 10 Tf (have finished.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 562.80 Tm (•) Tj 1 0 0 1 72.00 562.80 Tm /F1 10 Tf (These screens are not in the menu. Type “EMIS” or “UDISE” in the search box at the top, or press ) Tj /F2 10 Tf (Open ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 548.80 Tm /F2 10 Tf (this screen) Tj /F1 10 Tf ( under any task here.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 513.20 Tm /F2 14 Tf (Numbers for every child) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 487.80 Tm /F2 11 Tf (See who has no number yet) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 470.80 Tm (1.) Tj 1 0 0 1 72.00 470.80 Tm /F1 10 Tf (Open UDISE+ And APAAR. The cards at the top say how many children have each number.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 453.80 Tm (2.) Tj 1 0 0 1 72.00 453.80 Tm /F1 10 Tf (On ) Tj /F2 10 Tf (Students) Tj /F1 10 Tf (, choose ) Tj /F2 10 Tf (No EMIS number) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (APAAR pending) Tj /F1 10 Tf ( or ) Tj /F2 10 Tf (No PEN) Tj /F1 10 Tf ( from the list.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 436.80 Tm (3.) Tj 1 0 0 1 72.00 436.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Show more students) Tj /F1 10 Tf ( at the bottom for the rest.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 411.40 Tm /F2 11 Tf (Enter missing numbers one after another) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 395.80 Tm /F1 9 Tf (Who can do it: Administrator and admissions officer) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 378.80 Tm (1.) Tj 1 0 0 1 72.00 378.80 Tm /F1 10 Tf (Collect the numbers first, from the transfer certificate or the family.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 361.80 Tm (2.) Tj 1 0 0 1 72.00 361.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Enter numbers one by one) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 344.80 Tm (3.) Tj 1 0 0 1 72.00 344.80 Tm /F1 10 Tf (Type the numbers you have for the child shown. Leave a box empty if you do not have it.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 327.80 Tm (4.) Tj 1 0 0 1 72.00 327.80 Tm /F1 10 Tf (Save to go to the next child, or press ) Tj /F2 10 Tf (Skip this student) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 310.80 Tm (5.) Tj 1 0 0 1 72.00 310.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Save and close) Tj /F1 10 Tf ( when you want to stop.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 293.80 Tm (•) Tj 1 0 0 1 72.00 293.80 Tm /F1 10 Tf (An APAAR ID can wait. Nothing else in the app depends on it.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 268.40 Tm /F2 11 Tf (Correct one child’s number) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 252.80 Tm /F1 9 Tf (Who can do it: Administrator and admissions officer) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 235.80 Tm (1.) Tj 1 0 0 1 72.00 235.80 Tm /F1 10 Tf (Search for the child under ) Tj /F2 10 Tf (Students) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 218.80 Tm (2.) Tj 1 0 0 1 72.00 218.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Edit) Tj /F1 10 Tf ( on their row.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 201.80 Tm (3.) Tj 1 0 0 1 72.00 201.80 Tm /F1 10 Tf (Type the right number, or empty the box to clear it.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 184.80 Tm (4.) Tj 1 0 0 1 72.00 184.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Save) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 159.40 Tm /F2 11 Tf (Download the numbers for the yearly return) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 142.40 Tm (1.) Tj 1 0 0 1 72.00 142.40 Tm /F1 10 Tf (Open UDISE+ And APAAR.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 125.40 Tm (2.) Tj 1 0 0 1 72.00 125.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Show more students) Tj /F1 10 Tf ( until everyone is listed. The file holds only the rows on screen.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 108.40 Tm (3.) Tj 1 0 0 1 72.00 108.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Download) Tj /F1 10 Tf ( at the top.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 91.40 Tm (4.) Tj 1 0 0 1 72.00 91.40 Tm /F1 10 Tf (Compare the file with the portal, class by class.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 72.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( The file holds children’s government numbers. Keep it on a school computer and delete it when you ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 58.40 Tm /F1 10 Tf (have finished.) Tj ET
 BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 70 of 81) Tj ET
 endstream
 endobj
@@ -3278,7 +3282,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 157 0 R >>
 endobj
 157 0 obj
-<< /Length 6221 >>
+<< /Length 6112 >>
 stream
 BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 761.20 Tm /F2 22 Tf (Consent & Privacy) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 741.80 Tm /F1 11 Tf (Ask families for permission to use their child’s details, see who has answered, and handle requests ) Tj ET
@@ -3288,34 +3292,34 @@ BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 672.80 Tm /F2 14 Tf (Before you start) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 655.80 Tm (•) Tj 1 0 0 1 72.00 655.80 Tm /F1 10 Tf (India’s data protection law, the DPDP Act, asks a school to get a parent’s clear consent. This screen keeps ) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 641.80 Tm /F1 10 Tf (the proof.) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 624.80 Tm (•) Tj 1 0 0 1 72.00 624.80 Tm /F1 10 Tf (Nothing is ever erased or edited here. A change of mind is a new entry.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 607.80 Tm (•) Tj 1 0 0 1 72.00 607.80 Tm /F1 10 Tf (The screen is not in the menu yet. Press ) Tj /F2 10 Tf (Open this screen) Tj /F1 10 Tf ( under any task in this guide to go there.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 590.80 Tm (•) Tj 1 0 0 1 72.00 590.80 Tm /F1 10 Tf (The two tiles about data retention and advertising are examples, not your school’s figures.) Tj ET
-BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 555.20 Tm /F2 14 Tf (Consent) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 529.80 Tm /F2 11 Tf (Publish a consent notice) Tj ET
-BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 514.20 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 497.20 Tm (1.) Tj 1 0 0 1 72.00 497.20 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Publish a notice) Tj /F1 10 Tf ( at the top.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 480.20 Tm (2.) Tj 1 0 0 1 72.00 480.20 Tm /F1 10 Tf (Give it a short ) Tj /F2 10 Tf (Code) Tj /F1 10 Tf ( such as photos, and a name families will understand.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 463.20 Tm (3.) Tj 1 0 0 1 72.00 463.20 Tm /F1 10 Tf (Type the ) Tj /F2 10 Tf (Exact wording) Tj /F1 10 Tf (. Say what you collect, why, and for how long.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 446.20 Tm (4.) Tj 1 0 0 1 72.00 446.20 Tm /F1 10 Tf (Tick ) Tj /F2 10 Tf (Required: count it towards every child’s consent) Tj /F1 10 Tf ( if the school cannot do without it.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 429.20 Tm (5.) Tj 1 0 0 1 72.00 429.20 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Publish) Tj /F1 10 Tf (. Parents see it in their app at once.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 410.20 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( To change a notice, publish it again with the same code. Every parent must then answer the new ) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 396.20 Tm /F1 10 Tf (wording, even those who agreed before.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 379.20 Tm (•) Tj 1 0 0 1 72.00 379.20 Tm /F1 10 Tf (Have the wording checked by the person who advises the school on law.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 353.80 Tm /F2 11 Tf (See who has answered) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 336.80 Tm (1.) Tj 1 0 0 1 72.00 336.80 Tm /F1 10 Tf (On the ) Tj /F2 10 Tf (Consent) Tj /F1 10 Tf ( tab, go to ) Tj /F2 10 Tf (Who has answered) Tj /F1 10 Tf ( and choose the section.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 319.80 Tm (2.) Tj 1 0 0 1 72.00 319.80 Tm /F1 10 Tf (The first table counts each notice: ) Tj /F2 10 Tf (Granted) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Withdrawn) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Guardians differ) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (No answer) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 302.80 Tm (3.) Tj 1 0 0 1 72.00 302.80 Tm /F1 10 Tf (The second table shows each child.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 285.80 Tm (4.) Tj 1 0 0 1 72.00 285.80 Tm /F1 10 Tf (Follow up ) Tj /F2 10 Tf (No answer) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (Guardians differ) Tj /F1 10 Tf ( with the family.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 268.80 Tm (•) Tj 1 0 0 1 72.00 268.80 Tm /F1 10 Tf (Parents answer in their app under ) Tj /F2 10 Tf (More) Tj /F1 10 Tf (, in the ) Tj /F2 10 Tf (Consent centre) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 251.80 Tm (•) Tj 1 0 0 1 72.00 251.80 Tm /F1 10 Tf (If one parent agrees and the other refuses, speak to both. Do not treat it as a yes.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 226.40 Tm /F2 11 Tf (Record a signed paper form) Tj ET
-BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 210.80 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 193.80 Tm (1.) Tj 1 0 0 1 72.00 193.80 Tm /F1 10 Tf (Find the child under ) Tj /F2 10 Tf (Who has answered) Tj /F1 10 Tf ( and press ) Tj /F2 10 Tf (Record) Tj /F1 10 Tf ( on the right notice.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 176.80 Tm (2.) Tj 1 0 0 1 72.00 176.80 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Answer) Tj /F1 10 Tf (, choose ) Tj /F2 10 Tf (Consent given) Tj /F1 10 Tf ( or ) Tj /F2 10 Tf (Consent withdrawn) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 159.80 Tm (3.) Tj 1 0 0 1 72.00 159.80 Tm /F1 10 Tf (Choose the ) Tj /F2 10 Tf (Guardian who signed) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (How it was collected) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 142.80 Tm (4.) Tj 1 0 0 1 72.00 142.80 Tm /F1 10 Tf (Write ) Tj /F2 10 Tf (Where the signed form is filed) Tj /F1 10 Tf (, so it can be found later.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 125.80 Tm (5.) Tj 1 0 0 1 72.00 125.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Record consent) Tj /F1 10 Tf (.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 106.80 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Keep the paper. If you add a scan, the app keeps only its name and a fingerprint, not the picture.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 607.80 Tm (•) Tj 1 0 0 1 72.00 607.80 Tm /F1 10 Tf (The screen is not in the menu. Type “consent” in the search box at the top, or press ) Tj /F2 10 Tf (Open this screen) Tj /F1 10 Tf ( ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 593.80 Tm /F1 10 Tf (under any task here.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 558.20 Tm /F2 14 Tf (Consent) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 532.80 Tm /F2 11 Tf (Publish a consent notice) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 517.20 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 500.20 Tm (1.) Tj 1 0 0 1 72.00 500.20 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Publish a notice) Tj /F1 10 Tf ( at the top.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 483.20 Tm (2.) Tj 1 0 0 1 72.00 483.20 Tm /F1 10 Tf (Give it a short ) Tj /F2 10 Tf (Code) Tj /F1 10 Tf ( such as photos, and a name families will understand.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 466.20 Tm (3.) Tj 1 0 0 1 72.00 466.20 Tm /F1 10 Tf (Type the ) Tj /F2 10 Tf (Exact wording) Tj /F1 10 Tf (. Say what you collect, why, and for how long.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 449.20 Tm (4.) Tj 1 0 0 1 72.00 449.20 Tm /F1 10 Tf (Tick ) Tj /F2 10 Tf (Required: count it towards every child’s consent) Tj /F1 10 Tf ( if the school cannot do without it.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 432.20 Tm (5.) Tj 1 0 0 1 72.00 432.20 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Publish) Tj /F1 10 Tf (. Parents see it in their app at once.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 413.20 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( To change a notice, publish it again with the same code. Every parent must then answer the new ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 399.20 Tm /F1 10 Tf (wording, even those who agreed before.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 382.20 Tm (•) Tj 1 0 0 1 72.00 382.20 Tm /F1 10 Tf (Have the wording checked by the person who advises the school on law.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 356.80 Tm /F2 11 Tf (See who has answered) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 339.80 Tm (1.) Tj 1 0 0 1 72.00 339.80 Tm /F1 10 Tf (On the ) Tj /F2 10 Tf (Consent) Tj /F1 10 Tf ( tab, go to ) Tj /F2 10 Tf (Who has answered) Tj /F1 10 Tf ( and choose the section.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 322.80 Tm (2.) Tj 1 0 0 1 72.00 322.80 Tm /F1 10 Tf (The first table counts each notice: ) Tj /F2 10 Tf (Granted) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Withdrawn) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Guardians differ) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (No answer) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 305.80 Tm (3.) Tj 1 0 0 1 72.00 305.80 Tm /F1 10 Tf (The second table shows each child.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 288.80 Tm (4.) Tj 1 0 0 1 72.00 288.80 Tm /F1 10 Tf (Follow up ) Tj /F2 10 Tf (No answer) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (Guardians differ) Tj /F1 10 Tf ( with the family.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 271.80 Tm (•) Tj 1 0 0 1 72.00 271.80 Tm /F1 10 Tf (Parents answer in their app under ) Tj /F2 10 Tf (More) Tj /F1 10 Tf (, in the ) Tj /F2 10 Tf (Consent centre) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 254.80 Tm (•) Tj 1 0 0 1 72.00 254.80 Tm /F1 10 Tf (If one parent agrees and the other refuses, speak to both. Do not treat it as a yes.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 229.40 Tm /F2 11 Tf (Record a signed paper form) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 213.80 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 196.80 Tm (1.) Tj 1 0 0 1 72.00 196.80 Tm /F1 10 Tf (Find the child under ) Tj /F2 10 Tf (Who has answered) Tj /F1 10 Tf ( and press ) Tj /F2 10 Tf (Record) Tj /F1 10 Tf ( on the right notice.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 179.80 Tm (2.) Tj 1 0 0 1 72.00 179.80 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Answer) Tj /F1 10 Tf (, choose ) Tj /F2 10 Tf (Consent given) Tj /F1 10 Tf ( or ) Tj /F2 10 Tf (Consent withdrawn) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 162.80 Tm (3.) Tj 1 0 0 1 72.00 162.80 Tm /F1 10 Tf (Choose the ) Tj /F2 10 Tf (Guardian who signed) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (How it was collected) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 145.80 Tm (4.) Tj 1 0 0 1 72.00 145.80 Tm /F1 10 Tf (Write ) Tj /F2 10 Tf (Where the signed form is filed) Tj /F1 10 Tf (, so it can be found later.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 128.80 Tm (5.) Tj 1 0 0 1 72.00 128.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Record consent) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 109.80 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Keep the paper. If you add a scan, the app keeps only its name and a fingerprint, not the picture.) Tj ET
 BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 76 of 81) Tj ET
 endstream
 endobj
@@ -3368,7 +3372,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 161 0 R >>
 endobj
 161 0 obj
-<< /Length 4832 >>
+<< /Length 4193 >>
 stream
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 776.60 Tm /F2 11 Tf (Parents’ meeting) Tj ET
 BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 759.60 Tm (1.) Tj 1 0 0 1 72.00 759.60 Tm /F1 10 Tf (Take the list of ) Tj /F2 10 Tf (No answer) Tj /F1 10 Tf ( for the section.) Tj ET
@@ -3384,27 +3388,23 @@ BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 571.20 Tm /F2 10 Tf (What to do:) Tj /F1 10 T
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 545.80 Tm /F2 11 Tf (“Nothing to count yet”) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 528.80 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The section has no students, or no notice is published.) Tj ET
 BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 511.80 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Publish a notice, or choose another section.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 486.40 Tm /F2 11 Tf (The sample dossier does not match our school) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 469.40 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( ) Tj /F2 10 Tf (Download sample dossier) Tj /F1 10 Tf ( is an example with no real figures.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 452.40 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Never give it to an officer or an auditor. Show them this screen instead.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 427.00 Tm /F2 11 Tf (A request says Overdue) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 410.00 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The day to answer by has passed.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 393.00 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Call the family today, then finish the request with the answer.) Tj ET
-BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 357.40 Tm /F2 14 Tf (Every button and what it does) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 332.00 Tm /F2 11 Tf (At the top) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 315.00 Tm (•) Tj 1 0 0 1 72.00 315.00 Tm /F2 10 Tf (Publish a notice) Tj /F1 10 Tf (: Asks every family for a permission.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 298.00 Tm (•) Tj 1 0 0 1 72.00 298.00 Tm /F2 10 Tf (Record a request) Tj /F1 10 Tf (: Logs what a family asked for.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 281.00 Tm (•) Tj 1 0 0 1 72.00 281.00 Tm /F2 10 Tf (Download sample dossier) Tj /F1 10 Tf (: Saves an example. It is not about your school.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 255.60 Tm /F2 11 Tf (Consent) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 238.60 Tm (•) Tj 1 0 0 1 72.00 238.60 Tm /F2 10 Tf (Record) Tj /F1 10 Tf (: Records a signed form for one child.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 221.60 Tm (•) Tj 1 0 0 1 72.00 221.60 Tm /F2 10 Tf (Record consent) Tj /F1 10 Tf (: Saves a yes.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 204.60 Tm (•) Tj 1 0 0 1 72.00 204.60 Tm /F2 10 Tf (Record withdrawal) Tj /F1 10 Tf (: Saves a no.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 187.60 Tm (•) Tj 1 0 0 1 72.00 187.60 Tm /F2 10 Tf (Exact wording shown to guardians) Tj /F1 10 Tf (: Opens the words families read.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 170.60 Tm (•) Tj 1 0 0 1 72.00 170.60 Tm /F2 10 Tf (Show older forms) Tj /F1 10 Tf (: Goes further back.) Tj ET
-BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 145.20 Tm /F2 11 Tf (Data rights) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 128.20 Tm (•) Tj 1 0 0 1 72.00 128.20 Tm /F2 10 Tf (Open) Tj /F1 10 Tf (: Shows the requests still to finish.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 111.20 Tm (•) Tj 1 0 0 1 72.00 111.20 Tm /F2 10 Tf (Finished) Tj /F1 10 Tf (: Shows the ones answered.) Tj ET
-BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 94.20 Tm (•) Tj 1 0 0 1 72.00 94.20 Tm /F2 10 Tf (Record decision) Tj /F1 10 Tf (: Moves the request on.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 486.40 Tm /F2 11 Tf (A request says Overdue) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 469.40 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The day to answer by has passed.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 452.40 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Call the family today, then finish the request with the answer.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 416.80 Tm /F2 14 Tf (Every button and what it does) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 391.40 Tm /F2 11 Tf (At the top) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 374.40 Tm (•) Tj 1 0 0 1 72.00 374.40 Tm /F2 10 Tf (Publish a notice) Tj /F1 10 Tf (: Asks every family for a permission.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 357.40 Tm (•) Tj 1 0 0 1 72.00 357.40 Tm /F2 10 Tf (Record a request) Tj /F1 10 Tf (: Logs what a family asked for.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 332.00 Tm /F2 11 Tf (Consent) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 315.00 Tm (•) Tj 1 0 0 1 72.00 315.00 Tm /F2 10 Tf (Record) Tj /F1 10 Tf (: Records a signed form for one child.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 298.00 Tm (•) Tj 1 0 0 1 72.00 298.00 Tm /F2 10 Tf (Record consent) Tj /F1 10 Tf (: Saves a yes.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 281.00 Tm (•) Tj 1 0 0 1 72.00 281.00 Tm /F2 10 Tf (Record withdrawal) Tj /F1 10 Tf (: Saves a no.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 264.00 Tm (•) Tj 1 0 0 1 72.00 264.00 Tm /F2 10 Tf (Exact wording shown to guardians) Tj /F1 10 Tf (: Opens the words families read.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 247.00 Tm (•) Tj 1 0 0 1 72.00 247.00 Tm /F2 10 Tf (Show older forms) Tj /F1 10 Tf (: Goes further back.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 221.60 Tm /F2 11 Tf (Data rights) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 204.60 Tm (•) Tj 1 0 0 1 72.00 204.60 Tm /F2 10 Tf (Open) Tj /F1 10 Tf (: Shows the requests still to finish.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 187.60 Tm (•) Tj 1 0 0 1 72.00 187.60 Tm /F2 10 Tf (Finished) Tj /F1 10 Tf (: Shows the ones answered.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 170.60 Tm (•) Tj 1 0 0 1 72.00 170.60 Tm /F2 10 Tf (Record decision) Tj /F1 10 Tf (: Moves the request on.) Tj ET
 BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 78 of 81) Tj ET
 endstream
 endobj
@@ -3544,152 +3544,152 @@ xref
 0000040844 00000 n 
 0000046394 00000 n 
 0000046532 00000 n 
-0000052421 00000 n 
-0000052559 00000 n 
-0000059055 00000 n 
-0000059193 00000 n 
-0000066139 00000 n 
-0000066277 00000 n 
-0000072703 00000 n 
-0000072841 00000 n 
-0000079276 00000 n 
-0000079414 00000 n 
-0000086088 00000 n 
-0000086226 00000 n 
-0000091402 00000 n 
-0000091540 00000 n 
-0000097109 00000 n 
-0000097247 00000 n 
-0000099696 00000 n 
-0000099834 00000 n 
-0000106412 00000 n 
-0000106550 00000 n 
-0000113161 00000 n 
-0000113299 00000 n 
-0000120183 00000 n 
-0000120321 00000 n 
-0000126965 00000 n 
-0000127103 00000 n 
-0000132659 00000 n 
-0000132797 00000 n 
-0000137859 00000 n 
-0000137997 00000 n 
-0000142605 00000 n 
-0000142743 00000 n 
-0000148739 00000 n 
-0000148877 00000 n 
-0000154592 00000 n 
-0000154730 00000 n 
-0000159148 00000 n 
-0000159286 00000 n 
-0000165713 00000 n 
-0000165851 00000 n 
-0000172484 00000 n 
-0000172622 00000 n 
-0000178197 00000 n 
-0000178335 00000 n 
-0000182864 00000 n 
-0000183002 00000 n 
-0000189656 00000 n 
-0000189794 00000 n 
-0000195906 00000 n 
-0000196044 00000 n 
-0000202908 00000 n 
-0000203046 00000 n 
-0000210202 00000 n 
-0000210340 00000 n 
-0000215795 00000 n 
-0000215933 00000 n 
-0000221856 00000 n 
-0000221994 00000 n 
-0000225000 00000 n 
-0000225138 00000 n 
-0000231253 00000 n 
-0000231391 00000 n 
-0000238859 00000 n 
-0000238997 00000 n 
-0000245900 00000 n 
-0000246038 00000 n 
-0000252658 00000 n 
-0000252796 00000 n 
-0000259726 00000 n 
-0000259864 00000 n 
-0000266448 00000 n 
-0000266586 00000 n 
-0000271719 00000 n 
-0000271857 00000 n 
-0000277989 00000 n 
-0000278127 00000 n 
-0000283965 00000 n 
-0000284105 00000 n 
-0000289600 00000 n 
-0000289740 00000 n 
-0000290999 00000 n 
-0000291139 00000 n 
-0000296832 00000 n 
-0000296972 00000 n 
-0000302502 00000 n 
-0000302642 00000 n 
-0000306292 00000 n 
-0000306432 00000 n 
-0000312593 00000 n 
-0000312733 00000 n 
-0000318914 00000 n 
-0000319054 00000 n 
-0000323513 00000 n 
-0000323653 00000 n 
-0000325873 00000 n 
-0000326013 00000 n 
-0000331284 00000 n 
-0000331424 00000 n 
-0000337767 00000 n 
-0000337907 00000 n 
-0000342598 00000 n 
-0000342738 00000 n 
-0000344682 00000 n 
-0000344822 00000 n 
-0000350762 00000 n 
-0000350902 00000 n 
-0000357344 00000 n 
-0000357484 00000 n 
-0000363640 00000 n 
-0000363780 00000 n 
-0000368464 00000 n 
-0000368604 00000 n 
-0000372102 00000 n 
-0000372242 00000 n 
-0000378113 00000 n 
-0000378253 00000 n 
-0000384725 00000 n 
-0000384865 00000 n 
-0000389827 00000 n 
-0000389967 00000 n 
-0000395304 00000 n 
-0000395444 00000 n 
-0000401434 00000 n 
-0000401574 00000 n 
-0000408100 00000 n 
-0000408240 00000 n 
-0000413002 00000 n 
-0000413142 00000 n 
-0000416588 00000 n 
-0000416728 00000 n 
-0000422207 00000 n 
-0000422347 00000 n 
-0000426682 00000 n 
-0000426822 00000 n 
-0000433097 00000 n 
-0000433237 00000 n 
-0000439139 00000 n 
-0000439279 00000 n 
-0000444165 00000 n 
-0000444305 00000 n 
-0000449600 00000 n 
-0000449740 00000 n 
-0000454761 00000 n 
-0000454901 00000 n 
+0000052446 00000 n 
+0000052584 00000 n 
+0000059080 00000 n 
+0000059218 00000 n 
+0000066164 00000 n 
+0000066302 00000 n 
+0000072728 00000 n 
+0000072866 00000 n 
+0000079301 00000 n 
+0000079439 00000 n 
+0000086113 00000 n 
+0000086251 00000 n 
+0000091427 00000 n 
+0000091565 00000 n 
+0000097134 00000 n 
+0000097272 00000 n 
+0000099721 00000 n 
+0000099859 00000 n 
+0000106437 00000 n 
+0000106575 00000 n 
+0000113186 00000 n 
+0000113324 00000 n 
+0000120335 00000 n 
+0000120473 00000 n 
+0000127462 00000 n 
+0000127600 00000 n 
+0000133156 00000 n 
+0000133294 00000 n 
+0000138356 00000 n 
+0000138494 00000 n 
+0000143098 00000 n 
+0000143236 00000 n 
+0000149232 00000 n 
+0000149370 00000 n 
+0000155085 00000 n 
+0000155223 00000 n 
+0000159641 00000 n 
+0000159779 00000 n 
+0000166206 00000 n 
+0000166344 00000 n 
+0000172977 00000 n 
+0000173115 00000 n 
+0000178674 00000 n 
+0000178812 00000 n 
+0000183341 00000 n 
+0000183479 00000 n 
+0000190133 00000 n 
+0000190271 00000 n 
+0000196383 00000 n 
+0000196521 00000 n 
+0000203385 00000 n 
+0000203523 00000 n 
+0000210679 00000 n 
+0000210817 00000 n 
+0000216362 00000 n 
+0000216500 00000 n 
+0000222423 00000 n 
+0000222561 00000 n 
+0000225567 00000 n 
+0000225705 00000 n 
+0000231820 00000 n 
+0000231958 00000 n 
+0000239426 00000 n 
+0000239564 00000 n 
+0000246467 00000 n 
+0000246605 00000 n 
+0000253225 00000 n 
+0000253363 00000 n 
+0000260292 00000 n 
+0000260430 00000 n 
+0000267014 00000 n 
+0000267152 00000 n 
+0000272285 00000 n 
+0000272423 00000 n 
+0000278555 00000 n 
+0000278693 00000 n 
+0000284531 00000 n 
+0000284671 00000 n 
+0000290166 00000 n 
+0000290306 00000 n 
+0000291565 00000 n 
+0000291705 00000 n 
+0000297398 00000 n 
+0000297538 00000 n 
+0000303068 00000 n 
+0000303208 00000 n 
+0000306858 00000 n 
+0000306998 00000 n 
+0000313159 00000 n 
+0000313299 00000 n 
+0000319480 00000 n 
+0000319620 00000 n 
+0000324079 00000 n 
+0000324219 00000 n 
+0000326439 00000 n 
+0000326579 00000 n 
+0000331850 00000 n 
+0000331990 00000 n 
+0000338333 00000 n 
+0000338473 00000 n 
+0000343164 00000 n 
+0000343304 00000 n 
+0000345248 00000 n 
+0000345388 00000 n 
+0000351328 00000 n 
+0000351468 00000 n 
+0000357910 00000 n 
+0000358050 00000 n 
+0000364206 00000 n 
+0000364346 00000 n 
+0000369030 00000 n 
+0000369170 00000 n 
+0000372668 00000 n 
+0000372808 00000 n 
+0000378679 00000 n 
+0000378819 00000 n 
+0000385291 00000 n 
+0000385431 00000 n 
+0000390393 00000 n 
+0000390533 00000 n 
+0000395870 00000 n 
+0000396010 00000 n 
+0000402093 00000 n 
+0000402233 00000 n 
+0000408759 00000 n 
+0000408899 00000 n 
+0000413661 00000 n 
+0000413801 00000 n 
+0000417247 00000 n 
+0000417387 00000 n 
+0000422866 00000 n 
+0000423006 00000 n 
+0000427341 00000 n 
+0000427481 00000 n 
+0000433647 00000 n 
+0000433787 00000 n 
+0000439689 00000 n 
+0000439829 00000 n 
+0000444076 00000 n 
+0000444216 00000 n 
+0000449511 00000 n 
+0000449651 00000 n 
+0000454672 00000 n 
+0000454812 00000 n 
 trailer
 << /Size 168 /Root 1 0 R /Info 5 0 R >>
 startxref
-456830
+456741
 %%EOF
