@@ -1,0 +1,806 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 17 /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Title (Help and guides) >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 6263 >>
+stream
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 761.20 Tm /F2 22 Tf (Signing in and finding your way) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 741.80 Tm /F1 11 Tf (Sign in, choose a password, set up two-step verification, get back in when you are locked out, and ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 726.40 Tm /F1 11 Tf (move around the console quickly.) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 708.40 Tm /F1 10 Tf (Who uses it: Everyone on the staff.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 672.80 Tm /F2 14 Tf (Before you start) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 655.80 Tm (•) Tj 1 0 0 1 72.00 655.80 Tm /F1 10 Tf (Your work email and the temporary password, from the administrator who made your login.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 638.80 Tm (•) Tj 1 0 0 1 72.00 638.80 Tm /F1 10 Tf (The school’s sign-in link. It carries the school code, so you are asked for the code only when you open the ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 624.80 Tm /F1 10 Tf (console without it.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 607.80 Tm (•) Tj 1 0 0 1 72.00 607.80 Tm /F1 10 Tf (A phone with Google Authenticator or Microsoft Authenticator, if your role needs two-step verification.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 572.20 Tm /F2 14 Tf (Sign in) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 546.80 Tm /F2 11 Tf (Sign in for the first time) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 529.80 Tm /F1 10 Tf (You sign in once with the temporary password, then choose your own.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 512.80 Tm (1.) Tj 1 0 0 1 72.00 512.80 Tm /F1 10 Tf (Open the sign-in link the school gave you.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 495.80 Tm (2.) Tj 1 0 0 1 72.00 495.80 Tm /F1 10 Tf (Type your ) Tj /F2 10 Tf (School code) Tj /F1 10 Tf ( if the page asks for it. It is in the link from your school.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 478.80 Tm (3.) Tj 1 0 0 1 72.00 478.80 Tm /F1 10 Tf (Type your ) Tj /F2 10 Tf (Work email) Tj /F1 10 Tf ( and the temporary ) Tj /F2 10 Tf (Password) Tj /F1 10 Tf (, and press ) Tj /F2 10 Tf (Continue) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 461.80 Tm (4.) Tj 1 0 0 1 72.00 461.80 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Choose your own password) Tj /F1 10 Tf (, type a new password twice. It needs at least 8 characters; a short ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 447.80 Tm /F1 10 Tf (sentence is easier to remember than a jumble.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 430.80 Tm (5.) Tj 1 0 0 1 72.00 430.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Save and continue) Tj /F1 10 Tf (. If your role needs two-step verification, set it up next.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 411.80 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( The temporary password is for you alone and is only for the first sign-in. Nobody at the school or at ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 397.80 Tm /F1 10 Tf (Scored will ask for the password you choose.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 372.40 Tm /F2 11 Tf (Sign in on an ordinary day) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 355.40 Tm (1.) Tj 1 0 0 1 72.00 355.40 Tm /F1 10 Tf (Type your ) Tj /F2 10 Tf (Work email) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (Password) Tj /F1 10 Tf (, and press ) Tj /F2 10 Tf (Continue) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 338.40 Tm (2.) Tj 1 0 0 1 72.00 338.40 Tm /F1 10 Tf (If you are asked, type the 6-digit code from your authenticator app and press ) Tj /F2 10 Tf (Verify and sign in) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 321.40 Tm (3.) Tj 1 0 0 1 72.00 321.40 Tm /F1 10 Tf (The console opens on the screen your role uses most.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 304.40 Tm (•) Tj 1 0 0 1 72.00 304.40 Tm /F1 10 Tf (Parents and teachers have their own apps. The links are under ) Tj /F2 10 Tf (Not school staff?) Tj /F1 10 Tf ( on the sign-in page.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 279.00 Tm /F2 11 Tf (Set up two-step verification) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 262.00 Tm /F1 10 Tf (Office and administrator logins need a code from your phone as well as the password, so a stolen password ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 248.00 Tm /F1 10 Tf (alone opens nothing.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 231.00 Tm (1.) Tj 1 0 0 1 72.00 231.00 Tm /F1 10 Tf (Install Google Authenticator or Microsoft Authenticator on your phone.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 214.00 Tm (2.) Tj 1 0 0 1 72.00 214.00 Tm /F1 10 Tf (Sign in. The page shows ) Tj /F2 10 Tf (Set up two-step verification) Tj /F1 10 Tf ( with a QR code.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 197.00 Tm (3.) Tj 1 0 0 1 72.00 197.00 Tm /F1 10 Tf (In the authenticator app, add an account and scan the QR code. If you cannot scan it, type the key shown ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 183.00 Tm /F1 10 Tf (under it.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 166.00 Tm (4.) Tj 1 0 0 1 72.00 166.00 Tm /F1 10 Tf (Type the 6-digit code the app now shows and press ) Tj /F2 10 Tf (Verify and sign in) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 149.00 Tm (•) Tj 1 0 0 1 72.00 149.00 Tm /F1 10 Tf (You do this once. After that, each sign-in asks only for the current code.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 123.60 Tm /F2 11 Tf (Sign out, or switch account) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 106.60 Tm (1.) Tj 1 0 0 1 72.00 106.60 Tm /F1 10 Tf (Press the sign-out button at the right end of the top bar.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 89.60 Tm (2.) Tj 1 0 0 1 72.00 89.60 Tm /F1 10 Tf (To use another login on the same computer, press your name at the top right and choose ) Tj /F2 10 Tf (Switch ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 75.60 Tm /F2 10 Tf (account) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 56.60 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( On a shared computer, always sign out. The console also signs you out by itself after a time without ) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 499.63 32 Tm (Page 1 of 17) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 5479 >>
+stream
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 778.00 Tm /F1 10 Tf (any clicks or typing, normally 30 minutes.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 742.40 Tm /F2 14 Tf (Get back in) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 717.00 Tm /F2 11 Tf (Reset a forgotten password) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 700.00 Tm (1.) Tj 1 0 0 1 72.00 700.00 Tm /F1 10 Tf (On the sign-in page press ) Tj /F2 10 Tf (Forgot your password?) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 683.00 Tm (2.) Tj 1 0 0 1 72.00 683.00 Tm /F1 10 Tf (Type your school email and press ) Tj /F2 10 Tf (Send reset link) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 666.00 Tm (3.) Tj 1 0 0 1 72.00 666.00 Tm /F1 10 Tf (Open the email and follow the link. It works once, for 30 minutes.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 649.00 Tm (4.) Tj 1 0 0 1 72.00 649.00 Tm /F1 10 Tf (Type the new password twice and press ) Tj /F2 10 Tf (Set password) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 632.00 Tm (5.) Tj 1 0 0 1 72.00 632.00 Tm /F1 10 Tf (Sign in with the new password. You have been signed out everywhere else.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 615.00 Tm (•) Tj 1 0 0 1 72.00 615.00 Tm /F1 10 Tf (The page gives the same answer whether or not the email belongs to a login, so check the spelling if ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 601.00 Tm /F1 10 Tf (nothing arrives.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 584.00 Tm (•) Tj 1 0 0 1 72.00 584.00 Tm /F1 10 Tf (If the school has not switched on email yet, the page says so. Ask the administrator for a temporary ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 570.00 Tm /F1 10 Tf (password.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 544.60 Tm /F2 11 Tf (Get back in after losing your phone) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 527.60 Tm /F1 10 Tf (The code comes from the phone, so another person has to clear it for you.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 510.60 Tm (1.) Tj 1 0 0 1 72.00 510.60 Tm /F1 10 Tf (Ask an administrator to open your login and press ) Tj /F2 10 Tf (Reset authenticator) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 493.60 Tm (2.) Tj 1 0 0 1 72.00 493.60 Tm /F1 10 Tf (If the phone was stolen, ask them to press ) Tj /F2 10 Tf (Sign out everywhere) Tj /F1 10 Tf ( too.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 476.60 Tm (3.) Tj 1 0 0 1 72.00 476.60 Tm /F1 10 Tf (Sign in with your password and set up two-step verification again on the new phone.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 459.60 Tm (•) Tj 1 0 0 1 72.00 459.60 Tm /F1 10 Tf (An administrator who loses their own phone needs another administrator to do this. Keep at least two.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 424.00 Tm /F2 14 Tf (Find your way) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 398.60 Tm /F2 11 Tf (Open a screen or a student quickly) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 381.60 Tm (1.) Tj 1 0 0 1 72.00 381.60 Tm /F1 10 Tf (Press Ctrl + K \(Cmd K on a Mac\), or press the search box at the top.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 364.60 Tm (2.) Tj 1 0 0 1 72.00 364.60 Tm /F1 10 Tf (Type part of a screen’s name, or a student’s name or admission number.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 347.60 Tm (3.) Tj 1 0 0 1 72.00 347.60 Tm /F1 10 Tf (Press Enter, or press the result you want.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 330.60 Tm (•) Tj 1 0 0 1 72.00 330.60 Tm /F1 10 Tf (You see only the screens and students your role may open.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 313.60 Tm (•) Tj 1 0 0 1 72.00 313.60 Tm /F1 10 Tf (The menu on the left has its own ) Tj /F2 10 Tf (Find a screen) Tj /F1 10 Tf ( box.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 288.20 Tm /F2 11 Tf (Use the keyboard shortcuts) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 271.20 Tm (1.) Tj 1 0 0 1 72.00 271.20 Tm /F1 10 Tf (F1 opens the guide for the screen you are on. Press F1 again to see every guide.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 254.20 Tm (2.) Tj 1 0 0 1 72.00 254.20 Tm /F1 10 Tf (Ctrl + K searches screens and students.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 237.20 Tm (3.) Tj 1 0 0 1 72.00 237.20 Tm /F1 10 Tf (Ctrl + B hides or shows the menu.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 220.20 Tm (4.) Tj 1 0 0 1 72.00 220.20 Tm /F1 10 Tf (Esc closes the open dialog.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 203.20 Tm (•) Tj 1 0 0 1 72.00 203.20 Tm /F1 10 Tf (On a Mac use Cmd in place of Ctrl, and fn + F1 for help.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 177.80 Tm /F2 11 Tf (Change how the console looks) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 160.80 Tm (1.) Tj 1 0 0 1 72.00 160.80 Tm /F1 10 Tf (Press your name at the top right.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 143.80 Tm (2.) Tj 1 0 0 1 72.00 143.80 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Appearance) Tj /F1 10 Tf (, choose ) Tj /F2 10 Tf (Light) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Dark) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (System) Tj /F1 10 Tf ( or ) Tj /F2 10 Tf (School) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 126.80 Tm (•) Tj 1 0 0 1 72.00 126.80 Tm /F1 10 Tf (It changes only your own console, on this computer.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 499.63 32 Tm (Page 2 of 17) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 4662 >>
+stream
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 772.40 Tm /F2 14 Tf (Use cases) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 747.00 Tm /F2 11 Tf (Your first morning at the school) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 730.00 Tm (1.) Tj 1 0 0 1 72.00 730.00 Tm /F1 10 Tf (Sign in with the temporary password and choose your own.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 713.00 Tm (2.) Tj 1 0 0 1 72.00 713.00 Tm /F1 10 Tf (Set up the authenticator app if you are asked.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 696.00 Tm (3.) Tj 1 0 0 1 72.00 696.00 Tm /F1 10 Tf (Press F1 on the first screen that opens and read its guide.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 670.60 Tm /F2 11 Tf (The front-desk computer is used by three people) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 653.60 Tm (1.) Tj 1 0 0 1 72.00 653.60 Tm /F1 10 Tf (Each person signs in with their own login, never a shared one: every change is recorded with a name.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 636.60 Tm (2.) Tj 1 0 0 1 72.00 636.60 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Switch account) Tj /F1 10 Tf ( when the next person takes over.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 619.60 Tm (3.) Tj 1 0 0 1 72.00 619.60 Tm /F1 10 Tf (Sign out at the end of the day.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 584.00 Tm /F2 14 Tf (Problems and how to fix them) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 558.60 Tm /F2 11 Tf (Wrong email or password) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 541.60 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( A letter is mistyped, or the password was changed.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 524.60 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Check the email and that Caps Lock is off. If it still fails, reset the password.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 499.20 Tm /F2 11 Tf (You are locked out after several tries) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 482.20 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Five wrong passwords lock the login for 15 minutes, so nobody can guess their way in.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 465.20 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Wait 15 minutes, then try once with care, or reset the password.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 439.80 Tm /F2 11 Tf (The reset email never comes) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 422.80 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( It went to spam, the email is not the one on your login, or the school has no email switched on.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 405.80 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Check spam, then ask the administrator for a temporary password.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 380.40 Tm /F2 11 Tf (The authenticator code is refused) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 363.40 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The code changed while you were typing, or the phone’s clock is wrong.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 346.40 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Type the next code as soon as it appears. Set the phone’s date and time to automatic. If you ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 332.40 Tm /F1 10 Tf (changed phones, ask for a reset.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 307.00 Tm /F2 11 Tf (The school’s server cannot be reached just now.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 290.00 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The internet at the school, or the service, is down for a moment.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 273.00 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Check that another website opens, then press ) Tj /F2 10 Tf (Try again) Tj /F1 10 Tf (. You are still signed in on this device.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 247.60 Tm /F2 11 Tf (A screen you were told about is not in your menu) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 230.60 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Your role does not include it.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 213.60 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Ask the administrator which role you hold. They can add one without making a second login.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 188.20 Tm /F2 11 Tf (No such page) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 171.20 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The address was mistyped, or the screen has moved.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 154.20 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Press ) Tj /F2 10 Tf (Go to my workspace) Tj /F1 10 Tf ( and find the screen from the menu.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 118.60 Tm /F2 14 Tf (Every button and what it does) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 499.63 32 Tm (Page 3 of 17) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 2836 >>
+stream
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 776.60 Tm /F2 11 Tf (Sign-in page) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 759.60 Tm (•) Tj 1 0 0 1 72.00 759.60 Tm /F2 10 Tf (School code) Tj /F1 10 Tf (: Which school you are signing in to. Asked only when the link does not say.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 742.60 Tm (•) Tj 1 0 0 1 72.00 742.60 Tm /F2 10 Tf (Work email) Tj /F1 10 Tf (: The email your login was made with.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 725.60 Tm (•) Tj 1 0 0 1 72.00 725.60 Tm /F2 10 Tf (Continue) Tj /F1 10 Tf (: Checks the email and password.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 708.60 Tm (•) Tj 1 0 0 1 72.00 708.60 Tm /F2 10 Tf (Forgot your password?) Tj /F1 10 Tf (: Opens the page that sends a reset link.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 691.60 Tm (•) Tj 1 0 0 1 72.00 691.60 Tm /F2 10 Tf (Send reset link) Tj /F1 10 Tf (: Emails a link that works once, for 30 minutes.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 674.60 Tm (•) Tj 1 0 0 1 72.00 674.60 Tm /F2 10 Tf (Verify and sign in) Tj /F1 10 Tf (: Checks the 6-digit code from your phone.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 657.60 Tm (•) Tj 1 0 0 1 72.00 657.60 Tm /F2 10 Tf (Save and continue) Tj /F1 10 Tf (: Saves the password you chose at your first sign-in.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 640.60 Tm (•) Tj 1 0 0 1 72.00 640.60 Tm /F2 10 Tf (Set password) Tj /F1 10 Tf (: Saves the new password after a reset link.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 623.60 Tm (•) Tj 1 0 0 1 72.00 623.60 Tm /F2 10 Tf (Back to sign in) Tj /F1 10 Tf (: Returns to the first page.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 598.20 Tm /F2 11 Tf (Top bar) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 581.20 Tm (•) Tj 1 0 0 1 72.00 581.20 Tm /F2 10 Tf (Hide menu) Tj /F1 10 Tf (: Folds the menu away for more room \(Ctrl + B\).) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 564.20 Tm (•) Tj 1 0 0 1 72.00 564.20 Tm /F2 10 Tf (Search screens and students) Tj /F1 10 Tf (: Opens the search \(Ctrl + K\).) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 547.20 Tm (•) Tj 1 0 0 1 72.00 547.20 Tm /F2 10 Tf (New Entry) Tj /F1 10 Tf (: Opens everyday tasks, such as recording an enquiry.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 530.20 Tm (•) Tj 1 0 0 1 72.00 530.20 Tm /F2 10 Tf (Help for this screen) Tj /F1 10 Tf (: Opens this guide for the screen you are on \(F1\).) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 513.20 Tm (•) Tj 1 0 0 1 72.00 513.20 Tm /F2 10 Tf (Switch account) Tj /F1 10 Tf (: In the menu under your name: signs out and offers the logins used on this computer.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 499.63 32 Tm (Page 4 of 17) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 6616 >>
+stream
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 761.20 Tm /F2 22 Tf (Users, roles and access) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 741.80 Tm /F1 11 Tf (Make logins for staff and parents, decide what each person may do, get people back in, and see who ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 726.40 Tm /F1 11 Tf (signed in and who changed what.) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 708.40 Tm /F1 10 Tf (Who uses it: The administrator makes and changes logins. The principal and the auditor can read them.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 672.80 Tm /F2 14 Tf (Before you start) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 655.80 Tm (•) Tj 1 0 0 1 72.00 655.80 Tm /F1 10 Tf (Add the staff records first, under Teachers or Support Staff. A teacher’s login must be linked to their ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 641.80 Tm /F1 10 Tf (record, or they see no students.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 624.80 Tm (•) Tj 1 0 0 1 72.00 624.80 Tm /F1 10 Tf (Add the students with their guardians first. A parent’s login is made from the guardian record.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 607.80 Tm (•) Tj 1 0 0 1 72.00 607.80 Tm /F1 10 Tf (Keep at least two administrators. You cannot change your own login, so the second one is your way back ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 593.80 Tm /F1 10 Tf (in.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 558.20 Tm /F2 14 Tf (Make logins) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 532.80 Tm /F2 11 Tf (Make a login for a member of staff) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 517.20 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 500.20 Tm (1.) Tj 1 0 0 1 72.00 500.20 Tm /F1 10 Tf (Open ) Tj /F2 10 Tf (Users & Roles) Tj /F1 10 Tf ( and the ) Tj /F2 10 Tf (Accounts) Tj /F1 10 Tf ( tab, and press ) Tj /F2 10 Tf (New login) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 483.20 Tm (2.) Tj 1 0 0 1 72.00 483.20 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Staff record \(optional\)) Tj /F1 10 Tf (, search for the person and choose them. Their name and email fill in.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 466.20 Tm (3.) Tj 1 0 0 1 72.00 466.20 Tm /F1 10 Tf (Check ) Tj /F2 10 Tf (Full name) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (Email they sign in with) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 449.20 Tm (4.) Tj 1 0 0 1 72.00 449.20 Tm /F1 10 Tf (Tick one or more ) Tj /F2 10 Tf (Roles) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 432.20 Tm (5.) Tj 1 0 0 1 72.00 432.20 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Create login) Tj /F1 10 Tf (. The temporary password is shown once.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 415.20 Tm (6.) Tj 1 0 0 1 72.00 415.20 Tm /F1 10 Tf (Give it to the person face to face or by phone, then press ) Tj /F2 10 Tf (I have handed it over) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 396.20 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( For a teacher, always choose the staff record here. Without it the login works but shows no ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 382.20 Tm /F1 10 Tf (students, and no screen can link the two afterwards.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 365.20 Tm (•) Tj 1 0 0 1 72.00 365.20 Tm /F1 10 Tf (The person chooses their own password at the first sign-in.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 348.20 Tm (•) Tj 1 0 0 1 72.00 348.20 Tm /F1 10 Tf (If you lose the temporary password before handing it over, open the person and issue another.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 322.80 Tm /F2 11 Tf (Make a login for one parent) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 307.20 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 290.20 Tm (1.) Tj 1 0 0 1 72.00 290.20 Tm /F1 10 Tf (On the ) Tj /F2 10 Tf (Accounts) Tj /F1 10 Tf ( tab press ) Tj /F2 10 Tf (New login) Tj /F1 10 Tf ( and tick ) Tj /F2 10 Tf (Parent) Tj /F1 10 Tf ( under ) Tj /F2 10 Tf (Roles) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 273.20 Tm (2.) Tj 1 0 0 1 72.00 273.20 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Which parent) Tj /F1 10 Tf (, type two letters or more of the name, or the mobile number, and choose the parent.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 256.20 Tm (3.) Tj 1 0 0 1 72.00 256.20 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Make the parent login) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 239.20 Tm (4.) Tj 1 0 0 1 72.00 239.20 Tm /F1 10 Tf (Hand over the line shown, then press ) Tj /F2 10 Tf (I have handed it over) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 222.20 Tm (•) Tj 1 0 0 1 72.00 222.20 Tm /F1 10 Tf (A parent who already has a login is not listed.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 205.20 Tm (•) Tj 1 0 0 1 72.00 205.20 Tm /F1 10 Tf (A parent with only a mobile number signs in with a code sent to that number, so there is no password to ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 191.20 Tm /F1 10 Tf (hand over.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 165.80 Tm /F2 11 Tf (Make the parent logins for a class or the whole school) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 150.20 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 133.20 Tm (1.) Tj 1 0 0 1 72.00 133.20 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Parent logins) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 116.20 Tm (2.) Tj 1 0 0 1 72.00 116.20 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Class) Tj /F1 10 Tf (, choose a class or ) Tj /F2 10 Tf (The whole school) Tj /F1 10 Tf (, and press ) Tj /F2 10 Tf (Check) Tj /F1 10 Tf (. Nothing is made yet.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 99.20 Tm (3.) Tj 1 0 0 1 72.00 99.20 Tm /F1 10 Tf (Read the list. Each parent shows ) Tj /F2 10 Tf (Gets a login) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Has a login) Tj /F1 10 Tf ( or ) Tj /F2 10 Tf (Cannot yet) Tj /F1 10 Tf (, with the reason.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 82.20 Tm (4.) Tj 1 0 0 1 72.00 82.20 Tm /F1 10 Tf (Press the button that begins with “Make” to create them, or ) Tj /F2 10 Tf (Make this login) Tj /F1 10 Tf ( beside one parent.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 65.20 Tm (5.) Tj 1 0 0 1 72.00 65.20 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Print) Tj /F1 10 Tf ( or ) Tj /F2 10 Tf (Download CSV) Tj /F1 10 Tf ( to keep the hand-out.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 499.63 32 Tm (Page 5 of 17) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 6783 >>
+stream
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 778.00 Tm (6.) Tj 1 0 0 1 72.00 778.00 Tm /F1 10 Tf (Cut the list into lines and give each family only its own line. Then press ) Tj /F2 10 Tf (Close) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 759.00 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( The hand-out is shown once and is not kept anywhere. Print or download it before you close it.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 742.00 Tm (•) Tj 1 0 0 1 72.00 742.00 Tm /F1 10 Tf (A large school is done in batches. Save the first list, close it, and check again for the next batch.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 706.40 Tm /F2 14 Tf (Change what someone may do) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 681.00 Tm /F2 11 Tf (Add or remove a role) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 665.40 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 648.40 Tm /F1 10 Tf (One person can hold several roles and gets everything each role allows, so nobody needs a second login.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 631.40 Tm (1.) Tj 1 0 0 1 72.00 631.40 Tm /F1 10 Tf (On the ) Tj /F2 10 Tf (Accounts) Tj /F1 10 Tf ( tab, find the person with ) Tj /F2 10 Tf (Search name or email) Tj /F1 10 Tf ( and open them.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 614.40 Tm (2.) Tj 1 0 0 1 72.00 614.40 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Roles) Tj /F1 10 Tf (, tick or untick the roles they should hold.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 597.40 Tm (3.) Tj 1 0 0 1 72.00 597.40 Tm /F1 10 Tf (Type the ) Tj /F2 10 Tf (Reason \(kept in the audit log\)) Tj /F1 10 Tf ( and press ) Tj /F2 10 Tf (Save roles) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 580.40 Tm (4.) Tj 1 0 0 1 72.00 580.40 Tm /F1 10 Tf (Read the summary and press ) Tj /F2 10 Tf (Change roles) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 563.40 Tm (•) Tj 1 0 0 1 72.00 563.40 Tm /F1 10 Tf (Every login keeps at least one role. To stop someone completely, deactivate the login.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 546.40 Tm (•) Tj 1 0 0 1 72.00 546.40 Tm /F1 10 Tf (Only an administrator can grant or remove the administrator role.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 521.00 Tm /F2 11 Tf (Choose the right role) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 504.00 Tm (1.) Tj 1 0 0 1 72.00 504.00 Tm /F1 10 Tf (Administrator: sets the school up, makes logins and changes settings.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 487.00 Tm (2.) Tj 1 0 0 1 72.00 487.00 Tm /F1 10 Tf (Principal: sees the whole school and decides what waits for approval.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 470.00 Tm (3.) Tj 1 0 0 1 72.00 470.00 Tm /F1 10 Tf (Teacher: the students, registers and marks of the sections they teach.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 453.00 Tm (4.) Tj 1 0 0 1 72.00 453.00 Tm /F1 10 Tf (Accountant: fees and payroll. Admissions: enquiries, applications and the front desk.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 436.00 Tm (5.) Tj 1 0 0 1 72.00 436.00 Tm /F1 10 Tf (Exam coordinator: runs the exams. Add Teacher as well if they also teach.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 419.00 Tm (6.) Tj 1 0 0 1 72.00 419.00 Tm /F1 10 Tf (Auditor: reads records and logs, and changes nothing. Gate watchman: the gate screens only.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 402.00 Tm (•) Tj 1 0 0 1 72.00 402.00 Tm /F1 10 Tf (The ) Tj /F2 10 Tf (Roles & reach) Tj /F1 10 Tf ( tab shows how far each role sees, from the server’s own rules.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 376.60 Tm /F2 11 Tf (See which students a login can see) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 359.60 Tm (1.) Tj 1 0 0 1 72.00 359.60 Tm /F1 10 Tf (Open the person from the ) Tj /F2 10 Tf (Accounts) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 342.60 Tm (2.) Tj 1 0 0 1 72.00 342.60 Tm /F1 10 Tf (For a teacher, read ) Tj /F2 10 Tf (Sections this login sees) Tj /F1 10 Tf (. For a parent, read ) Tj /F2 10 Tf (Children this login sees) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 325.60 Tm (3.) Tj 1 0 0 1 72.00 325.60 Tm /F1 10 Tf (If a teacher’s section is missing, set it under School setup > ) Tj /F2 10 Tf (Who teaches what) Tj /F1 10 Tf (, or on the timetable.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 308.60 Tm (4.) Tj 1 0 0 1 72.00 308.60 Tm /F1 10 Tf (If a parent’s child is missing, the child was entered with a different guardian record. Ask Scored support to ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 294.60 Tm /F1 10 Tf (link them.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 269.20 Tm /F2 11 Tf (Look up what a role may do with one feature) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 252.20 Tm /F2 10 Tf (Access Grants) Tj /F1 10 Tf ( is a table to read. The roles themselves are changed under Users & Roles.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 235.20 Tm (1.) Tj 1 0 0 1 72.00 235.20 Tm /F1 10 Tf (Open ) Tj /F2 10 Tf (Access Grants) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 218.20 Tm (2.) Tj 1 0 0 1 72.00 218.20 Tm /F1 10 Tf (Narrow the table with ) Tj /F2 10 Tf (Module) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (Role) Tj /F1 10 Tf (, or type in ) Tj /F2 10 Tf (Find feature) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 201.20 Tm (3.) Tj 1 0 0 1 72.00 201.20 Tm /F1 10 Tf (Read the row: ) Tj /F2 10 Tf (Verb) Tj /F1 10 Tf ( is what the role may do, ) Tj /F2 10 Tf (Scope) Tj /F1 10 Tf ( is whose records, and ) Tj /F2 10 Tf (Condition) Tj /F1 10 Tf ( is any limit on it.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 165.60 Tm /F2 14 Tf (Help someone back in) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 140.20 Tm /F2 11 Tf (Issue a temporary password) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 124.60 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 107.60 Tm (1.) Tj 1 0 0 1 72.00 107.60 Tm /F1 10 Tf (Open the person from the ) Tj /F2 10 Tf (Accounts) Tj /F1 10 Tf ( tab and press ) Tj /F2 10 Tf (Temporary password) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 90.60 Tm (2.) Tj 1 0 0 1 72.00 90.60 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Issue temporary password) Tj /F1 10 Tf (. Their old password stops working and they are signed out ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 76.60 Tm /F1 10 Tf (everywhere.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 59.60 Tm (3.) Tj 1 0 0 1 72.00 59.60 Tm /F1 10 Tf (Give them the password shown, in person or by phone.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 499.63 32 Tm (Page 6 of 17) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 5697 >>
+stream
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 778.00 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Be sure you are speaking to the person themselves before you read out a password.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 752.60 Tm /F2 11 Tf (Reset two-step verification after a lost phone) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 737.00 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 720.00 Tm (1.) Tj 1 0 0 1 72.00 720.00 Tm /F1 10 Tf (Open the person and press ) Tj /F2 10 Tf (Reset authenticator) Tj /F1 10 Tf (, then confirm.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 703.00 Tm (2.) Tj 1 0 0 1 72.00 703.00 Tm /F1 10 Tf (At their next sign-in they set it up again on the new phone.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 686.00 Tm (•) Tj 1 0 0 1 72.00 686.00 Tm /F1 10 Tf (The button is shown only when the person has two-step verification set up.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 660.60 Tm /F2 11 Tf (Sign a lost or shared device out) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 645.00 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 628.00 Tm (1.) Tj 1 0 0 1 72.00 628.00 Tm /F1 10 Tf (Open the person and press ) Tj /F2 10 Tf (Sign out everywhere) Tj /F1 10 Tf (, then confirm.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 611.00 Tm (2.) Tj 1 0 0 1 72.00 611.00 Tm /F1 10 Tf (They can sign in again straight away with the same password.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 594.00 Tm (•) Tj 1 0 0 1 72.00 594.00 Tm /F1 10 Tf (If someone else may know the password, issue a temporary one instead: that signs them out as well.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 568.60 Tm /F2 11 Tf (Deactivate the login of someone who has left) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 553.00 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 536.00 Tm (1.) Tj 1 0 0 1 72.00 536.00 Tm /F1 10 Tf (Open the person from the ) Tj /F2 10 Tf (Accounts) Tj /F1 10 Tf ( tab and press ) Tj /F2 10 Tf (Deactivate) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 519.00 Tm (2.) Tj 1 0 0 1 72.00 519.00 Tm /F1 10 Tf (Read the message and press ) Tj /F2 10 Tf (Deactivate) Tj /F1 10 Tf ( again. They are signed out on every device.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 502.00 Tm (3.) Tj 1 0 0 1 72.00 502.00 Tm /F1 10 Tf (Give their classes and approvals to someone else.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 485.00 Tm (•) Tj 1 0 0 1 72.00 485.00 Tm /F1 10 Tf (Nothing they recorded is deleted.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 468.00 Tm (•) Tj 1 0 0 1 72.00 468.00 Tm /F1 10 Tf (If they come back, set ) Tj /F2 10 Tf (Status) Tj /F1 10 Tf ( to ) Tj /F2 10 Tf (Deactivated) Tj /F1 10 Tf ( in the list, open them and press ) Tj /F2 10 Tf (Reactivate) Tj /F1 10 Tf (. Their old ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 454.00 Tm /F1 10 Tf (password works again.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 418.40 Tm /F2 14 Tf (Check what happened) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 393.00 Tm /F2 11 Tf (Read the sign-in log) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 377.40 Tm /F1 9 Tf (Who can do it: Those who may read the audit log) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 360.40 Tm (1.) Tj 1 0 0 1 72.00 360.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Sign-in log) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 343.40 Tm (2.) Tj 1 0 0 1 72.00 343.40 Tm /F1 10 Tf (Choose an ) Tj /F2 10 Tf (Outcome) Tj /F1 10 Tf (, such as wrong passwords only.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 326.40 Tm (3.) Tj 1 0 0 1 72.00 326.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Refresh) Tj /F1 10 Tf ( for the newest, or ) Tj /F2 10 Tf (Older attempts) Tj /F1 10 Tf ( to go back.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 309.40 Tm (•) Tj 1 0 0 1 72.00 309.40 Tm /F1 10 Tf (Many failures for one person can mean someone is guessing. Issue a temporary password and ask them.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 284.00 Tm /F2 11 Tf (See who changed whose roles) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 268.40 Tm /F1 9 Tf (Who can do it: Those who may read the audit log) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 251.40 Tm (1.) Tj 1 0 0 1 72.00 251.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Role changes) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 234.40 Tm (2.) Tj 1 0 0 1 72.00 234.40 Tm /F1 10 Tf (Each line shows the person, the roles added and removed, who did it, and the reason.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 217.40 Tm (3.) Tj 1 0 0 1 72.00 217.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Older changes) Tj /F1 10 Tf ( to go back.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 192.00 Tm /F2 11 Tf (See how long people stay signed in) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 175.00 Tm (1.) Tj 1 0 0 1 72.00 175.00 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Session policy) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 158.00 Tm (2.) Tj 1 0 0 1 72.00 158.00 Tm /F1 10 Tf (Read ) Tj /F2 10 Tf (Sign out after inactivity) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Devices per account) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (Two-step verification) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 141.00 Tm (•) Tj 1 0 0 1 72.00 141.00 Tm /F1 10 Tf (These are set on the server for the whole school. Ask Scored support to change them.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 105.40 Tm /F2 14 Tf (Use cases) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 499.63 32 Tm (Page 7 of 17) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 21 0 R >>
+endobj
+21 0 obj
+<< /Length 5315 >>
+stream
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 776.60 Tm /F2 11 Tf (A new teacher joins in the middle of the term) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 759.60 Tm (1.) Tj 1 0 0 1 72.00 759.60 Tm /F1 10 Tf (Add their record under Teachers.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 742.60 Tm (2.) Tj 1 0 0 1 72.00 742.60 Tm /F1 10 Tf (Make a login linked to that record, with the role Teacher.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 725.60 Tm (3.) Tj 1 0 0 1 72.00 725.60 Tm /F1 10 Tf (Give them their subjects under School setup > ) Tj /F2 10 Tf (Who teaches what) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 708.60 Tm (4.) Tj 1 0 0 1 72.00 708.60 Tm /F1 10 Tf (Open the login and check ) Tj /F2 10 Tf (Sections this login sees) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 683.20 Tm /F2 11 Tf (The school opens the parent app) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 666.20 Tm (1.) Tj 1 0 0 1 72.00 666.20 Tm /F1 10 Tf (Open ) Tj /F2 10 Tf (Parent logins) Tj /F1 10 Tf ( and check one class first.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 649.20 Tm (2.) Tj 1 0 0 1 72.00 649.20 Tm /F1 10 Tf (Fix the parents marked ) Tj /F2 10 Tf (Cannot yet) Tj /F1 10 Tf (, usually a missing email or mobile number.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 632.20 Tm (3.) Tj 1 0 0 1 72.00 632.20 Tm /F1 10 Tf (Make the logins, print the hand-out and send each family its line.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 615.20 Tm (4.) Tj 1 0 0 1 72.00 615.20 Tm /F1 10 Tf (Repeat class by class, so the office can answer questions as they come.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 589.80 Tm /F2 11 Tf (The accountant is away for a month) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 572.80 Tm (1.) Tj 1 0 0 1 72.00 572.80 Tm /F1 10 Tf (Add the role Accountant to a colleague, with the reason.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 555.80 Tm (2.) Tj 1 0 0 1 72.00 555.80 Tm /F1 10 Tf (When the accountant is back, remove it again.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 538.80 Tm (3.) Tj 1 0 0 1 72.00 538.80 Tm /F1 10 Tf (Both changes stay under ) Tj /F2 10 Tf (Role changes) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 513.40 Tm /F2 11 Tf (The monthly security check) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 496.40 Tm (1.) Tj 1 0 0 1 72.00 496.40 Tm /F1 10 Tf (Read the ) Tj /F2 10 Tf (Sign-in log) Tj /F1 10 Tf ( for wrong passwords and unknown devices.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 479.40 Tm (2.) Tj 1 0 0 1 72.00 479.40 Tm /F1 10 Tf (Read ) Tj /F2 10 Tf (Role changes) Tj /F1 10 Tf ( for anything you did not expect.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 462.40 Tm (3.) Tj 1 0 0 1 72.00 462.40 Tm /F1 10 Tf (Look for people who have left but are still ) Tj /F2 10 Tf (Active) Tj /F1 10 Tf (.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 426.80 Tm /F2 14 Tf (Problems and how to fix them) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 401.40 Tm /F2 11 Tf (A teacher signs in and sees no students) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 384.40 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The login is not linked to their staff record, or they have no section.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 367.40 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Open the login and read Sections this login sees. If it is not linked to a staff record, ask Scored ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 353.40 Tm /F1 10 Tf (support to link it: no screen can do that later. If it is linked, give them a section under Who teaches what.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 328.00 Tm /F2 11 Tf (A parent sees no child) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 311.00 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The child was entered with a different guardian record, so this login does not reach them.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 294.00 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Note the child’s admission number and the parent’s email, and ask Scored support to link them.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 268.60 Tm /F2 11 Tf (Another administrator must do this for your own account.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 251.60 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Nobody can change their own login, so one person cannot give themselves more access.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 234.60 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Ask the second administrator.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 209.20 Tm /F2 11 Tf (Only an administrator can change an administrator.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 192.20 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Your role may manage logins, but not an administrator’s.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 175.20 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Ask an administrator to do it.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 149.80 Tm /F2 11 Tf (An account needs at least one role.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 132.80 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Every role was unticked.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 115.80 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Leave one role ticked, or deactivate the login instead.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 499.63 32 Tm (Page 8 of 17) Tj ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 23 0 R >>
+endobj
+23 0 obj
+<< /Length 5676 >>
+stream
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 776.60 Tm /F2 11 Tf (A parent is marked Cannot yet) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 759.60 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( There is no email or usable mobile number, or two guardians share it. The reason is beside the name.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 742.60 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Correct the guardian on the student’s profile and press ) Tj /F2 10 Tf (Check) Tj /F1 10 Tf ( again.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 717.20 Tm /F2 11 Tf (The hand-out was closed before it was printed) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 700.20 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Temporary passwords are shown once and kept nowhere.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 683.20 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Open each parent from the Accounts tab and issue a temporary password.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 657.80 Tm /F2 11 Tf (The Role changes and Sign-in log tabs are missing) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 640.80 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( They are shown only to those who may read the audit log.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 623.80 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Ask the principal, the auditor or an administrator to look.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 588.20 Tm /F2 14 Tf (Every button and what it does) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 562.80 Tm /F2 11 Tf (Accounts tab) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 545.80 Tm (•) Tj 1 0 0 1 72.00 545.80 Tm /F2 10 Tf (New login) Tj /F1 10 Tf (: Opens the form for a new staff or parent login.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 528.80 Tm (•) Tj 1 0 0 1 72.00 528.80 Tm /F2 10 Tf (Search name or email) Tj /F1 10 Tf (: Narrows the list as you type.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 511.80 Tm (•) Tj 1 0 0 1 72.00 511.80 Tm /F2 10 Tf (All roles) Tj /F1 10 Tf (: Shows one role only.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 494.80 Tm (•) Tj 1 0 0 1 72.00 494.80 Tm /F2 10 Tf (Active and deactivated) Tj /F1 10 Tf (: Shows only the logins that work, or only those that do not.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 477.80 Tm (•) Tj 1 0 0 1 72.00 477.80 Tm /F2 10 Tf (Load more) Tj /F1 10 Tf (: Brings the next part of a long list.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 452.40 Tm /F2 11 Tf (One person) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 435.40 Tm (•) Tj 1 0 0 1 72.00 435.40 Tm /F2 10 Tf (Save roles) Tj /F1 10 Tf (: Saves the ticked roles, after a reason and a confirmation.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 418.40 Tm (•) Tj 1 0 0 1 72.00 418.40 Tm /F2 10 Tf (Sign out everywhere) Tj /F1 10 Tf (: Signs every device out. The password stays the same.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 401.40 Tm (•) Tj 1 0 0 1 72.00 401.40 Tm /F2 10 Tf (Temporary password) Tj /F1 10 Tf (: Replaces the password with one shown once.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 384.40 Tm (•) Tj 1 0 0 1 72.00 384.40 Tm /F2 10 Tf (Reset authenticator) Tj /F1 10 Tf (: Clears two-step verification for a new phone.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 367.40 Tm (•) Tj 1 0 0 1 72.00 367.40 Tm /F2 10 Tf (Deactivate) Tj /F1 10 Tf (: Stops the login. Nothing is deleted.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 350.40 Tm (•) Tj 1 0 0 1 72.00 350.40 Tm /F2 10 Tf (Reactivate) Tj /F1 10 Tf (: Lets a deactivated login work again.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 333.40 Tm (•) Tj 1 0 0 1 72.00 333.40 Tm /F2 10 Tf (Recent sign-in attempts) Tj /F1 10 Tf (: The person’s last sign-ins, with the device.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 308.00 Tm /F2 11 Tf (Parent logins tab) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 291.00 Tm (•) Tj 1 0 0 1 72.00 291.00 Tm /F2 10 Tf (Check) Tj /F1 10 Tf (: Lists who would get a login. Makes nothing.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 274.00 Tm (•) Tj 1 0 0 1 72.00 274.00 Tm /F2 10 Tf (Make this login) Tj /F1 10 Tf (: Makes the login of one parent in the list.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 257.00 Tm (•) Tj 1 0 0 1 72.00 257.00 Tm /F2 10 Tf (Everyone) Tj /F1 10 Tf (: Shows every parent checked.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 240.00 Tm (•) Tj 1 0 0 1 72.00 240.00 Tm /F2 10 Tf (Print) Tj /F1 10 Tf (: Prints the hand-out.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 223.00 Tm (•) Tj 1 0 0 1 72.00 223.00 Tm /F2 10 Tf (Download CSV) Tj /F1 10 Tf (: Saves the hand-out as a file for Excel.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 206.00 Tm (•) Tj 1 0 0 1 72.00 206.00 Tm /F2 10 Tf (Close anyway) Tj /F1 10 Tf (: Closes a hand-out you have not kept. The passwords are gone.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 180.60 Tm /F2 11 Tf (Other tabs) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 163.60 Tm (•) Tj 1 0 0 1 72.00 163.60 Tm /F2 10 Tf (Roles & reach) Tj /F1 10 Tf (: How far each role sees.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 146.60 Tm (•) Tj 1 0 0 1 72.00 146.60 Tm /F2 10 Tf (Older attempts) Tj /F1 10 Tf (: Goes further back in the sign-in log.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 129.60 Tm (•) Tj 1 0 0 1 72.00 129.60 Tm /F2 10 Tf (Older changes) Tj /F1 10 Tf (: Goes further back in the role changes.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 112.60 Tm (•) Tj 1 0 0 1 72.00 112.60 Tm /F2 10 Tf (Find feature) Tj /F1 10 Tf (: On Access Grants: finds a feature by its id or name.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 499.63 32 Tm (Page 9 of 17) Tj ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 25 0 R >>
+endobj
+25 0 obj
+<< /Length 6443 >>
+stream
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 761.20 Tm /F2 22 Tf (School setup) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 741.80 Tm /F1 11 Tf (Set the school up once: the year, classes, sections, subjects, holidays, approvals, messages, printed ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 726.40 Tm /F1 11 Tf (papers and the school’s own look. Then keep it right through the year.) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 708.40 Tm /F1 10 Tf (Who uses it: The administrator and the principal change it. Some tabs are the administrator’s alone. Others can ) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 694.40 Tm /F1 10 Tf (read.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 658.80 Tm /F2 14 Tf (Before you start) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 641.80 Tm (•) Tj 1 0 0 1 72.00 641.80 Tm /F1 10 Tf (Work in this order: academic year, classes, sections, subjects, then who teaches what. Each step needs ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 627.80 Tm /F1 10 Tf (the one before it.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 610.80 Tm (•) Tj 1 0 0 1 72.00 610.80 Tm /F1 10 Tf (Have ready: the first and last day of the school year, the list of classes and sections, the board and ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 596.80 Tm /F1 10 Tf (affiliation number, and the list of holidays.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 579.80 Tm (•) Tj 1 0 0 1 72.00 579.80 Tm /F1 10 Tf (The ) Tj /F2 10 Tf (Setup) Tj /F1 10 Tf ( tab lists each step as Done or To do, and opens the right tab for it.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 544.20 Tm /F2 14 Tf (Year, classes and sections) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 518.80 Tm /F2 11 Tf (Add the academic year) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 503.20 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 486.20 Tm (1.) Tj 1 0 0 1 72.00 486.20 Tm /F1 10 Tf (Open ) Tj /F2 10 Tf (School setup) Tj /F1 10 Tf ( and the ) Tj /F2 10 Tf (Academic structure) Tj /F1 10 Tf ( tab. You are on ) Tj /F2 10 Tf (1. Academic Year) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 469.20 Tm (2.) Tj 1 0 0 1 72.00 469.20 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Add Academic Year) Tj /F1 10 Tf (. On a new school the button says ) Tj /F2 10 Tf (Create First Academic Year) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 452.20 Tm (3.) Tj 1 0 0 1 72.00 452.20 Tm /F1 10 Tf (Type the ) Tj /F2 10 Tf (Academic year name) Tj /F1 10 Tf (, such as 2026-27, and choose ) Tj /F2 10 Tf (Starts on) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (Ends on) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 435.20 Tm (4.) Tj 1 0 0 1 72.00 435.20 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Create year) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 418.20 Tm (5.) Tj 1 0 0 1 72.00 418.20 Tm /F1 10 Tf (If it is the year the school is in now, press ) Tj /F2 10 Tf (Make Current) Tj /F1 10 Tf ( beside it.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 399.20 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Exactly one year is current. Attendance, fees and marks go into the current year.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 382.20 Tm (•) Tj 1 0 0 1 72.00 382.20 Tm /F1 10 Tf (To correct a name or a date, press ) Tj /F2 10 Tf (Edit) Tj /F1 10 Tf (, then ) Tj /F2 10 Tf (Save changes) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 365.20 Tm (•) Tj 1 0 0 1 72.00 365.20 Tm /F1 10 Tf (A year that still has sections cannot be deleted.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 339.80 Tm /F2 11 Tf (Add the classes) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 324.20 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 307.20 Tm /F1 10 Tf (A class, such as Class 6, is made once and stays from year to year.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 290.20 Tm (1.) Tj 1 0 0 1 72.00 290.20 Tm /F1 10 Tf (On ) Tj /F2 10 Tf (Academic structure) Tj /F1 10 Tf (, open ) Tj /F2 10 Tf (2. Classes) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 273.20 Tm (2.) Tj 1 0 0 1 72.00 273.20 Tm /F1 10 Tf (To add many, press ) Tj /F2 10 Tf (Bulk Add Classes) Tj /F1 10 Tf (, choose one of the ) Tj /F2 10 Tf (Quick Presets:) Tj /F1 10 Tf ( or type one class on each line, ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 259.20 Tm /F1 10 Tf (and create them.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 242.20 Tm (3.) Tj 1 0 0 1 72.00 242.20 Tm /F1 10 Tf (To add one, press ) Tj /F2 10 Tf (Add Class) Tj /F1 10 Tf (, type the name and its ) Tj /F2 10 Tf (Display Order) Tj /F1 10 Tf (, and press ) Tj /F2 10 Tf (Create Class) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 225.20 Tm (4.) Tj 1 0 0 1 72.00 225.20 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Edit) Tj /F1 10 Tf ( beside a class to set the youngest and oldest age for admission, or to close it to new ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 211.20 Tm /F1 10 Tf (applications.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 194.20 Tm (•) Tj 1 0 0 1 72.00 194.20 Tm /F1 10 Tf (Classes are listed by display order, so give LKG a lower number than Class 1.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 177.20 Tm (•) Tj 1 0 0 1 72.00 177.20 Tm /F1 10 Tf (Deleting a class can take its empty sections with it, and you are asked first. A class with a child on any of ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 163.20 Tm /F1 10 Tf (its rolls cannot be deleted.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 137.80 Tm /F2 11 Tf (Add the sections) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 122.20 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 105.20 Tm /F1 10 Tf (A section, such as 6 A, belongs to one class in one academic year. Students are placed in sections.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 88.20 Tm (1.) Tj 1 0 0 1 72.00 88.20 Tm /F1 10 Tf (Open ) Tj /F2 10 Tf (3. Sections) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 71.20 Tm (2.) Tj 1 0 0 1 72.00 71.20 Tm /F1 10 Tf (To add many, press ) Tj /F2 10 Tf (Bulk Add Sections) Tj /F1 10 Tf (, tick the classes, type the names separated by commas, such as ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 57.20 Tm /F1 10 Tf (A, B, C, and create them.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 10 of 17) Tj ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R >>
+endobj
+27 0 obj
+<< /Length 6893 >>
+stream
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 778.00 Tm (3.) Tj 1 0 0 1 72.00 778.00 Tm /F1 10 Tf (To add one, press ) Tj /F2 10 Tf (Add Section) Tj /F1 10 Tf (, choose the class, type the ) Tj /F2 10 Tf (Section name) Tj /F1 10 Tf ( and press ) Tj /F2 10 Tf (Create section) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 761.00 Tm (4.) Tj 1 0 0 1 72.00 761.00 Tm /F1 10 Tf (Set ) Tj /F2 10 Tf (Capacity) Tj /F1 10 Tf ( if the section has a limit. It is optional.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 744.00 Tm (•) Tj 1 0 0 1 72.00 744.00 Tm /F1 10 Tf (A section with students cannot be deleted. Move the students first.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 718.60 Tm /F2 11 Tf (Give each section a class teacher) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 703.00 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 686.00 Tm (1.) Tj 1 0 0 1 72.00 686.00 Tm /F1 10 Tf (Open ) Tj /F2 10 Tf (4. Class Teachers) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 669.00 Tm (2.) Tj 1 0 0 1 72.00 669.00 Tm /F1 10 Tf (Choose the teacher beside each section and save the row. ) Tj /F2 10 Tf (Undo) Tj /F1 10 Tf ( puts back the last saved choice.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 652.00 Tm (3.) Tj 1 0 0 1 72.00 652.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Skip this step) Tj /F1 10 Tf ( if the teachers are not on the system yet, and come back later.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 635.00 Tm (•) Tj 1 0 0 1 72.00 635.00 Tm /F1 10 Tf (Teachers appear here once they are added under Teachers.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 609.60 Tm /F2 11 Tf (Move the school to the next year) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 594.00 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 577.00 Tm /F1 10 Tf (Do this once, after the final results. Nothing changes for families until the last step.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 560.00 Tm (1.) Tj 1 0 0 1 72.00 560.00 Tm /F1 10 Tf (Add the next academic year. Do not make it current.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 543.00 Tm (2.) Tj 1 0 0 1 72.00 543.00 Tm /F1 10 Tf (Finish each class’s promotion in Report Cards, so every student has a decision.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 526.00 Tm (3.) Tj 1 0 0 1 72.00 526.00 Tm /F1 10 Tf (On ) Tj /F2 10 Tf (Academic structure) Tj /F1 10 Tf (, find the panel that begins “Year end: move from” and choose the ) Tj /F2 10 Tf (Next ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 512.00 Tm /F2 10 Tf (academic year) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 495.00 Tm (4.) Tj 1 0 0 1 72.00 495.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Preview) Tj /F1 10 Tf (. It lists what will be copied, and any student without a decision.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 478.00 Tm (5.) Tj 1 0 0 1 72.00 478.00 Tm /F1 10 Tf (Press the button that brings the new year forward. It makes the new sections, their subjects, the fee ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 464.00 Tm /F1 10 Tf (structures as drafts, and the promotion rules.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 447.00 Tm (6.) Tj 1 0 0 1 72.00 447.00 Tm /F1 10 Tf (Check the new sections and ask the accountant to check the draft fees.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 430.00 Tm (7.) Tj 1 0 0 1 72.00 430.00 Tm /F1 10 Tf (On the first day of the new year, press the button that switches to it, read the message, and press ) Tj /F2 10 Tf (Switch ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 416.00 Tm /F2 10 Tf (year) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 399.00 Tm (8.) Tj 1 0 0 1 72.00 399.00 Tm /F1 10 Tf (Declare the new year’s holidays.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 380.00 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Switching the year closes the old one: its fees are locked, and its attendance and marks can no ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 366.00 Tm /F1 10 Tf (longer be changed. It cannot be undone from the screen.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 330.40 Tm /F2 14 Tf (Subjects and teachers) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 305.00 Tm /F2 11 Tf (Add, rename or remove a subject) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 289.40 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 272.40 Tm (1.) Tj 1 0 0 1 72.00 272.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Subjects) Tj /F1 10 Tf ( tab and press ) Tj /F2 10 Tf (Add a subject) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 255.40 Tm (2.) Tj 1 0 0 1 72.00 255.40 Tm /F1 10 Tf (Type a short ) Tj /F2 10 Tf (Code) Tj /F1 10 Tf (, such as MATH, and the ) Tj /F2 10 Tf (Name) Tj /F1 10 Tf ( as the report card should print it.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 238.40 Tm (3.) Tj 1 0 0 1 72.00 238.40 Tm /F1 10 Tf (To correct a name later, press ) Tj /F2 10 Tf (Rename) Tj /F1 10 Tf (, change it and press ) Tj /F2 10 Tf (Save) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 221.40 Tm (4.) Tj 1 0 0 1 72.00 221.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Remove) Tj /F1 10 Tf ( only for a subject that nothing uses.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 196.00 Tm /F2 11 Tf (Choose who teaches what) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 180.40 Tm /F1 9 Tf (Who can do it: Those who manage classes or the timetable) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 163.40 Tm (1.) Tj 1 0 0 1 72.00 163.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Who teaches what) Tj /F1 10 Tf ( tab. Each row is a section and each column a subject.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 146.40 Tm (2.) Tj 1 0 0 1 72.00 146.40 Tm /F1 10 Tf (Choose the class teacher, then the teacher of each subject, and the periods a week.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 129.40 Tm (3.) Tj 1 0 0 1 72.00 129.40 Tm /F1 10 Tf (Choose ) Tj /F2 10 Tf (Not taught) Tj /F1 10 Tf ( for a subject the section does not study, or ) Tj /F2 10 Tf (No teacher yet) Tj /F1 10 Tf ( when the post is empty.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 112.40 Tm (4.) Tj 1 0 0 1 72.00 112.40 Tm /F1 10 Tf (To repeat another section’s subjects, choose it under ) Tj /F2 10 Tf (Copy from) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 95.40 Tm (5.) Tj 1 0 0 1 72.00 95.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Save) Tj /F1 10 Tf ( on the row. Each section is saved on its own.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 76.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( This decides what a teacher sees. A subject teacher gets that section’s students and marks.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 11 of 17) Tj ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 29 0 R >>
+endobj
+29 0 obj
+<< /Length 6373 >>
+stream
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 776.60 Tm /F2 11 Tf (Set the most periods a teacher should have) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 761.00 Tm /F1 9 Tf (Who can do it: Those who manage classes or the timetable) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 744.00 Tm (1.) Tj 1 0 0 1 72.00 744.00 Tm /F1 10 Tf (On ) Tj /F2 10 Tf (Who teaches what) Tj /F1 10 Tf (, go to ) Tj /F2 10 Tf (Teaching load) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 727.00 Tm (2.) Tj 1 0 0 1 72.00 727.00 Tm /F1 10 Tf (Type the ) Tj /F2 10 Tf (Weekly cap) Tj /F1 10 Tf ( and press ) Tj /F2 10 Tf (Save cap) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 710.00 Tm (3.) Tj 1 0 0 1 72.00 710.00 Tm /F1 10 Tf (Teachers above it are marked ) Tj /F2 10 Tf (Over the cap) Tj /F1 10 Tf (.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 674.40 Tm /F2 14 Tf (Board, dates and places) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 649.00 Tm /F2 11 Tf (Set the board, affiliation number and GSTIN) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 633.40 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 616.40 Tm (1.) Tj 1 0 0 1 72.00 616.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Board & curriculum) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 599.40 Tm (2.) Tj 1 0 0 1 72.00 599.40 Tm /F1 10 Tf (Choose the ) Tj /F2 10 Tf (Type of institution) Tj /F1 10 Tf ( and the ) Tj /F2 10 Tf (Board) Tj /F1 10 Tf (. For a state board, type its name too.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 582.40 Tm (3.) Tj 1 0 0 1 72.00 582.40 Tm /F1 10 Tf (Type the ) Tj /F2 10 Tf (Affiliation number) Tj /F1 10 Tf ( and the ) Tj /F2 10 Tf (Medium of instruction) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 565.40 Tm (4.) Tj 1 0 0 1 72.00 565.40 Tm /F1 10 Tf (Type the ) Tj /F2 10 Tf (GSTIN) Tj /F1 10 Tf ( if the school has one. It has 15 characters and prints on fee receipts.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 548.40 Tm (5.) Tj 1 0 0 1 72.00 548.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Save) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 523.00 Tm /F2 11 Tf (Set the time zone, currency and date format) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 507.40 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 490.40 Tm (1.) Tj 1 0 0 1 72.00 490.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Localisation) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 473.40 Tm (2.) Tj 1 0 0 1 72.00 473.40 Tm /F1 10 Tf (Check ) Tj /F2 10 Tf (Time zone) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Currency) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Date format) Tj /F1 10 Tf ( and ) Tj /F2 10 Tf (Week starts on) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 456.40 Tm (3.) Tj 1 0 0 1 72.00 456.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Save) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 431.00 Tm /F2 11 Tf (Declare a holiday, or take one back) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 415.40 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 398.40 Tm (1.) Tj 1 0 0 1 72.00 398.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Calendar & working days) Tj /F1 10 Tf ( tab and press ) Tj /F2 10 Tf (Declare a holiday) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 381.40 Tm (2.) Tj 1 0 0 1 72.00 381.40 Tm /F1 10 Tf (Choose the ) Tj /F2 10 Tf (Date) Tj /F1 10 Tf (, type the ) Tj /F2 10 Tf (Reason) Tj /F1 10 Tf (, such as Pongal, and press ) Tj /F2 10 Tf (Declare) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 364.40 Tm (3.) Tj 1 0 0 1 72.00 364.40 Tm /F1 10 Tf (To take it back, press ) Tj /F2 10 Tf (Remove) Tj /F1 10 Tf ( beside it.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 345.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( A holiday drops out of every attendance percentage, even if a register was taken that day.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 320.00 Tm /F2 11 Tf (Set the weekly days off) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 304.40 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 287.40 Tm (1.) Tj 1 0 0 1 72.00 287.40 Tm /F1 10 Tf (On ) Tj /F2 10 Tf (Calendar & working days) Tj /F1 10 Tf (, tick each day the school is closed under ) Tj /F2 10 Tf (Weekly days off) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 270.40 Tm (2.) Tj 1 0 0 1 72.00 270.40 Tm /F1 10 Tf (It is saved at once. Look at ) Tj /F2 10 Tf (Month) Tj /F1 10 Tf ( to check the working days.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 245.00 Tm /F2 11 Tf (Choose the social categories in use) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 229.40 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 212.40 Tm (1.) Tj 1 0 0 1 72.00 212.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Social categories) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 195.40 Tm (2.) Tj 1 0 0 1 72.00 195.40 Tm /F1 10 Tf (Tick ) Tj /F2 10 Tf (In use) Tj /F1 10 Tf ( for each category the school records.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 178.40 Tm (3.) Tj 1 0 0 1 72.00 178.40 Tm /F1 10 Tf (For one that is missing, press ) Tj /F2 10 Tf (Add a category) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 153.00 Tm /F2 11 Tf (Add blocks, floors and rooms) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 137.40 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 120.40 Tm (1.) Tj 1 0 0 1 72.00 120.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Locations) Tj /F1 10 Tf ( tab and press ) Tj /F2 10 Tf (Add a place) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 103.40 Tm (2.) Tj 1 0 0 1 72.00 103.40 Tm /F1 10 Tf (Add the block first, then its floors, then the rooms on each floor. ) Tj /F2 10 Tf (Inside) Tj /F1 10 Tf ( says which place it belongs to.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 86.40 Tm (3.) Tj 1 0 0 1 72.00 86.40 Tm /F1 10 Tf (Give the seats of a room, hall or lab. The timetable and exam seating use them.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 12 of 17) Tj ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 31 0 R >>
+endobj
+31 0 obj
+<< /Length 6382 >>
+stream
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 772.40 Tm /F2 14 Tf (How the school runs) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 747.00 Tm /F2 11 Tf (Decide who approves what) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 731.40 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 714.40 Tm (1.) Tj 1 0 0 1 72.00 714.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Approval rules) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 697.40 Tm (2.) Tj 1 0 0 1 72.00 697.40 Tm /F1 10 Tf (Beside each kind of request, choose who decides it. It is saved at once.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 680.40 Tm (3.) Tj 1 0 0 1 72.00 680.40 Tm /F1 10 Tf (For fee concessions, type the percentage above which the second approver decides, and press ) Tj /F2 10 Tf (Save ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 666.40 Tm /F2 10 Tf (threshold) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 647.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( Nobody can approve their own request. Requests already waiting keep the approver they were ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 633.40 Tm /F1 10 Tf (raised with.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 608.00 Tm /F2 11 Tf (Make the school read-only, or close it for maintenance) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 592.40 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 575.40 Tm (1.) Tj 1 0 0 1 72.00 575.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (School status) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 558.40 Tm (2.) Tj 1 0 0 1 72.00 558.40 Tm /F1 10 Tf (Choose ) Tj /F2 10 Tf (Active) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Read-only) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Maintenance) Tj /F1 10 Tf ( or ) Tj /F2 10 Tf (Suspended) Tj /F1 10 Tf (, and read what each one does.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 541.40 Tm (3.) Tj 1 0 0 1 72.00 541.40 Tm /F1 10 Tf (Type the ) Tj /F2 10 Tf (Reason) Tj /F1 10 Tf (. People see it in the banner.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 524.40 Tm (4.) Tj 1 0 0 1 72.00 524.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Change the school’s state) Tj /F1 10 Tf (. Choose ) Tj /F2 10 Tf (Active) Tj /F1 10 Tf ( again when you are done.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 505.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( ) Tj /F2 10 Tf (Suspended) Tj /F1 10 Tf ( stops everyone, you included. Only Scored can open the school again after your ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 491.40 Tm /F1 10 Tf (session ends.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 466.00 Tm /F2 11 Tf (Change the words of a message to families) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 450.40 Tm /F1 9 Tf (Who can do it: Those who manage notices) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 433.40 Tm (1.) Tj 1 0 0 1 72.00 433.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Message templates) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 416.40 Tm (2.) Tj 1 0 0 1 72.00 416.40 Tm /F1 10 Tf (Choose the ) Tj /F2 10 Tf (Alert) Tj /F1 10 Tf ( and the ) Tj /F2 10 Tf (Channel) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 399.40 Tm (3.) Tj 1 0 0 1 72.00 399.40 Tm /F1 10 Tf (Change the ) Tj /F2 10 Tf (Wording) Tj /F1 10 Tf (. Keep the placeholders you need: the app replaces each one with the student’s real ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 385.40 Tm /F1 10 Tf (details.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 368.40 Tm (4.) Tj 1 0 0 1 72.00 368.40 Tm /F1 10 Tf (Read ) Tj /F2 10 Tf (Preview, with example values) Tj /F1 10 Tf (, then press ) Tj /F2 10 Tf (Send a test to me) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 351.40 Tm (5.) Tj 1 0 0 1 72.00 351.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Save this wording) Tj /F1 10 Tf (, or ) Tj /F2 10 Tf (Save as a new version) Tj /F1 10 Tf ( if you have changed it before.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 334.40 Tm (•) Tj 1 0 0 1 72.00 334.40 Tm /F2 10 Tf (Use the built-in wording) Tj /F1 10 Tf ( puts the original words back in the box. Save to keep them.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 317.40 Tm (•) Tj 1 0 0 1 72.00 317.40 Tm /F1 10 Tf (An address that bounces is listed under ) Tj /F2 10 Tf (Blocked addresses) Tj /F1 10 Tf (. Correct it on the record, then press ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 303.40 Tm /F2 10 Tf (Unblock) Tj /F1 10 Tf (.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 267.80 Tm /F2 14 Tf (The school’s look) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 242.40 Tm /F2 11 Tf (Set the name, logo and contacts) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 226.80 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 209.80 Tm (1.) Tj 1 0 0 1 72.00 209.80 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (School profile) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 192.80 Tm (2.) Tj 1 0 0 1 72.00 192.80 Tm /F1 10 Tf (Fill in ) Tj /F2 10 Tf (Name shown in the apps) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Address) Tj /F1 10 Tf (, ) Tj /F2 10 Tf (Office phone) Tj /F1 10 Tf ( and the other contacts.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 175.80 Tm (3.) Tj 1 0 0 1 72.00 175.80 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Logo) Tj /F1 10 Tf (, press ) Tj /F2 10 Tf (Choose…) Tj /F1 10 Tf ( and pick a PNG or JPEG of up to 256 KB. A school photo can be up to 600 ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 161.80 Tm /F1 10 Tf (KB.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 144.80 Tm (4.) Tj 1 0 0 1 72.00 144.80 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Save) Tj /F1 10 Tf (. The apps show it the next time they start.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 127.80 Tm (•) Tj 1 0 0 1 72.00 127.80 Tm /F1 10 Tf (The registered name and the sign-in code are changed by Scored support.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 102.40 Tm /F2 11 Tf (Set the heading on question papers) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 86.80 Tm /F1 9 Tf (Who can do it: Those who make or approve question papers) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 69.80 Tm (1.) Tj 1 0 0 1 72.00 69.80 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Paper heading) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 13 of 17) Tj ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 33 0 R >>
+endobj
+33 0 obj
+<< /Length 6621 >>
+stream
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 778.00 Tm (2.) Tj 1 0 0 1 72.00 778.00 Tm /F1 10 Tf (Type the ) Tj /F2 10 Tf (Heading) Tj /F1 10 Tf ( and the ) Tj /F2 10 Tf (Line under the heading) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 761.00 Tm (3.) Tj 1 0 0 1 72.00 761.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Add logo) Tj /F1 10 Tf ( if papers should carry it.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 744.00 Tm (4.) Tj 1 0 0 1 72.00 744.00 Tm /F1 10 Tf (Check the preview and press ) Tj /F2 10 Tf (Save heading) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 718.60 Tm /F2 11 Tf (Change how a printed paper looks) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 703.00 Tm /F1 9 Tf (Who can do it: Administrator and principal) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 686.00 Tm /F1 10 Tf (Report cards, transfer certificates, ID cards, receipts and hall tickets each have a design with versions.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 669.00 Tm (1.) Tj 1 0 0 1 72.00 669.00 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Print designs) Tj /F1 10 Tf ( tab and choose the paper.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 652.00 Tm (2.) Tj 1 0 0 1 72.00 652.00 Tm /F1 10 Tf (Change it in ) Tj /F2 10 Tf (Visual editor \(like Word\)) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 635.00 Tm (3.) Tj 1 0 0 1 72.00 635.00 Tm /F1 10 Tf (Look at ) Tj /F2 10 Tf (Preview with sample cards) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 618.00 Tm (4.) Tj 1 0 0 1 72.00 618.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Save & print with it) Tj /F1 10 Tf ( to use it from now on, or ) Tj /F2 10 Tf (Save as new version) Tj /F1 10 Tf ( to keep it without using it.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 601.00 Tm (•) Tj 1 0 0 1 72.00 601.00 Tm /F1 10 Tf (To go back, press ) Tj /F2 10 Tf (Print with it) Tj /F1 10 Tf ( beside an older version, or ) Tj /F2 10 Tf (Print with it again) Tj /F1 10 Tf ( beside the built-in one.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 584.00 Tm (•) Tj 1 0 0 1 72.00 584.00 Tm /F1 10 Tf (The version in use cannot be deleted.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 558.60 Tm /F2 11 Tf (Make a theme in the school’s colours) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 543.00 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 526.00 Tm (1.) Tj 1 0 0 1 72.00 526.00 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Themes) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 509.00 Tm (2.) Tj 1 0 0 1 72.00 509.00 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (New theme) Tj /F1 10 Tf (, type a name, choose the ) Tj /F2 10 Tf (Base) Tj /F1 10 Tf ( and pick the colours.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 492.00 Tm (3.) Tj 1 0 0 1 72.00 492.00 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Make theme) Tj /F1 10 Tf (. It stays off until you turn it on in the list.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 475.00 Tm (•) Tj 1 0 0 1 72.00 475.00 Tm /F1 10 Tf (A school can have up to five. Families and staff choose it themselves under Appearance.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 439.40 Tm /F2 14 Tf (Connections) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 414.00 Tm /F2 11 Tf (Give another system a key to read school data) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 398.40 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 381.40 Tm (1.) Tj 1 0 0 1 72.00 381.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (API access) Tj /F1 10 Tf ( tab.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 364.40 Tm (2.) Tj 1 0 0 1 72.00 364.40 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (New API key) Tj /F1 10 Tf (, type ) Tj /F2 10 Tf (What it is for) Tj /F1 10 Tf (, set ) Tj /F2 10 Tf (Expires on) Tj /F1 10 Tf (, and tick only what it needs under ) Tj /F2 10 Tf (It may read) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 347.40 Tm (3.) Tj 1 0 0 1 72.00 347.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Make key) Tj /F1 10 Tf (, then ) Tj /F2 10 Tf (Copy) Tj /F1 10 Tf (. Pass it on safely, never by WhatsApp or plain email.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 330.40 Tm (4.) Tj 1 0 0 1 72.00 330.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (I have saved it) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 313.40 Tm (5.) Tj 1 0 0 1 72.00 313.40 Tm /F1 10 Tf (When the system is no longer used, press ) Tj /F2 10 Tf (Revoke) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 294.40 Tm /F2 10 Tf (Important:) Tj /F1 10 Tf ( The key is shown once. Anyone who has it can read what you ticked, so give it an expiry date.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 269.00 Tm /F2 11 Tf (Open the apps at the school’s own web address) Tj ET
+BT 0.36 0.4 0.48 rg 1 0 0 1 50.00 253.40 Tm /F1 9 Tf (Who can do it: Administrator) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 236.40 Tm (1.) Tj 1 0 0 1 72.00 236.40 Tm /F1 10 Tf (Open the ) Tj /F2 10 Tf (Custom domains) Tj /F1 10 Tf ( tab. If it is not part of the school’s plan, the page says so.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 219.40 Tm (2.) Tj 1 0 0 1 72.00 219.40 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Add a web address) Tj /F1 10 Tf (, type the name, such as parent.yourschool.edu.in, choose the app it ) Tj /F2 10 Tf (Opens) Tj /F1 10 Tf ( ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 72.00 205.40 Tm /F1 10 Tf (and press ) Tj /F2 10 Tf (Add) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 188.40 Tm (3.) Tj 1 0 0 1 72.00 188.40 Tm /F1 10 Tf (Copy the two records shown into the school’s domain provider.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 171.40 Tm (4.) Tj 1 0 0 1 72.00 171.40 Tm /F1 10 Tf (Press ) Tj /F2 10 Tf (Check now) Tj /F1 10 Tf (. It can take a few hours before it says ) Tj /F2 10 Tf (Checked, live) Tj /F1 10 Tf (.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 135.80 Tm /F2 14 Tf (Use cases) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 110.40 Tm /F2 11 Tf (A new school, first day) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 93.40 Tm (1.) Tj 1 0 0 1 72.00 93.40 Tm /F1 10 Tf (Add the academic year and make it current.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 76.40 Tm (2.) Tj 1 0 0 1 72.00 76.40 Tm /F1 10 Tf (Add the classes and sections in bulk.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 59.40 Tm (3.) Tj 1 0 0 1 72.00 59.40 Tm /F1 10 Tf (Set the board, the calendar and the holidays.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 14 of 17) Tj ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 35 0 R >>
+endobj
+35 0 obj
+<< /Length 5123 >>
+stream
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 778.00 Tm (4.) Tj 1 0 0 1 72.00 778.00 Tm /F1 10 Tf (Add the subjects.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 761.00 Tm (5.) Tj 1 0 0 1 72.00 761.00 Tm /F1 10 Tf (Then add staff, students and logins. The ) Tj /F2 10 Tf (Setup) Tj /F1 10 Tf ( tab shows what is left.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 735.60 Tm /F2 11 Tf (The government announces a holiday tomorrow) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 718.60 Tm (1.) Tj 1 0 0 1 72.00 718.60 Tm /F1 10 Tf (Declare the holiday with its reason.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 701.60 Tm (2.) Tj 1 0 0 1 72.00 701.60 Tm /F1 10 Tf (Send a notice from Messages & Notices.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 684.60 Tm (3.) Tj 1 0 0 1 72.00 684.60 Tm /F1 10 Tf (If a register was already taken, leave it. The day no longer counts.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 659.20 Tm /F2 11 Tf (Class 6 grows and needs a third section) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 642.20 Tm (1.) Tj 1 0 0 1 72.00 642.20 Tm /F1 10 Tf (Add section C to Class 6.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 625.20 Tm (2.) Tj 1 0 0 1 72.00 625.20 Tm /F1 10 Tf (Give it a class teacher.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 608.20 Tm (3.) Tj 1 0 0 1 72.00 608.20 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Who teaches what) Tj /F1 10 Tf (, use ) Tj /F2 10 Tf (Copy from) Tj /F1 10 Tf ( to repeat section A’s subjects, then change the teachers.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 591.20 Tm (4.) Tj 1 0 0 1 72.00 591.20 Tm /F1 10 Tf (Open each student who moves and press ) Tj /F2 10 Tf (Move section) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 565.80 Tm /F2 11 Tf (A teacher resigns mid-year) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 548.80 Tm (1.) Tj 1 0 0 1 72.00 548.80 Tm /F1 10 Tf (Under ) Tj /F2 10 Tf (Who teaches what) Tj /F1 10 Tf (, choose the new teacher for each section and save each row.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 531.80 Tm (2.) Tj 1 0 0 1 72.00 531.80 Tm /F1 10 Tf (Choose a new class teacher if they had a class.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 58.66 514.80 Tm (3.) Tj 1 0 0 1 72.00 514.80 Tm /F1 10 Tf (Deactivate the old login under Users & Roles.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 479.20 Tm /F2 14 Tf (Problems and how to fix them) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 453.80 Tm /F2 11 Tf (No academic year yet) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 436.80 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The calendar belongs to a year, and none is current.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 419.80 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Add the year and make it current, then come back.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 394.40 Tm /F2 11 Tf (This year still has sections; remove them first.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 377.40 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Deleting the year would take its sections with it.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 360.40 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( If it was made by mistake, delete its sections first. Otherwise keep it: old years are the school’s ) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 346.40 Tm /F1 10 Tf (history.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 321.00 Tm /F2 11 Tf (An academic year with overlapping dates or duplicate name already exists.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 304.00 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Two years cannot share a day or a name.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 287.00 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Check the start and end dates of the other year and correct the wrong one.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 261.60 Tm /F2 11 Tf (This section still has students enrolled; move them first.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 244.60 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( A student must always be in a section.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 227.60 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Open each student and press ) Tj /F2 10 Tf (Move section) Tj /F1 10 Tf (, then delete the section.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 202.20 Tm /F2 11 Tf (The year cannot be switched) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 185.20 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Some students have no promotion decision.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 168.20 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Press ) Tj /F2 10 Tf (Preview) Tj /F1 10 Tf ( to see their names, finish their class’s promotion, and try again.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 142.80 Tm /F2 11 Tf (This section’s timetable still uses a subject you removed. Clear its slots first.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 125.80 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The timetable has periods for that subject.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 108.80 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Clear those periods on the timetable, then save the row again.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 15 of 17) Tj ET
+endstream
+endobj
+36 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 37 0 R >>
+endobj
+37 0 obj
+<< /Length 5516 >>
+stream
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 776.60 Tm /F2 11 Tf (Every field is grey) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 759.60 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Your role may read the settings but not change them, or the school is read-only.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 742.60 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Look for a banner at the top. If there is none, ask the administrator to make the change.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 717.20 Tm /F2 11 Tf (The logo is refused) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 700.20 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( It is larger than 256 KB, or not a PNG or JPEG.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 683.20 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Save a smaller copy as PNG or JPEG and choose it again.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 657.80 Tm /F2 11 Tf (The TXT record was not found yet) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 640.80 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( The change at the domain provider has not spread yet, or was typed differently.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 623.80 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Compare both records letter by letter, wait an hour and press ) Tj /F2 10 Tf (Check now) Tj /F1 10 Tf (.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 598.40 Tm /F2 11 Tf (The API access and Custom domains tabs are missing) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 581.40 Tm /F2 10 Tf (Why:) Tj /F1 10 Tf ( Only the administrator sees them.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 564.40 Tm /F2 10 Tf (What to do:) Tj /F1 10 Tf ( Ask the administrator.) Tj ET
+BT 0.07 0.15 0.36 rg 1 0 0 1 50.00 528.80 Tm /F2 14 Tf (Every button and what it does) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 503.40 Tm /F2 11 Tf (Academic structure) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 486.40 Tm (•) Tj 1 0 0 1 72.00 486.40 Tm /F2 10 Tf (Add Academic Year) Tj /F1 10 Tf (: Opens the form for a new year.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 469.40 Tm (•) Tj 1 0 0 1 72.00 469.40 Tm /F2 10 Tf (Make Current) Tj /F1 10 Tf (: Makes that year the one the school works in.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 452.40 Tm (•) Tj 1 0 0 1 72.00 452.40 Tm /F2 10 Tf (Bulk Add Classes) Tj /F1 10 Tf (: Makes up to 50 classes at once.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 435.40 Tm (•) Tj 1 0 0 1 72.00 435.40 Tm /F2 10 Tf (Add Class) Tj /F1 10 Tf (: Makes one class.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 418.40 Tm (•) Tj 1 0 0 1 72.00 418.40 Tm /F2 10 Tf (Bulk Add Sections) Tj /F1 10 Tf (: Makes the same sections in many classes.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 401.40 Tm (•) Tj 1 0 0 1 72.00 401.40 Tm /F2 10 Tf (Add Section) Tj /F1 10 Tf (: Makes one section.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 384.40 Tm (•) Tj 1 0 0 1 72.00 384.40 Tm /F2 10 Tf (Skip this step) Tj /F1 10 Tf (: Leaves class teachers for later.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 367.40 Tm (•) Tj 1 0 0 1 72.00 367.40 Tm /F2 10 Tf (Preview) Tj /F1 10 Tf (: Shows what the year-end move would copy. Changes nothing.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 350.40 Tm (•) Tj 1 0 0 1 72.00 350.40 Tm /F2 10 Tf (Switch year) Tj /F1 10 Tf (: Makes the next year current and closes this one.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 333.40 Tm (•) Tj 1 0 0 1 72.00 333.40 Tm /F2 10 Tf (Open Student Directory) Tj /F1 10 Tf (: Goes to the students once the structure is done.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 308.00 Tm /F2 11 Tf (Subjects, calendar, categories and locations) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 291.00 Tm (•) Tj 1 0 0 1 72.00 291.00 Tm /F2 10 Tf (Add a subject) Tj /F1 10 Tf (: Opens the form for a subject.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 274.00 Tm (•) Tj 1 0 0 1 72.00 274.00 Tm /F2 10 Tf (Rename) Tj /F1 10 Tf (: Changes a subject’s name. Its code stays.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 257.00 Tm (•) Tj 1 0 0 1 72.00 257.00 Tm /F2 10 Tf (Declare a holiday) Tj /F1 10 Tf (: Marks a day as a holiday.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 240.00 Tm (•) Tj 1 0 0 1 72.00 240.00 Tm /F2 10 Tf (Add a category) Tj /F1 10 Tf (: Adds a category of the school’s own.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 223.00 Tm (•) Tj 1 0 0 1 72.00 223.00 Tm /F2 10 Tf (Add a place) Tj /F1 10 Tf (: Adds a block, floor, room or ground.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 206.00 Tm (•) Tj 1 0 0 1 72.00 206.00 Tm /F2 10 Tf (Remove) Tj /F1 10 Tf (: Takes the line off, when nothing uses it.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 180.60 Tm /F2 11 Tf (Who teaches what) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 163.60 Tm (•) Tj 1 0 0 1 72.00 163.60 Tm /F2 10 Tf (Copy from) Tj /F1 10 Tf (: Fills the row from another section. Save to keep it.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 146.60 Tm (•) Tj 1 0 0 1 72.00 146.60 Tm /F2 10 Tf (Not taught) Tj /F1 10 Tf (: The section does not study the subject.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 129.60 Tm (•) Tj 1 0 0 1 72.00 129.60 Tm /F2 10 Tf (No teacher yet) Tj /F1 10 Tf (: The section studies it, but nobody is chosen.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 112.60 Tm (•) Tj 1 0 0 1 72.00 112.60 Tm /F2 10 Tf (Save cap) Tj /F1 10 Tf (: Saves the most periods a week.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 16 of 17) Tj ET
+endstream
+endobj
+38 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 39 0 R >>
+endobj
+39 0 obj
+<< /Length 2396 >>
+stream
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 776.60 Tm /F2 11 Tf (Approvals, messages and papers) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 759.60 Tm (•) Tj 1 0 0 1 72.00 759.60 Tm /F2 10 Tf (Save threshold) Tj /F1 10 Tf (: Saves the concession percentage that needs the second approver.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 742.60 Tm (•) Tj 1 0 0 1 72.00 742.60 Tm /F2 10 Tf (Send a test to me) Tj /F1 10 Tf (: Sends the wording to you alone.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 725.60 Tm (•) Tj 1 0 0 1 72.00 725.60 Tm /F2 10 Tf (Use the built-in wording) Tj /F1 10 Tf (: Puts the original words back in the box.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 708.60 Tm (•) Tj 1 0 0 1 72.00 708.60 Tm /F2 10 Tf (Unblock) Tj /F1 10 Tf (: Lets messages go to that address again.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 691.60 Tm (•) Tj 1 0 0 1 72.00 691.60 Tm /F2 10 Tf (Save heading) Tj /F1 10 Tf (: Saves the question paper heading.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 674.60 Tm (•) Tj 1 0 0 1 72.00 674.60 Tm /F2 10 Tf (Save & print with it) Tj /F1 10 Tf (: Saves the design and uses it from now on.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 657.60 Tm (•) Tj 1 0 0 1 72.00 657.60 Tm /F2 10 Tf (Save as new version) Tj /F1 10 Tf (: Saves the design without using it.) Tj ET
+BT 0.13 0.16 0.24 rg 1 0 0 1 50.00 632.20 Tm /F2 11 Tf (Themes, keys and web addresses) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 615.20 Tm (•) Tj 1 0 0 1 72.00 615.20 Tm /F2 10 Tf (Make theme) Tj /F1 10 Tf (: Saves the colours as a theme, turned off.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 598.20 Tm (•) Tj 1 0 0 1 72.00 598.20 Tm /F2 10 Tf (Turn off) Tj /F1 10 Tf (: Takes the theme out of Appearance.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 581.20 Tm (•) Tj 1 0 0 1 72.00 581.20 Tm /F2 10 Tf (Make key) Tj /F1 10 Tf (: Makes a key and shows it once.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 564.20 Tm (•) Tj 1 0 0 1 72.00 564.20 Tm /F2 10 Tf (Revoke) Tj /F1 10 Tf (: Stops a key at once. It cannot be undone.) Tj ET
+BT 0.13 0.16 0.24 rg /F1 10 Tf 1 0 0 1 63.50 547.20 Tm (•) Tj 1 0 0 1 72.00 547.20 Tm /F2 10 Tf (Check now) Tj /F1 10 Tf (: Looks for the two domain records.) Tj ET
+BT 0.4 0.44 0.52 rg /F1 8 Tf 1 0 0 1 50 32 Tm (Help and guides · Scored) Tj 1 0 0 1 495.18 32 Tm (Page 17 of 17) Tj ET
+endstream
+endobj
+xref
+0 40
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000227 00000 n 
+0000000324 00000 n 
+0000000426 00000 n 
+0000000472 00000 n 
+0000000608 00000 n 
+0000006923 00000 n 
+0000007059 00000 n 
+0000012590 00000 n 
+0000012728 00000 n 
+0000017443 00000 n 
+0000017581 00000 n 
+0000020470 00000 n 
+0000020608 00000 n 
+0000027277 00000 n 
+0000027415 00000 n 
+0000034251 00000 n 
+0000034389 00000 n 
+0000040139 00000 n 
+0000040277 00000 n 
+0000045645 00000 n 
+0000045783 00000 n 
+0000051512 00000 n 
+0000051650 00000 n 
+0000058146 00000 n 
+0000058284 00000 n 
+0000065230 00000 n 
+0000065368 00000 n 
+0000071794 00000 n 
+0000071932 00000 n 
+0000078367 00000 n 
+0000078505 00000 n 
+0000085179 00000 n 
+0000085317 00000 n 
+0000090493 00000 n 
+0000090631 00000 n 
+0000096200 00000 n 
+0000096338 00000 n 
+trailer
+<< /Size 40 /Root 1 0 R /Info 5 0 R >>
+startxref
+98787
+%%EOF
